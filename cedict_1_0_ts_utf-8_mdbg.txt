@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125492
+#! entries=125497
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-11-29T02:31:55Z
-#! time=1795919515
+#! date=2026-11-30T03:03:10Z
+#! time=1796007790
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -8237,6 +8237,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 保護神 保护神 [bao3 hu4 shen2] /patron saint/guardian angel/
 保護者 保护者 [bao3 hu4 zhe3] /protector/
 保護色 保护色 [bao3 hu4 se4] /protective coloration/camouflage/
+保護費 保护费 [bao3 hu4 fei4] /protection money/
 保費 保费 [bao3 fei4] /insurance premium/
 保質期 保质期 [bao3 zhi4 qi1] /shelf life/expiration date/
 保送 保送 [bao3 song4] /to recommend (for admission to school)/
@@ -15717,7 +15718,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 動輒 动辄 [dong4 zhe2] /easily/readily/frequently/at every turn/at the slightest pretext/
 動輒得咎 动辄得咎 [dong4 zhe2 de2 jiu4] /faulted at every turn (idiom); can't get anything right/
 動量 动量 [dong4 liang4] /momentum/
-動量詞 动量词 [dong4 liang4 ci2] /verbal classifier (in Chinese grammar)/measure word applying mainly to verbs/
+動量詞 动量词 [dong4 liang4 ci2] /(Chinese grammar) verbal classifier; verbal measure word/
 動靜 动静 [dong4 jing4] /(detectable) movement; (sign of) activity/movement and stillness/
 動魄 动魄 [dong4 po4] /shocking; shattering/
 動魄驚心 动魄惊心 [dong4 po4 jing1 xin1] /see 驚心動魄|惊心动魄[jing1 xin1 dong4 po4]/
@@ -41116,7 +41117,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 心說 心说 [xin1 shuo1] /(coll.) to think to oneself/
 心跡 心迹 [xin1 ji4] /true motive/true feelings/
 心路 心路 [xin1 lu4] /scheme/artifice/tolerance/intention/motive/train of thought/brains/wit/ideas/
-心跳 心跳 [xin1 tiao4] /heartbeat/pulse/
+心跳 心跳 [xin1 tiao4] /to have one's heart beat or pound/heartbeat/
 心跳過緩 心跳过缓 [xin1 tiao4 guo4 huan3] /bradycardia/
 心軟 心软 [xin1 ruan3] /to be softhearted/to be tenderhearted/to be kindhearted/
 心軸 心轴 [xin1 zhou2] /central axis/spindle/
@@ -43965,7 +43966,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 成規 成规 [cheng2 gui1] /established rules/the beaten track/
 成親 成亲 [cheng2 qin1] /to get married/
 成話 成话 [cheng2 hua4] /to make sense/
-成語 成语 [cheng2 yu3] /Chinese set expression, typically of 4 characters, often alluding to a story or historical quotation; idiom; proverb; saying; adage (CL:條|条[tiao2],本[ben3],句[ju4])/
+成語 成语 [cheng2 yu3] /Chinese set expression, typically of 4 characters, often alluding to a story or historical quotation; idiom; proverb; saying; adage (CL:條|条[tiao2],句[ju4])/
 成語典故 成语典故 [cheng2 yu3 dian3 gu4] /historical or literary anecdote that gives rise to a saying/
 成語接龍 成语接龙 [cheng2 yu3 jie1 long2] /game where the last word of one idiom 成語|成语[cheng2 yu3] is the first of the next/
 成說 成说 [cheng2 shuo1] /accepted theory or formulation/
@@ -59628,7 +59629,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 機器翻譯 机器翻译 [ji1 qi4 fan1 yi4] /machine translation/
 機器腳踏車 机器脚踏车 [ji1 qi4 jiao3 ta4 che1] /(dialect) motorcycle/abbr. to 機車|机车[ji1 che1]/
 機型 机型 [ji1 xing2] /the specific model of a machine (e.g. cell phone model, laptop model, aircraft model)/
-機場 机场 [ji1 chang3] /airport; airfield/(slang) service provider for Shadowsocks or similar software for circumventing Internet censorship/CL:家[jia1],處|处[chu4]/
+機場 机场 [ji1 chang3] /airport; airfield (CL:座[zuo4],處|处[chu4])/(slang) service provider for Shadowsocks or similar software for circumventing Internet censorship (CL:家[jia1])/
 機場大廈 机场大厦 [ji1 chang3 da4 sha4] /airport terminal/
 機子 机子 [ji1 zi5] /machine/device/
 機宜 机宜 [ji1 yi2] /guidelines/what to do (under given circumstances)/
@@ -69673,6 +69674,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 烏恰 乌恰 [Wu1 qia4] /see 烏恰縣|乌恰县[Wu1 qia4 Xian4]/
 烏恰縣 乌恰县 [Wu1 qia4 Xian4] /Ulugqat, a county in Kizilsu Kyrgyz Autonomous Prefecture 克孜勒蘇柯爾克孜自治州|克孜勒苏柯尔克孜自治州[Ke4 zi1 le4 su1 Ke1 er3 ke4 zi1 Zi4 zhi4 zhou1], Xinjiang/
 烏托邦 乌托邦 [wu1 tuo1 bang1] /(loanword) utopia/
+烏拉 乌拉 [wu1 la1] /hooray; huzzah (loanword from Russian "Ура")/
 烏拉 乌拉 [wu4 la5] /leather shoe stuffed with Carex meyeriana 烏拉草|乌拉草[wu4 la5 cao3], worn in northeastern China during winter/
 烏拉圭 乌拉圭 [Wu1 la1 gui1] /Uruguay/
 烏拉爾 乌拉尔 [Wu1 la1 er3] /the Ural mountains in Russia, dividing Europe from Asia/
@@ -80721,6 +80723,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 神位 神位 [shen2 wei4] /spirit tablet/ancestral tablet/
 神佛 神佛 [Shen2 Fo2] /Gods and Buddhas/
 神作 神作 [shen2 zuo4] /(slang) masterpiece/
+神來之筆 神来之笔 [shen2 lai2 zhi1 bi3] /(idiom) a stroke of genius/
 神偷 神偷 [shen2 tou1] /master thief/
 神傷 神伤 [shen2 shang1] /depressed/dispirited/dejected/
 神像 神像 [shen2 xiang4] /likeness of a god or Buddha/(old) portrait of the deceased/
@@ -101310,10 +101313,11 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 話匣子 话匣子 [hua4 xia2 zi5] /phonograph or radio (old term)/chatterbox/talkative person/
 話卡 话卡 [hua4 ka3] /calling card (telephone)/
 話又說回來 话又说回来 [hua4 you4 shuo1 hui2 lai5] /(but) then again; (but) on the other hand/
+話嘮 话唠 [hua4 lao2] /variant of 話癆|话痨[hua4 lao2]/
 話本 话本 [hua4 ben3] /Song and Yuan literary form based on vernacular folk stories/
 話柄 话柄 [hua4 bing3] /a pretext for gossip/a matter for derision/
 話梅 话梅 [hua4 mei2] /plum candy/preserved plum/
-話癆 话痨 [hua4 lao2] /chatterer/
+話癆 话痨 [hua4 lao2] /(coll.) chatty; talkative/(coll.) chatterbox/
 話筒 话筒 [hua4 tong3] /microphone/(telephone) receiver; handset/megaphone/(fig.) mouthpiece; spokesperson/
 話舊 话旧 [hua4 jiu4] /to reminisce/
 話茬 话茬 [hua4 cha2] /tone of voice/topic/subject under discussion/
@@ -107989,7 +107993,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 這陣兒 这阵儿 [zhe4 zhen4 r5] /now/at present/at this juncture/
 這陣子 这阵子 [zhe4 zhen4 zi5] /now/at present/at this juncture/
 這類 这类 [zhe4 lei4] /this kind (of)/
-這麼 这么 [zhe4 me5] /so much/this much/how much?/this way/like this/
+這麼 这么 [zhe4 me5] /this way; like this/(indicating quantity or degree) so; this; such/
 這麼樣 这么样 [zhe4 me5 yang4] /thus/in this way/
 這麼著 这么着 [zhe4 me5 zhe5] /thus/in this way/like this/
 這麼點 这么点 [zhe4 me5 dian3] /such a small amount of (money, time etc)/
@@ -125358,7 +125362,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 龍爭虎鬥 龙争虎斗 [long2 zheng1 hu3 dou4] /lit. the dragon wars, the tiger battles (idiom); fierce battle between giants/
 龍王 龙王 [Long2 wang2] /Dragon King (mythology)/
 龍生九子 龙生九子 [long2 sheng1 jiu3 zi3] /lit. the dragon has nine sons (idiom); fig. all kinds of characters/good and bad intermingled/It takes all sorts to make a world./
-龍生龍，鳳生鳳 龙生龙，凤生凤 [long2 sheng1 long2 , feng4 sheng1 feng4] /lit. dragon births dragon, phoenix births phoenix (idiom)/fig. the apple doesn't fall far from the tree/
+龍生龍，鳳生鳳 龙生龙，凤生凤 [long2 sheng1 long2 , feng4 sheng1 feng4] /(proverb) (lit.) dragons beget dragons, phoenixes beget phoenixes/(fig.) the apple doesn't fall far from the tree/
+龍生龍，鳳生鳳，老鼠的兒子會打洞 龙生龙，凤生凤，老鼠的儿子会打洞 [long2 sheng1 long2 , feng4 sheng1 feng4 , lao3 shu3 de5 er2 zi4 hui4 da3 dong4] /(proverb) (lit.) dragons beget dragons, phoenixes beget phoenixes, and a rat's son knows how to dig holes/(fig.) the apple doesn't fall far from the tree/
 龍的傳人 龙的传人 [long2 de5 chuan2 ren2] /Descendants of the Dragon (i.e. Han Chinese)/
 龍眼 龙眼 [long2 yan3] /longan fruit/dragon eye fruit/Dimocarpus longan (botany)/CL:粒[li4]/
 龍種 龙种 [long2 zhong3] /emperor's offspring/
