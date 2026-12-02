@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125497
+#! entries=125498
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-11-30T03:03:10Z
-#! time=1796007790
+#! date=2026-11-30T21:46:55Z
+#! time=1796075215
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -43721,11 +43721,12 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 懸盪 悬荡 [xuan2 dang4] /to hang suspended; to dangle/(fig.) to be in limbo; to be in a state of uncertainty/
 懸空 悬空 [xuan2 kong1] /to hang in the air/suspended in midair/(fig.) uncertain/
 懸空寺 悬空寺 [Xuan2 kong1 Si4] /Xuankong Temple or Suspended Temple near Yanyuan in Shanxi/
+懸紅 悬红 [xuan2 hong2] /to offer a reward/
 懸索橋 悬索桥 [xuan2 suo3 qiao2] /suspension bridge/
 懸羊頭賣狗肉 悬羊头卖狗肉 [xuan2 yang2 tou2 mai4 gou3 rou4] /see 掛羊頭賣狗肉|挂羊头卖狗肉[gua4 yang2 tou2 mai4 gou3 rou4]/
 懸而未決 悬而未决 [xuan2 er2 wei4 jue2] /(idiom) pending a decision; hanging in the balance/
 懸臂 悬臂 [xuan2 bi4] /cantilever/
-懸賞 悬赏 [xuan2 shang3] /to offer a reward/bounty/
+懸賞 悬赏 [xuan2 shang3] /to offer a reward/
 懸賞令 悬赏令 [xuan2 shang3 ling4] /an order to post a reward (for the capture of a criminal)/
 懸雍垂 悬雍垂 [xuan2 yong1 chui2] /uvula (biology)/
 懺 忏 [chan4] /(bound form) to feel remorse/(bound form) scripture read to atone for sb's sins (from Sanskrit "ksama")/
@@ -103716,7 +103717,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 買官 买官 [mai3 guan1] /to buy an official title; to use wealth to acquire office/
 買官賣官 买官卖官 [mai3 guan1 mai4 guan1] /buying and selling of official positions/
 買家 买家 [mai3 jia1] /buyer/
-買帳 买帐 [mai3 zhang4] /to acknowledge sb as senior or superior (often in negative)/to accept (a version of events)/to buy it/
+買帳 买帐 [mai3 zhang4] /variant of 買賬|买账[mai3 zhang4]/
 買房 买房 [mai3 fang2] /to buy a house/
 買手 买手 [mai3 shou3] /buyer (for a retail business)/
 買斷 买断 [mai3 duan4] /to buy out/buyout/severance/
@@ -103732,7 +103733,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 買菜 买菜 [mai3 cai4] /to buy groceries/
 買賣 买卖 [mai3 mai4] /to buy and sell/
 買賣 买卖 [mai3 mai5] /purchase and sale; transaction/shop; store/
-買賬 买账 [mai3 zhang4] /variant of 買帳|买帐[mai3 zhang4]/
+買賬 买账 [mai3 zhang4] /(coll.) to defer to sb; to give sb face/(coll.) to be receptive; to accept sth; to go along with sth; to buy it/
 買路財 买路财 [mai3 lu4 cai2] /see 買路錢|买路钱[mai3 lu4 qian2]/
 買路錢 买路钱 [mai3 lu4 qian2] /money extorted by bandits in exchange for safe passage; illegal toll/(old) paper money strewn along the path of a funeral procession/
 買辦 买办 [mai3 ban4] /comprador/
