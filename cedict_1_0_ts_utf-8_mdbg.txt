@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125500
+#! entries=125521
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-02T23:34:53Z
-#! time=1796254493
+#! date=2026-12-04T05:59:43Z
+#! time=1796363983
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -2492,6 +2492,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 不忍 不忍 [bu4 ren3] /cannot bear to/
 不忍心 不忍心 [bu4 ren3 xin1] /can't bear to (do sth emotionally painful)/
 不忙 不忙 [bu4 mang2] /(polite formula) there's no hurry; take your time/
+不忠 不忠 [bu4 zhong1] /disloyal; unfaithful/
 不快 不快 [bu4 kuai4] /unhappy/in low spirits/(of a knife) not sharp/
 不忮不求 不忮不求 [bu4 zhi4 bu4 qiu2] /(idiom) to be free of jealousy or greed/to live a simple life, free from worldly desires/
 不念舊惡 不念旧恶 [bu4 nian4 jiu4 e4] /do not recall old grievances (idiom, from Analects); forgive and forget/
@@ -11265,6 +11266,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 內襯 内衬 [nei4 chen4] /lining (of a container etc) (engineering)/
 內視鏡 内视镜 [nei4 shi4 jing4] /endoscope/
 內觀 内观 [nei4 guan1] /to introspect/to examine oneself/(Buddhism) vipassana meditation (seeking insight into the true nature of reality)/
+內角 内角 [nei4 jiao3] /(geometry) interior angle/
 內訌 内讧 [nei4 hong4] /internal strife/
 內詳 内详 [nei4 xiang2] /name and address of the sender enclosed/details inside/
 內貿 内贸 [nei4 mao4] /domestic trade/
@@ -19073,6 +19075,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 另用 另用 [ling4 yong4] /diversion/
 另當別論 另当别论 [ling4 dang1 bie2 lun4] /to treat differently/another cup of tea/
 另眼相看 另眼相看 [ling4 yan3 xiang1 kan4] /to treat sb favorably/to view in a new light/
+另結新歡 另结新欢 [ling4 jie2 xin1 huan1] /(idiom) to take up with a new lover; to find a new romantic partner/
 另行 另行 [ling4 xing2] /(to do sth) separately; as a separate action/
 另行通知 另行通知 [ling4 xing2 tong1 zhi1] /to notify at a different time/to notify later/to give prior notice/
 另見 另见 [ling4 jian4] /cf./see also/
@@ -26863,6 +26866,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 壓板 压板 [ya4 ban3] /see-saw/
 壓根 压根 [ya4 gen1] /(mainly used in the negative) in the first place; absolutely; simply/
 壓根兒 压根儿 [ya4 gen1 r5] /erhua variant of 壓根|压根[ya4 gen1]/
+壓條 压条 [ya1 tiao2] /(horticulture) layering/
 壓榨 压榨 [ya1 zha4] /to press/to squeeze/to extract juice, oil etc by squeezing/
 壓歲錢 压岁钱 [ya1 sui4 qian2] /money given to children as a gift on Chinese New Year's Eve/
 壓死 压死 [ya1 si3] /to crush to death/
@@ -26895,6 +26899,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 壓電體 压电体 [ya1 dian4 ti3] /piezo-electric/
 壓韻 压韵 [ya1 yun4] /variant of 押韻|押韵[ya1 yun4]/
 壓馬路 压马路 [ya4 ma3 lu4] /variant of 軋馬路|轧马路[ya4 ma3 lu4]/Taiwan pr. [ya1 ma3 lu4]/
+壓驚 压惊 [ya1 jing1] /to help sb get over a fright (typically by offering them food or drink)/
 壔 壔 [dao3] /column/cylinder/
 壕 壕 [hao2] /moat/(military) trench/
 壕溝 壕沟 [hao2 gou1] /trench/moat/
@@ -27299,6 +27304,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 外袍 外袍 [wai4 pao2] /robe/
 外觀 外观 [wai4 guan1] /outward appearance/
 外觀設計 外观设计 [wai4 guan1 she4 ji4] /look/external appearance/design/overall brand look or logo that can be patented/
+外角 外角 [wai4 jiao3] /(geometry) exterior angle/
 外設 外设 [wai4 she4] /peripherals/
 外語 外语 [wai4 yu3] /foreign language/CL:門|门[men2]/
 外貌 外貌 [wai4 mao4] /profile/appearance/
@@ -28414,6 +28420,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 大肆攻擊 大肆攻击 [da4 si4 gong1 ji1] /to vilify sb wantonly/unrestrained attack (on sb)/
 大肆鼓吹 大肆鼓吹 [da4 si4 gu3 chui1] /to advocate vociferously/
 大肉 大肉 [da4 rou4] /pork/
+大肚婆 大肚婆 [da4 du4 po2] /(coll.) pregnant woman/
 大肚子 大肚子 [da4 du4 zi5] /pregnant/potbelly/big eater/
 大肚子經濟 大肚子经济 [da4 du4 zi5 jing1 ji4] /"Pregnancy-oriented Economy", new market conditions brought about by a predicted baby boom in China/
 大股東 大股东 [da4 gu3 dong1] /large stockholder; majority shareholder/
@@ -31431,6 +31438,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 孕吐 孕吐 [yun4 tu4] /morning sickness (during pregnancy)/
 孕婦 孕妇 [yun4 fu4] /pregnant woman/
 孕婦裝 孕妇装 [yun4 fu4 zhuang1] /maternity wear/
+孕媽 孕妈 [yun4 ma1] /(coll.) pregnant woman/
 孕嬰童 孕婴童 [yun4 ying1 tong2] /(market segment) maternity and early childhood/
 孕寶寶 孕宝宝 [yun4 bao3 bao3] /(coll.) child in the womb/
 孕期 孕期 [yun4 qi1] /pregnancy; gestation/
@@ -34918,7 +34926,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 小頭 小头 [xiao3 tou2] /the smaller part or share of sth/
 小題大作 小题大作 [xiao3 ti2 da4 zuo4] /variant of 小題大做|小题大做[xiao3 ti2 da4 zuo4]/
 小題大做 小题大做 [xiao3 ti2 da4 zuo4] /to make a big fuss over a minor issue (idiom)/
-小額融資 小额融资 [xiao3 e2 rong2 zi1] /microfinance/
 小顎 小颚 [xiao3 e4] /mandible (lower jaw)/
 小食 小食 [xiao3 shi2] /snack; nibbles/
 小食中心 小食中心 [xiao3 shi2 zhong1 xin1] /(Malaysia) food court/
@@ -36369,6 +36376,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 巉 巉 [chan2] /(literary) steep; rugged; jagged; precipitous/
 巋 岿 [kui1] /(bound form) lofty; towering/
 巋巍 岿巍 [kui1 wei1] /(literary) lofty; towering/
+巋然 岿然 [kui1 ran2] /(literary) towering; standing firm/
 巋然不動 岿然不动 [kui1 ran2 bu4 dong4] /(idiom) to stand firm; to remain unmoved/
 巍 巍 [wei1] /lofty/towering/Taiwan pr. [wei2]/
 巍山 巍山 [Wei1 shan1] /see 巍山彝族回族自治縣|巍山彝族回族自治县[Wei1 shan1 Yi2 zu2 Hui2 zu2 Zi4 zhi4 xian4]/
@@ -37694,7 +37702,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 幕後操縱 幕后操纵 [mu4 hou4 cao1 zong4] /to manipulate from behind the scenes/to pull the strings/
 幕後花絮 幕后花絮 [mu4 hou4 hua1 xu4] /(cinema, TV) behind-the-scenes footage; bonus features; making-of clips (e.g. bloopers, outtakes, cast interviews or production footage)/
 幕後黑手 幕后黑手 [mu4 hou4 hei1 shou3] /malign agent who manipulates from behind the scenes/hidden hand/
-幕牆 幕墙 [mu4 qiang2] /curtain wall (architecture)/
+幕牆 幕墙 [mu4 qiang2] /(architecture) curtain wall/
 幕間 幕间 [mu4 jian1] /interval (between acts in theater)/
 幗 帼 [guo2] /cap worn by women/feminine/
 幘 帻 [ze2] /turban/head-covering/
@@ -40498,6 +40506,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 御史 御史 [yu4 shi3] /imperial censor (formal title of a dynastic official)/
 御姐 御姐 [yu4 jie3] /(ACG) mature, assertive, and usu. sexy woman/
 御宅族 御宅族 [yu4 zhai2 zu2] /otaku, a Japanese term for people with obsessive interests such as anime, manga, and video games/see also 宅男[zhai2 nan2]/see also 宅女[zhai2 nu:3]/
+御守 御守 [yu4 shou3] /omamori (Japanese protective amulet)/
 御寶 御宝 [yu4 bao3] /imperial seal/
 御廚 御厨 [yu4 chu2] /imperial chef/imperial kitchen/
 御弟 御弟 [yu4 di4] /emperor's young brother/
@@ -41935,6 +41944,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 恐怖症 恐怖症 [kong3 bu4 zheng4] /phobia/
 恐怖組織 恐怖组织 [kong3 bu4 zu3 zhi1] /terrorist organization/
 恐怖襲擊 恐怖袭击 [kong3 bu4 xi2 ji1] /terrorist attack/
+恐怖谷 恐怖谷 [kong3 bu4 gu3] /uncanny valley/
+恐怖谷效應 恐怖谷效应 [kong3 bu4 gu3 xiao4 ying4] /uncanny valley effect/
 恐怖電影 恐怖电影 [kong3 bu4 dian4 ying3] /horror movie/
 恐慌 恐慌 [kong3 huang1] /panic/panicky/panic-stricken/
 恐慌發作 恐慌发作 [kong3 huang1 fa1 zuo4] /panic attack/
@@ -45517,7 +45528,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 把式 把式 [ba3 shi4] /person skilled in a trade/skill/
 把心放在肚子裡 把心放在肚子里 [ba3 xin1 fang4 zai4 du4 zi5 li3] /(coll.) to be completely at ease/
 把戲 把戏 [ba3 xi4] /acrobatics; jugglery/trick; ploy/
-把手 把手 [ba3 shou3] /to shake hands/
+把手 把手 [ba3 shou3] /(literary) to clasp each other's hands (as a gesture of friendship)/
 把手 把手 [ba3 shou5] /handle/grip/knob/
 把拔 把拔 [ba3 ba2] /(Tw) (slang) daddy (pun on 爸爸[ba4 ba5])/
 把持 把持 [ba3 chi2] /to control/to dominate/to monopolize/
@@ -47488,7 +47499,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 捲髮筒 卷发筒 [juan3 fa4 tong3] /hair roller/
 捲鬚 卷须 [juan3 xu1] /tendril/
 捶 捶 [chui2] /to beat (with a stick or one's fist); to thump; to pound/
-捶子 捶子 [chui2 zi5] /drum stick; bass drum mallet (CL:把[ba3])/
+捶子 捶子 [chui2 zi5] /hammer; mallet; drumstick (CL:把[ba3])/
 捶打 捶打 [chui2 da3] /to beat; to pound; to thump/
 捶擊 捶击 [chui2 ji1] /to beat; to thump/
 捶背 捶背 [chui2 bei4] /to massage sb's back by pounding it lightly with one's fists/
@@ -50609,6 +50620,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 放風箏 放风筝 [fang4 feng1 zheng5] /to fly a kite/
 放飛 放飞 [fang4 fei1] /to allow to fly/
 放飛機 放飞机 [fang4 fei1 ji1] /(coll.) to stand sb up/to fail to honor an agreement/
+放飛自我 放飞自我 [fang4 fei1 zi4 wo3] /to cast off one's inhibitions; to free oneself from restraints/
 放養 放养 [fang4 yang3] /to raise (livestock or poultry) in an open environment/to breed (fish, bees, silkworms etc) in a suitable environment; to culture (kelp etc)/to release (a captive animal) into the wild/
 放馬後炮 放马后炮 [fang4 ma3 hou4 pao4] /to fire after the horse has bolted (idiom); to act too late to be effective/
 放馬過來 放马过来 [fang4 ma3 guo4 lai2] /bring it on!/give me all you got!/
@@ -73373,6 +73385,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 玻璃 玻璃 [bo1 li5] /glass/CL:張|张[zhang1],塊|块[kuai4]/(slang) male homosexual/
 玻璃化 玻璃化 [bo1 li5 hua4] /vitrification/
 玻璃市 玻璃市 [Bo1 li2 shi4] /Perlis, state of Malaysia adjacent to Thailand, capital Kangar 加央[Jia1 yang1]/
+玻璃帷幕 玻璃帷幕 [bo1 li5 wei2 mu4] /(Tw) glass curtain wall/
+玻璃幕牆 玻璃幕墙 [bo1 li5 mu4 qiang2] /glass curtain wall/
 玻璃心 玻璃心 [bo1 li5 xin1] /(slang) overly sensitive/butthurt/
 玻璃杯 玻璃杯 [bo1 li5 bei1] /drinking glass/
 玻璃水 玻璃水 [bo1 li5 shui3] /windshield washer fluid/
@@ -78155,6 +78169,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 相勸 相劝 [xiang1 quan4] /to persuade/to exhort/to advise/
 相匹敵 相匹敌 [xiang1 pi3 di2] /to be a match for; to rival; to be comparable to/
 相反 相反 [xiang1 fan3] /opposite/contrary/
+相反數 相反数 [xiang1 fan3 shu4] /(math.) opposite (of a number); additive inverse/
 相合 相合 [xiang1 he2] /to conform to/to fit with/to be compatible with/
 相同 相同 [xiang1 tong2] /identical; same/
 相向 相向 [xiang1 xiang4] /facing one another; face-to-face/
@@ -81147,6 +81162,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 禥 禥 [qi2] /old variant of 祺[qi2]/
 禦 御 [yu4] /(bound form) to defend; to resist/
 禦夫座 御夫座 [Yu4 fu1 zuo4] /Auriga (constellation)/
+禦守 御守 [yu4 shou3] /(literary) to defend/
 禦寒 御寒 [yu4 han2] /to defend against the cold; to keep warm/
 禦敵 御敌 [yu4 di2] /armed enemy of the nation/enemy of the Emperor/fig. championship challenger/contender opposing champion in sporting contest/
 禧 禧 [xi3] /joy/
@@ -92129,6 +92145,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 自然之友 自然之友 [Zi4 ran2 zhi1 You3] /Friends of Nature (Chinese environmental NGO)/
 自然人 自然人 [zi4 ran2 ren2] /natural person (law)/see also 法人[fa3 ren2]/
 自然保護區 自然保护区 [zi4 ran2 bao3 hu4 qu1] /nature reserve/
+自然光 自然光 [zi4 ran2 guang1] /natural light/
 自然史 自然史 [zi4 ran2 shi3] /natural history (i.e. botany and zoology)/
 自然對數 自然对数 [zi4 ran2 dui4 shu4] /(math.) natural logarithm/
 自然層 自然层 [zi4 ran2 ceng2] /natural layer (in an archaeological dig)/
@@ -94600,6 +94617,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 莫明其妙 莫明其妙 [mo4 ming2 qi2 miao4] /variant of 莫名其妙[mo4 ming2 qi2 miao4]/
 莫札特 莫札特 [Mo4 zha2 te4] /Wolfgang Amadeus Mozart (1756-1791), Austrian composer (Tw)/
 莫桑比克 莫桑比克 [Mo4 sang1 bi3 ke4] /Mozambique/
+莫比烏斯環 莫比乌斯环 [mo4 bi3 wu1 si1 huan2] /Möbius strip/
 莫泊桑 莫泊桑 [Mo4 bo2 sang1] /Guy de Maupassant (1850-1893), French novelist and short story writer/
 莫洛尼 莫洛尼 [Mo4 luo4 ni2] /Moroni, capital of Comoros (Tw)/
 莫測高深 莫测高深 [mo4 ce4 gao1 shen1] /enigmatic/beyond one's depth/unfathomable/
@@ -101281,7 +101299,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 詬病 诟病 [gou4 bing4] /to denounce/to castigate/
 詬罵 诟骂 [gou4 ma4] /to revile/to abuse verbally/
 詭 诡 [gui3] /(bound form) sly; crafty/(literary) weird; bizarre/(literary) contradictory; inconsistent/
-詭異 诡异 [gui3 yi4] /strange/weird/
+詭異 诡异 [gui3 yi4] /strange; weird; eerie/
+詭異谷 诡异谷 [gui3 yi4 gu3] /uncanny valley/
 詭祕 诡秘 [gui3 mi4] /secretive/furtive/surreptitious/
 詭笑 诡笑 [gui3 xiao4] /smirk/insincere smile/
 詭計 诡计 [gui3 ji4] /trick/ruse/crafty scheme/
@@ -108056,6 +108075,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 通布圖 通布图 [Tong1 bu4 tu2] /Timbuktoo (town in Mali)/
 通常 通常 [tong1 chang2] /regular; usual; normal/usually; normally/
 通往 通往 [tong1 wang3] /to lead to/
+通徑 通径 [tong1 jing4] /(math.) latus rectum (of a conic section)/
 通徹 通彻 [tong1 che4] /to understand completely/
 通心粉 通心粉 [tong1 xin1 fen3] /macaroni/
 通心菜 通心菜 [tong1 xin1 cai4] /see 空心菜[kong1 xin1 cai4]/
@@ -116763,6 +116783,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 離心分離機 离心分离机 [li2 xin1 fen1 li2 ji1] /centrifuge/
 離心力 离心力 [li2 xin1 li4] /centrifugal force/
 離心機 离心机 [li2 xin1 ji1] /centrifuge/
+離心率 离心率 [li2 xin1 lu:4] /(math.) eccentricity (of a conic section)/
 離情別緒 离情别绪 [li2 qing2 bie2 xu4] /sad feeling at separation (idiom)/
 離愁 离愁 [li2 chou2] /parting sorrow/pain of separation/
 離散 离散 [li2 san4] /(of family members) separated from one another; scattered about; dispersed/(math.) discrete/
@@ -121580,7 +121601,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 驗算 验算 [yan4 suan4] /to verify a calculation/a double-check/
 驗血 验血 [yan4 xie3] /to do a blood test/to have one's blood tested/
 驗證 验证 [yan4 zheng4] /to inspect and verify/experimental verification/to validate (a theory)/to authenticate/
-驗證碼 验证码 [yan4 zheng4 ma3] /verification code/CAPTCHA, a type of challenge-response test (computing)/
+驗證碼 验证码 [yan4 zheng4 ma3] /(computing) verification code/
 驗貨 验货 [yan4 huo4] /inspection of goods/
 驗資 验资 [yan4 zi1] /capital verification/certification of registered capital/
 驗鈔器 验钞器 [yan4 chao1 qi4] /money counter and counterfeit detection machine/
@@ -122027,7 +122048,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 高城深池 高城深池 [gao1 cheng2 shen1 chi2] /high walls and deep moat (idiom); impenetrable defense/
 高堂 高堂 [gao1 tang2] /main hall/honorific for one's parents (old)/
 高塔 高塔 [gao1 ta3] /tower/CL:座[zuo4]/
-高壓 高压 [gao1 ya1] /(physics) high pressure/(meteorology) high atmospheric pressure/high voltage/systolic blood pressure/high-handed; oppressive/
+高壓 高压 [gao1 ya1] /(physics) high pressure/(meteorology) high atmospheric pressure/high voltage/systolic blood pressure/high-handed; oppressive/(horticulture) air layering (abbr. for 高空壓條|高空压条[gao1 kong1 ya1 tiao2])/
 高壓手段 高压手段 [gao1 ya1 shou3 duan4] /high-handed (measures)/with a heavy hand/
 高壓氧 高压氧 [gao1 ya1 yang3] /hyperbaric oxygen/hyperbaric oxygenation/also abbr. for 高壓氧治療|高压氧治疗[gao1 ya1 yang3 zhi4 liao2], hyperbaric therapy/
 高壓氧治療 高压氧治疗 [gao1 ya1 yang3 zhi4 liao2] /hyperbaric medicine/hyperbaric oxygen therapy (HBOT)/also 高壓氧療法|高压氧疗法[gao1 ya1 yang3 liao2 fa3]/
