@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125521
+#! entries=125527
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-04T05:59:43Z
-#! time=1796363983
+#! date=2026-12-05T08:26:49Z
+#! time=1796459209
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -1005,7 +1005,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 一顆老鼠屎壞了一鍋湯 一颗老鼠屎坏了一锅汤 [yi1 ke1 lao3 shu3 shi3 huai4 le5 yi1 guo1 tang1] /lit. one pellet of rat feces spoiled the whole pot of soup (idiom)/fig. one bad apple can spoil the whole bunch/
 一顆老鼠屎壞了一鍋粥 一颗老鼠屎坏了一锅粥 [yi1 ke1 lao3 shu3 shi3 huai4 le5 yi1 guo1 zhou1] /see 一粒老鼠屎壞了一鍋粥|一粒老鼠屎坏了一锅粥[yi1 li4 lao3 shu3 shi3 huai4 le5 yi1 guo1 zhou1]/
 一類 一类 [yi1 lei4] /same type/category 1 (i.e. class A)/
-一類保護動物 一类保护动物 [yi1 lei4 bao3 hu4 dong4 wu4] /class A protected animal/
 一顰一笑 一颦一笑 [yi1 pin2 yi1 xiao4] /every frown and every smile/
 一飲而盡 一饮而尽 [yi1 yin3 er2 jin4] /to drain the cup in one gulp (idiom)/
 一飽眼福 一饱眼福 [yi1 bao3 yan3 fu2] /to feast one's eyes on (idiom)/
@@ -8232,6 +8231,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 保護人 保护人 [bao3 hu4 ren2] /guardian/carer/patron/
 保護傘 保护伞 [bao3 hu4 san3] /protective umbrella/fig. person affording protection (esp. corrupt)/
 保護劑 保护剂 [bao3 hu4 ji4] /protective agent/
+保護動物 保护动物 [bao3 hu4 dong4 wu4] /protected animal/
 保護區 保护区 [bao3 hu4 qu1] /conservation district/CL:個|个[ge4],片[pian4]/
 保護國 保护国 [bao3 hu4 guo2] /protectorate/
 保護性 保护性 [bao3 hu4 xing4] /protective/
@@ -9502,6 +9502,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 偽 伪 [wei3] /false/fake/forged/bogus/(prefix) pseudo-/Taiwan pr. [wei4]/
 偽代碼 伪代码 [wei3 dai4 ma3] /pseudocode/
 偽劣 伪劣 [wei3 lie4] /inferior/false/
+偽史 伪史 [wei3 shi3] /pseudo-history/
 偽君子 伪君子 [wei3 jun1 zi3] /hypocrite/
 偽命題 伪命题 [wei3 ming4 ti2] /false proposition/fundamentally flawed notion/(in popular usage, can also refer to anything based on a flawed notion, such as a false dichotomy or a question that starts with a false premise)/
 偽善 伪善 [wei3 shan4] /hypocritical/
@@ -13317,7 +13318,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 出老千 出老千 [chu1 lao3 qian1] /to cheat (in gambling)/
 出聲 出声 [chu1 sheng1] /to make a sound/to speak/to cry out/
 出脫 出脱 [chu1 tuo1] /to manage to sell/to dispose of sth (by selling)/to get property off one's hands/to find excuses (to get off a charge)/to extricate sb (from trouble)/to vindicate/to become prettier (of child)/
-出自 出自 [chu1 zi4] /to come from/
+出自 出自 [chu1 zi4] /to come from; to originate from/
 出自肺腑 出自肺腑 [chu1 zi4 fei4 fu3] /from the bottom of one's heart (idiom)/
 出臭子兒 出臭子儿 [chu1 chou4 zi3 r5] /to make a bad move (in a game of chess)/
 出臺 出台 [chu1 tai2] /to officially launch (a policy, program etc)/to appear on stage/to appear publicly/(of a bar girl) to leave with a client/
@@ -27212,6 +27213,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 外孫女兒 外孙女儿 [wai4 sun1 nu:3 r5] /granddaughter (one's daughter's daughter)/
 外孫子 外孙子 [wai4 sun1 zi5] /(coll.) daughter's son/grandson/
 外宣 外宣 [wai4 xuan1] /(abbr. for 對外宣傳|对外宣传[dui4 wai4 xuan1 chuan2]) (one's own) international public relations efforts/(another nation's) external propaganda/
+外室 外室 [wai4 shi4] /(literary) mistress or concubine living apart from the man's household/
 外寬內忌 外宽内忌 [wai4 kuan1 nei4 ji4] /magnanimous on the outside, but hateful on the inside (idiom)/
 外展訓練 外展训练 [wai4 zhan3 xun4 lian4] /outdoor education program/
 外層 外层 [wai4 ceng2] /outer layer/outer shell/
@@ -53332,6 +53334,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 星巴克 星巴克 [Xing1 ba1 ke4] /Starbucks, US coffee shop chain/
 星座 星座 [xing1 zuo4] /constellation/astrological sign/
 星座運勢 星座运势 [xing1 zuo4 yun4 shi4] /(Western-style) horoscope/
+星探 星探 [xing1 tan4] /talent scout (in the entertainment industry)/
 星斗 星斗 [xing1 dou3] /stars/
 星星 星星 [xing1 xing5] /(coll.) a star; the stars in the sky/
 星星之火 星星之火 [xing1 xing5 zhi1 huo3] /a single spark (idiom); an insignificant cause can have a massive effect/
@@ -58872,6 +58875,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 榆社 榆社 [Yu2 she4] /see 榆社縣|榆社县[Yu2 she4 Xian4]/
 榆社縣 榆社县 [Yu2 she4 Xian4] /Yushe, a county in Jinzhong City 晉中市|晋中市[Jin4 zhong1 Shi4], Shanxi/
 榆罔 榆罔 [Yu2 wang3] /Yuwang (c. 2000 BC), last of the legendary Flame Emperors 炎帝[Yan2 di4], defeated by the Yellow Emperor 黃帝|黄帝[Huang2 di4]/
+榆錢 榆钱 [yu2 qian2] /elm samaras (coin-shaped winged fruits)/
 榆陽 榆阳 [Yu2 yang2] /see 榆陽區|榆阳区[Yu2 yang2 Qu1]/
 榆陽區 榆阳区 [Yu2 yang2 Qu1] /Yuyang, a district of Yulin City 榆林市[Yu2 lin2 Shi4], Shaanxi/
 榎 榎 [jia3] /(evergreen shrub)/Celtis sinensis/
@@ -67277,7 +67281,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 源源本本 源源本本 [yuan2 yuan2 ben3 ben3] /variant of 原原本本[yuan2 yuan2 ben3 ben3]/
 源碼 源码 [yuan2 ma3] /source code (computing)/
 源程序 源程序 [yuan2 cheng2 xu4] /source code (computing)/
-源自 源自 [yuan2 zi4] /to originate from/
+源自 源自 [yuan2 zi4] /to originate from; to stem from/
 源賴朝 源赖朝 [Yuan2 Lai4 chao2] /MINAMOTO no Yoritomo (1147-1199), Japanese warlord and founder of the Kamakura shogunate 鐮倉幕府|镰仓幕府[Lian2 cang1 mu4 fu3]/
 源起 源起 [yuan2 qi3] /to originate/
 源遠流長 源远流长 [yuan2 yuan3 liu2 chang2] /(idiom) of long standing; with a long history; stretching back to ancient times/
@@ -88918,6 +88922,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 老樣子 老样子 [lao3 yang4 zi5] /old situation/things as they were/
 老歌 老歌 [lao3 ge1] /oldie (song)/
 老死 老死 [lao3 si3] /to die of old age/
+老死不相往來 老死不相往来 [lao3 si3 bu4 xiang1 wang3 lai2] /(idiom) to have little or nothing to do with each other; to have no contact with each other for the rest of their lives/
 老殘遊記 老残游记 [Lao3 Can2 You2 ji4] /The Travels of Lao Tsan, novel by late Qing novelist Liu E 劉鶚|刘鹗[Liu2 E4]/
 老母 老母 [lao3 mu3] /(coll.) mother; mom/(literary) elderly mother/
 老毛子 老毛子 [lao3 mao2 zi5] /Westerner (esp. a Russian) (derog.)/
@@ -121626,6 +121631,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 驚嘆號 惊叹号 [jing1 tan4 hao4] /exclamation point; exclamation mark (!)/
 驚嚇 惊吓 [jing1 xia4] /to frighten/to horrify/to terrify/
 驚夢 惊梦 [jing1 meng4] /to awaken from a dream/
+驚天 惊天 [jing1 tian1] /very shocking; mind-blowing/
 驚天動地 惊天动地 [jing1 tian1 dong4 di4] /(idiom) world-shaking/
 驚奇 惊奇 [jing1 qi2] /to be amazed/to be surprised/to wonder/
 驚師動眾 惊师动众 [jing1 shi1 dong4 zhong4] /to alarm everyone/to scandalize the public/
@@ -125387,7 +125393,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 龍王 龙王 [Long2 wang2] /Dragon King (mythology)/
 龍生九子 龙生九子 [long2 sheng1 jiu3 zi3] /lit. the dragon has nine sons (idiom); fig. all kinds of characters/good and bad intermingled/It takes all sorts to make a world./
 龍生龍，鳳生鳳 龙生龙，凤生凤 [long2 sheng1 long2 , feng4 sheng1 feng4] /(proverb) (lit.) dragons beget dragons, phoenixes beget phoenixes/(fig.) the apple doesn't fall far from the tree/
-龍生龍，鳳生鳳，老鼠的兒子會打洞 龙生龙，凤生凤，老鼠的儿子会打洞 [long2 sheng1 long2 , feng4 sheng1 feng4 , lao3 shu3 de5 er2 zi4 hui4 da3 dong4] /(proverb) (lit.) dragons beget dragons, phoenixes beget phoenixes, and a rat's son knows how to dig holes/(fig.) the apple doesn't fall far from the tree/
+龍生龍，鳳生鳳，老鼠的兒子會打洞 龙生龙，凤生凤，老鼠的儿子会打洞 [long2 sheng1 long2 , feng4 sheng1 feng4 , lao3 shu3 de5 er2 zi5 hui4 da3 dong4] /(proverb) (lit.) dragons beget dragons, phoenixes beget phoenixes, and a rat's son knows how to dig holes/(fig.) the apple doesn't fall far from the tree/
 龍的傳人 龙的传人 [long2 de5 chuan2 ren2] /Descendants of the Dragon (i.e. Han Chinese)/
 龍眼 龙眼 [long2 yan3] /longan fruit/dragon eye fruit/Dimocarpus longan (botany)/CL:粒[li4]/
 龍種 龙种 [long2 zhong3] /emperor's offspring/
