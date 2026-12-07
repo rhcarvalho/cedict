@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125552
+#! entries=125557
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-06T07:40:29Z
-#! time=1796542829
+#! date=2026-12-07T06:04:36Z
+#! time=1796623476
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -2498,7 +2498,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 不忿 不忿 [bu4 fen4] /unsatisfied/unconvinced/indignant/
 不怎麼 不怎么 [bu4 zen3 me5] /not very/not particularly/
 不怎麼樣 不怎么样 [bu4 zen3 me5 yang4] /not up to much/very indifferent/nothing great about it/nothing good to be said about it/
-不怒而威 不怒而威 [bu4 nu4 er2 wei1] /(idiom) to have an aura of authority; to have a commanding presence/
+不怒而威 不怒而威 [bu4 nu4 er2 wei1] /see 不怒自威[bu4 nu4 zi4 wei1]/
+不怒自威 不怒自威 [bu4 nu4 zi4 wei1] /(idiom) to have an aura of authority; to have a commanding presence/
 不怕 不怕 [bu4 pa4] /fearless/not worried (by setbacks or difficulties)/even if/even though/
 不怕一萬，就怕萬一 不怕一万，就怕万一 [bu4 pa4 yi1 wan4 , jiu4 pa4 wan4 yi1] /better to be safe than sorry (proverb)/to be prepared just in case/
 不怕不識貨，只怕貨比貨 不怕不识货，只怕货比货 [bu4 pa4 bu4 shi2 huo4 , zhi3 pa4 huo4 bi3 huo4] /lit. don't worry about not knowing goods, but about comparing them (proverb)/fig. goods' (or person's) true value can only be determined through comparison/
@@ -4211,6 +4212,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 乘勝 乘胜 [cheng2 sheng4] /to follow up a victory/to pursue retreating enemy/
 乘勝追擊 乘胜追击 [cheng2 sheng4 zhui1 ji1] /to follow up a victory and press home the attack/to pursue retreating enemy/
 乘勢 乘势 [cheng2 shi4] /to seize the opportunity/to strike while the iron is hot/
+乘員 乘员 [cheng2 yuan2] /crew member; passenger/
 乘坐 乘坐 [cheng2 zuo4] /to take (a ship, plane etc); to ride (in a train or other vehicle)/
 乘堅策肥 乘坚策肥 [cheng2 jian1 ce4 fei2] /to live in luxury/lit. to ride a solid carriage pulled by fat horses/
 乘客 乘客 [cheng2 ke4] /passenger/
@@ -30984,6 +30986,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 婚約 婚约 [hun1 yue1] /engagement/wedding contract/
 婚紗 婚纱 [hun1 sha1] /wedding dress/
 婚紗攝影 婚纱摄影 [hun1 sha1 she4 ying3] /wedding photos (done in studio, kit and caboodle taken care of by the studio)/
+婚紗照 婚纱照 [hun1 sha1 zhao4] /photographic portrait in wedding attire (typically taken well before the wedding)/
 婚育 婚育 [hun1 yu4] /marriage and childbirth/
 婚變 婚变 [hun1 bian4] /marriage upheaval (infidelity, divorce etc)/marriage breakup/
 婚車 婚车 [hun1 che1] /wedding car/
@@ -43898,7 +43901,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 成吉思汗 成吉思汗 [Cheng2 ji2 si1 han2] /Genghis Khan (1162-1227), founder and ruler of the Mongol Empire/
 成名 成名 [cheng2 ming2] /to make one's name; to become famous/
 成名作 成名作 [cheng2 ming2 zuo4] /seminal work that propels a writer (or artist, composer etc) to fame/
-成品 成品 [cheng2 pin3] /finished goods/a finished product/
+成品 成品 [cheng2 pin3] /finished product; finished goods/
 成品油 成品油 [cheng2 pin3 you2] /refined oil/
 成員 成员 [cheng2 yuan2] /member/
 成員國 成员国 [cheng2 yuan2 guo2] /member country/
@@ -55510,6 +55513,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 望而卻步 望而却步 [wang4 er2 que4 bu4] /(lit.) to shrink back at the sight of (sth daunting) (idiom)/(fig.) to be deterred/
 望而生畏 望而生畏 [wang4 er2 sheng1 wei4] /(idiom) to feel intimidated/
 望而興嘆 望而兴叹 [wang4 er2 xing1 tan4] /to sigh (in dismay, admiration etc)/
+望聞問切 望闻问切 [wang4 wen2 wen4 qie4] /(idiom) to observe, listen and smell, question, and palpate (diagnostic methods used in TCM)/
 望花 望花 [Wang4 hua1] /see 望花區|望花区[Wang4 hua1 Qu1]/
 望花區 望花区 [Wang4 hua1 Qu1] /Wanghua, a district of Fushun City 撫順市|抚顺市[Fu3 shun4 Shi4], Liaoning/
 望見 望见 [wang4 jian4] /to espy/to spot/
@@ -76416,7 +76420,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 登機門 登机门 [deng1 ji1 men2] /boarding gate/
 登臨 登临 [deng1 lin2] /to visit places famous for their scenery/
 登臺表演 登台表演 [deng1 tai2 biao3 yan3] /to go on stage/
-登記 登记 [deng1 ji4] /to register (one's name)/
+登記 登记 [deng1 ji4] /to register; to record (information)/(of a couple) to register one's marriage/
 登記員 登记员 [deng1 ji4 yuan2] /registrar/
 登記用戶 登记用户 [deng1 ji4 yong4 hu4] /registered user/
 登記表 登记表 [deng1 ji4 biao3] /registration form/
@@ -78354,7 +78358,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 省卻 省却 [sheng3 que4] /to save/to get rid of (so saving space)/
 省去 省去 [sheng3 qu4] /to omit/to dispense with/to make unnecesary/to save (time, trouble etc)/
 省吃儉用 省吃俭用 [sheng3 chi1 jian3 yong4] /(idiom) to live frugally/
-省垣 省垣 [sheng3 yuan2] /a provincial capital/
+省垣 省垣 [sheng3 yuan2] /(literary) provincial capital/
 省城 省城 [sheng3 cheng2] /provincial capital/
 省委 省委 [sheng3 wei3] /provincial Party committee/
 省字號 省字号 [sheng3 zi4 hao4] /an apostrophe (punct.)/
@@ -78365,7 +78369,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 省悟 省悟 [xing3 wu4] /to wake up to reality/to come to oneself/to realize/to see the truth/
 省會 省会 [sheng3 hui4] /provincial capital/
 省油的燈 省油的灯 [sheng3 you2 de5 deng1] /sb who is easy to deal with (usu. in the negative, e.g. after 不是[bu4 shi4])/
-省治 省治 [sheng3 zhi4] /a provincial capital/
+省治 省治 [sheng3 zhi4] /(old) provincial capital/
 省流 省流 [sheng3 liu2] /to conserve mobile data; to minimize mobile data usage (abbr. for 省流量[sheng3 liu2 liang4])/
 省港澳 省港澳 [sheng3 Gang3 Ao4] /abbr. for the economic region of Guangdong Province (or Guangzhou), Hong Kong and Macao/
 省界 省界 [sheng3 jie4] /provincial boundary/
@@ -116440,6 +116444,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 雙塔區 双塔区 [Shuang1 ta3 Qu1] /Shuangta, a district of Chaoyang City 朝陽市|朝阳市[Chao2 yang2 Shi4], Liaoning/
 雙套 双套 [shuang1 tao4] /double set/diploid/
 雙子 双子 [Shuang1 zi3] /Gemini (star sign)/
+雙子塔 双子塔 [shuang1 zi3 ta3] /twin towers/
 雙子座 双子座 [Shuang1 zi3 zuo4] /Gemini (constellation and sign of the zodiac)/
 雙子星 双子星 [shuang1 zi3 xing1] /(astronomy) binary star/(fig.) two prominent entities regarded as a pair (often complementary or in rivalry)/
 雙子葉 双子叶 [shuang1 zi3 ye4] /dicotyledon (plant family distinguished by two embryonic leaves, includes daisies, broadleaved trees, herbaceous plants)/
