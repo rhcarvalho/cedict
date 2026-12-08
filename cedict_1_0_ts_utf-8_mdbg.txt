@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125557
+#! entries=125565
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-07T06:04:36Z
-#! time=1796623476
+#! date=2026-12-08T05:33:56Z
+#! time=1796708036
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -7522,6 +7522,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 作踐 作践 [zuo4 jian4] /to ill-use/to humiliate/to degrade/to ruin/also pr. [zuo2 jian4]/
 作輟 作辍 [zuo4 chuo4] /now working, now stopping/
 作陪 作陪 [zuo4 pei2] /to attend (a banquet etc) to keep a chief guest company/
+作響 作响 [zuo4 xiang3] /to make a sound/
 作風 作风 [zuo4 feng1] /style/style of work/way/
 作風正派 作风正派 [zuo4 feng1 zheng4 pai4] /to be honest and upright/to have moral integrity/
 作馬 作马 [zuo4 ma3] /sawhorse/
@@ -16728,6 +16729,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 千差萬別 千差万别 [qian1 cha1 wan4 bie2] /(idiom) extremely diverse/to vary greatly/
 千帕 千帕 [qian1 pa4] /kilopascal (kPa, unit of pressure)/
 千年 千年 [qian1 nian2] /millennium/
+千年殺 千年杀 [qian1 nian2 sha1] /prank involving poking sb sharply in the anus from behind (name popularized by the manga and anime series "Naruto")/
 千恩萬謝 千恩万谢 [qian1 en1 wan4 xie4] /(idiom) to thank profusely; to express deep gratitude/
 千慮一失 千虑一失 [qian1 lu:4 yi1 shi1] /reflect a thousand times and you can still make a mistake (idiom); to err is human/
 千慮一得 千虑一得 [qian1 lu:4 yi1 de2] /a thousand tries leads to one success (idiom, humble expr.); Even without any notable ability on my part, I may still get it right sometimes by good luck./
@@ -35332,6 +35334,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 尿布疹 尿布疹 [niao4 bu4 zhen3] /diaper rash/
 尿床 尿床 [niao4 chuang2] /to wet the bed/
 尿急 尿急 [niao4 ji2] /urinary urgency/
+尿性 尿性 [niao4 xing4] /(dialect) gutsy; tough; unyielding; formidable/(coll.) nature; characteristic behavior; habitual tendencies (often disparaging)/
 尿意 尿意 [niao4 yi4] /an urge to urinate/
 尿樣 尿样 [niao4 yang4] /urine sample/
 尿檢 尿检 [niao4 jian3] /urine test/urinalysis/to do a urine test/
@@ -49868,7 +49871,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 擬態 拟态 [ni3 tai4] /(biol.) mimicry/(protective) mimicry/camouflage/
 擬於不倫 拟于不伦 [ni3 yu2 bu4 lun2] /to draw an impossible comparison/
 擬游隼 拟游隼 [ni3 you2 sun3] /(bird species of China) Barbary falcon (Falco pelegrinoides)/
-擬球 拟球 [ni3 qiu2] /(math.) pseudosphere, a surface in ordinary space of constant negative curvature/
 擬稿 拟稿 [ni3 gao3] /to draft (a statement)/
 擬聲 拟声 [ni3 sheng1] /onomatopoeia/
 擬聲唱法 拟声唱法 [ni3 sheng1 chang4 fa3] /scat singing/
@@ -52536,7 +52538,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 旁遮普省 旁遮普省 [Pang2 zhe1 pu3 sheng3] /Punjab province of Pakistan/
 旁遮普邦 旁遮普邦 [Pang2 zhe1 pu3 bang1] /Punjab state in northwest India bordering Pakistan/
 旁邊 旁边 [pang2 bian1] /side; adjacent place/
-旁邊兒 旁边儿 [pang2 bian1 r5] /erhua variant of 旁邊|旁边[pang2 bian1]/
+旁邊兒 旁边儿 [pang2 bian1 r5] /erhua form of 旁邊|旁边[pang2 bian1]/
 旁門 旁门 [pang2 men2] /side door/
 旁門左道 旁门左道 [pang2 men2 zuo3 dao4] /dissenting religious sect (idiom); heretical school of opinion/dissident group/
 旁騖 旁骛 [pang2 wu4] /to be inattentive/to be distracted by sth/
@@ -52979,6 +52981,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 旬首 旬首 [xun2 shou3] /start of a ten day period/
 旭 旭 [xu4] /dawn/rising sun/
 旭日 旭日 [xu4 ri4] /the rising sun/
+旭日旗 旭日旗 [xu4 ri4 qi2] /Rising Sun Flag (Japanese flag depicting a red sun with radiating rays)/
 旭日東升 旭日东升 [xu4 ri4 dong1 sheng1] /(idiom) the morning sun rises in the eastern sky (fig. suggesting vitality and hope)/
 旮 旮 [ga1] /used in 旮旯[ga1 la2]/
 旮旯 旮旯 [ga1 la2] /corner/nook/recess/out-of-the-way place/
@@ -70058,6 +70061,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 無奇不有 无奇不有 [wu2 qi2 bu4 you3] /nothing is too bizarre/full of extraordinary things/
 無奈 无奈 [wu2 nai4] /to have no alternative/frustrated/exasperated/helpless/(conjunction) but unfortunately/
 無奸不商 无奸不商 [wu2 jian1 bu4 shang1] /all businessmen are evil (idiom)/
+無妄之災 无妄之灾 [wu2 wang4 zhi1 zai1] /(idiom) unexpected and undeserved misfortune/
 無妨 无妨 [wu2 fang2] /no harm (in doing it)/One might as well./It won't hurt./no matter/it's no bother/
 無孔不鑽 无孔不钻 [wu2 kong3 bu4 zuan1] /lit. leave no hole undrilled (idiom); to latch on to every opportunity/
 無字碑 无字碑 [wu2 zi4 bei1] /stone tablet without inscription/blank stele/
@@ -70710,6 +70714,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 煩雜 烦杂 [fan2 za2] /many and disorderly/muddled/
 煬 炀 [yang2] /molten/smelt/
 煮 煮 [zhu3] /to cook/to boil/
+煮啤酒 煮啤酒 [zhu3 pi2 jiu3] /mulled beer/
 煮沸 煮沸 [zhu3 fei4] /to boil/
 煮法 煮法 [zhu3 fa3] /cooking method/
 煮熟 煮熟 [zhu3 shou2] /to boil thoroughly/to cook thoroughly/
@@ -71386,7 +71391,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 爆胎 爆胎 [bao4 tai1] /(of a car, bike etc) to get a flat tire/
 爆艙 爆舱 [bao4 cang1] /to run out of cargo space (on a ship or plane)/
 爆花 爆花 [bao4 hua1] /see 爆米花[bao4 mi3 hua1]/
-爆菊花 爆菊花 [bao4 ju2 hua1] /(slang) to stick sth up the anus/to have anal intercourse/
+爆菊 爆菊 [bao4 ju2] /see 爆菊花[bao4 ju2 hua1]/
+爆菊花 爆菊花 [bao4 ju2 hua1] /(vulgar) to poke or penetrate sb's anus; to have anal sex/
 爆表 爆表 [bao4 biao3] /off the charts/extreme/beyond the normal range of measurement/
 爆裂 爆裂 [bao4 lie4] /to rupture/to burst/to explode/
 爆裂物 爆裂物 [bao4 lie4 wu4] /explosives/
@@ -79183,6 +79189,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 知乎 知乎 [Zhi1 hu1] /Zhihu, Chinese Q&A website modeled on Quora, at zhihu.com, launched in Jan 2011/
 知了 知了 [zhi1 liao3] /cicada (onom.)/
 知了猴 知了猴 [zhi1 liao3 hou2] /(coll.) newly-emerged cicada nymph/
+知事 知事 [zhi1 shi4] /governor of a Japanese prefecture or South Korean province/(historical) county magistrate (in the early Republic of China)/(literary) sensible; reasonable/
 知交 知交 [zhi1 jiao1] /intimate friend/
 知人善任 知人善任 [zhi1 ren2 shan4 ren4] /(idiom) expert at appointing people according to their abilities; to put the right people in the right places/
 知人善用 知人善用 [zhi1 ren2 shan4 yong4] /see 知人善任[zhi1 ren2 shan4 ren4]/
@@ -79920,7 +79927,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 硫酸鋁 硫酸铝 [liu2 suan1 lu:3] /aluminum sulfate/
 硫酸鋇 硫酸钡 [liu2 suan1 bei4] /barium sulfate/
 硫酸鎂 硫酸镁 [liu2 suan1 mei3] /magnesium sulfate/
-硫酸鐵 硫酸铁 [liu2 suan1 tie3] /ferrous sulfate/
+硫酸鐵 硫酸铁 [liu2 suan1 tie3] /iron(III) sulfate; ferric sulfate/
 硫酸鹽 硫酸盐 [liu2 suan1 yan2] /sulfate/
 硫醇 硫醇 [liu2 chun2] /thiol (chemistry)/
 硫黃 硫黄 [liu2 huang2] /sulfur/
@@ -97153,13 +97160,12 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 虛擬 虚拟 [xu1 ni3] /to imagine; to make up/fictitious; theoretical; hypothetical/(computing) to emulate/(computing) virtual/
 虛擬實境 虚拟实境 [xu1 ni3 shi2 jing4] /virtual reality (Tw)/
 虛擬專用網絡 虚拟专用网络 [xu1 ni3 zhuan1 yong4 wang3 luo4] /virtual private network (VPN)/
-虛擬機 虚拟机 [xu1 ni3 ji1] /virtual machine/
+虛擬機 虚拟机 [xu1 ni3 ji1] /(computing) virtual machine/
 虛擬現實 虚拟现实 [xu1 ni3 xian4 shi2] /virtual reality/
 虛擬環境 虚拟环境 [xu1 ni3 huan2 jing4] /virtual environment/
 虛擬私人網絡 虚拟私人网络 [xu1 ni3 si1 ren2 wang3 luo4] /virtual private network (VPN)/
 虛擬網絡 虚拟网络 [xu1 ni3 wang3 luo4] /virtual network/
 虛擬語氣 虚拟语气 [xu1 ni3 yu3 qi4] /subjunctive mood (grammar)/
-虛擬連接 虚拟连接 [xu1 ni3 lian2 jie1] /virtual connection/
 虛數 虚数 [xu1 shu4] /imaginary number/
 虛文 虚文 [xu1 wen2] /dead letter/rule no longer in force/empty formality/
 虛文浮禮 虚文浮礼 [xu1 wen2 fu2 li3] /empty formality/
@@ -115099,7 +115105,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 阿飛 阿飞 [a1 fei1] /hoodlum/hooligan/young rowdy/
 阿魏 阿魏 [a1 wei4] /Ferula resin (used in TCM)/Resina Ferulae/
 阿魯巴 阿鲁巴 [A1 lu3 ba1] /Aruba, island in the Caribbean, a self-governing part of the Netherlands/
-阿魯巴 阿鲁巴 [a1 lu3 ba1] /(Tw) (slang) a prank, prevalent in Chinese schools and known as "happy corner" in Hong Kong, in which several people carry a victim with his legs spread open, bringing his groin up against a pole or tree trunk/
+阿魯巴 阿鲁巴 [a1 lu3 ba1] /(Tw) (slang) prank in which the victim is lifted by several people and struck crotch-first against a pole or similar object with legs spread apart (known as "happy corner" in Hong Kong)/
 阿魯科爾沁 阿鲁科尔沁 [A1 lu3 ke1 er3 qin4] /Ar Horqin banner or Aru Khorchin khoshuu in Chifeng 赤峰[Chi4 feng1], Inner Mongolia/
 阿魯科爾沁旗 阿鲁科尔沁旗 [A1 lu3 ke1 er3 qin4 qi2] /Ar Horqin banner or Aru Khorchin khoshuu in Chifeng 赤峰[Chi4 feng1], Inner Mongolia/
 阿魯納恰爾邦 阿鲁纳恰尔邦 [A1 lu3 na4 qia4 er3 bang1] /Arunachal Pradesh, a state of India in the northeast of the country, occupying an area claimed by China in an ongoing sovereignty dispute/
@@ -117020,6 +117026,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 雪球 雪球 [xue3 qiu2] /snowball/
 雪白 雪白 [xue3 bai2] /snow white/
 雪白菇 雪白菇 [xue3 bai2 gu1] /white beech mushroom (Hypsizygus tessellatus, cultivated white variety)/
+雪盲 雪盲 [xue3 mang2] /snow blindness/
+雪盲症 雪盲症 [xue3 mang2 zheng4] /(medicine) snow blindness/
 雪碧 雪碧 [Xue3 bi4] /Sprite (soft drink)/
 雪種 雪种 [xue3 zhong3] /refrigerant/
 雪糕 雪糕 [xue3 gao1] /ice cream bar; ice cream popsicle/
