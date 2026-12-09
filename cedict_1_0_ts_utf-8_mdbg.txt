@@ -26,8 +26,8 @@
 #! entries=125565
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-08T05:33:56Z
-#! time=1796708036
+#! date=2026-12-09T04:19:42Z
+#! time=1796789982
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -26852,7 +26852,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 壓價 压价 [ya1 jia4] /to depress prices/
 壓克力 压克力 [ya1 ke4 li4] /(Tw) (loanword) acrylic/
 壓制 压制 [ya1 zhi4] /to suppress/to inhibit/to stifle/
-壓力 压力 [ya1 li4] /pressure/
+壓力 压力 [ya1 li4] /pressure/(coll.) to put pressure on (sb); to give (sb) a hard time/
 壓力容器 压力容器 [ya1 li4 rong2 qi4] /pressure vessel/autoclave/
 壓力山大 压力山大 [ya1 li4 shan1 da4] /(jocular) to be under great pressure (a pun on 亞歷山大|亚历山大[Ya4 li4 shan1 da4])/
 壓力強度 压力强度 [ya1 li4 qiang2 du4] /pressure (as measured)/
