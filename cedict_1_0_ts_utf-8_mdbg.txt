@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125565
+#! entries=125568
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-09T04:19:42Z
-#! time=1796789982
+#! date=2026-12-09T22:18:37Z
+#! time=1796854717
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -8229,6 +8229,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 保語 保语 [Bao3 yu3] /Bulgarian language/
 保證 保证 [bao3 zheng4] /guarantee/to guarantee/to ensure/to safeguard/to pledge/CL:個|个[ge4]/
 保證人 保证人 [bao3 zheng4 ren2] /guarantor/bailor/
+保證書 保证书 [bao3 zheng4 shu1] /letter of guarantee/
 保證金 保证金 [bao3 zheng4 jin1] /earnest money/cash deposit/bail/margin (in derivative trading)/
 保護 保护 [bao3 hu4] /to protect/to defend/to safeguard/protection/CL:種|种[zhong3]/
 保護主義 保护主义 [bao3 hu4 zhu3 yi4] /protectionism/
@@ -33559,7 +33560,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 實穿 实穿 [shi2 chuan1] /(of an item of clothing) practical/
 實線 实线 [shi2 xian4] /solid line/continuous line/
 實繳資本 实缴资本 [shi2 jiao3 zi1 ben3] /paid-in capital/contributed capital (finance)/
-實習 实习 [shi2 xi2] /to practice/field work/to intern/internship/
+實習 实习 [shi2 xi2] /to undergo practical training; to do an internship/
 實習生 实习生 [shi2 xi2 sheng1] /intern (esp. a student in practical training)/
 實職 实职 [shi2 zhi2] /active participation/
 實肘 实肘 [shi2 zhou3] /full arm (method of painting)/
@@ -56444,6 +56445,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 東京大學 东京大学 [Dong1 jing1 Da4 xue2] /Tokyo University, Japan/
 東京帝國大學 东京帝国大学 [Dong1 jing1 Di4 guo2 Da4 xue2] /Tokyo Imperial University (renamed Tokyo University after 1945)/
 東京灣 东京湾 [Dong1 jing1 Wan1] /Tokyo Bay/former name of 北部灣|北部湾[Bei3 bu4 Wan1], Gulf of Tonkin/
+東京都 东京都 [Dong1 jing1 Du1] /Tokyo Metropolis (one of Japan's 47 prefecture-level administrative divisions)/
 東伊運 东伊运 [Dong1 yi1 yun4] /abbr. for 東突厥斯坦伊斯蘭運動|东突厥斯坦伊斯兰运动[Dong1 Tu1 jue2 si1 tan3 Yi1 si1 lan2 Yun4 dong4] East Turkestan Islamic Movement (ETIM)/
 東倉里 东仓里 [Dong1 cang1 li3] /Dongchang-ni, North Korean missile launch site on Yellow Sea, 70 km from Chinese border/
 東倉鴞 东仓鸮 [dong1 cang1 xiao1] /(bird species of China) eastern barn owl (Tyto javanica)/
@@ -60539,7 +60541,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 歡聲 欢声 [huan1 sheng1] /cheers/cries of joy or approval/
 歡聲笑語 欢声笑语 [huan1 sheng1 xiao4 yu3] /cheers and laughter/
 歡蹦亂跳 欢蹦乱跳 [huan1 beng4 luan4 tiao4] /glowing with health and vivacity (idiom)/
-歡迎 欢迎 [huan1 ying2] /to welcome/welcome/
+歡迎 欢迎 [huan1 ying2] /to welcome; to greet warmly; to gladly accept/welcome!/
 歡迎光臨 欢迎光临 [huan1 ying2 guang1 lin2] /Welcome! (used by staff to greet customers when they enter a shop or restaurant)/
 歡送 欢送 [huan1 song4] /to see off/to send off/
 歡送會 欢送会 [huan1 song4 hui4] /farewell party/
@@ -111502,6 +111504,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 金字 金字 [jin1 zi4] /gold lettering/gold characters/
 金字塔 金字塔 [jin1 zi4 ta3] /pyramid (building or structure)/
 金字塔式 金字塔式 [jin1 zi4 ta3 shi4] /downward-facing dog (yoga pose)/
+金字招牌 金字招牌 [jin1 zi4 zhao1 pai2] /(idiom) reputable brand; trusted name/
 金宇中 金宇中 [Jin1 Yu3 zhong1] /Kim Woo-jung (1936-), Korean businessman and founder of the Daewoo Group/
 金安 金安 [Jin1 an1] /see 金安區|金安区[Jin1 an1 Qu1]/
 金安區 金安区 [Jin1 an1 Qu1] /Jin'an, a district of Lu'an City 六安市[Lu4 an1 Shi4], Anhui/
@@ -120037,7 +120040,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 飛機 飞机 [fei1 ji1] /airplane/CL:架[jia4]/
 飛機場 飞机场 [fei1 ji1 chang3] /airport/(slang) flat chest/CL:處|处[chu4]/
 飛機失事 飞机失事 [fei1 ji1 shi1 shi4] /plane crash/
-飛機師 飞机师 [fei1 ji1 shi1] /pilot/aviator/
+飛機師 飞机师 [fei1 ji1 shi1] /aircraft pilot; aviator/
 飛機杯 飞机杯 [fei1 ji1 bei1] /male masturbator (sex toy); artificial vagina/
 飛機票 飞机票 [fei1 ji1 piao4] /air ticket/CL:張|张[zhang1]/
 飛機雲 飞机云 [fei1 ji1 yun2] /contrail/
@@ -120081,7 +120084,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 飛蝗 飞蝗 [fei1 huang2] /flying locusts/
 飛蟲 飞虫 [fei1 chong2] /flying insect/winged insect/
 飛行 飞行 [fei1 xing2] /to fly; flight/
-飛行員 飞行员 [fei1 xing2 yuan2] /pilot/aviator/
+飛行員 飞行员 [fei1 xing2 yuan2] /aircraft pilot; aviator/
 飛行器 飞行器 [fei1 xing2 qi4] /flying craft (airplane, drone, missile, balloon, spacecraft, satellite etc)/
 飛行棋 飞行棋 [fei1 xing2 qi2] /aeroplane chess (a Chinese board game)/
 飛行模式 飞行模式 [fei1 xing2 mo2 shi4] /airplane mode (on an electronic device)/
