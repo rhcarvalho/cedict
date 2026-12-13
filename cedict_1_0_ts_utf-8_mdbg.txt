@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125571
+#! entries=125576
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-11T09:06:54Z
-#! time=1796980014
+#! date=2026-12-11T21:45:05Z
+#! time=1797025505
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -2360,6 +2360,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 不吝珠玉 不吝珠玉 [bu4 lin4 zhu1 yu4] /(idiom) (courteous) please give me your frank opinion; your criticism will be most valuable/
 不吝賜教 不吝赐教 [bu4 lin4 ci4 jiao4] /to be so kind as to enlighten me/
 不含糊 不含糊 [bu4 han2 hu5] /unambiguous/unequivocal/explicit/prudent/cautious/not negligent/unafraid/unhesitating/really good/extraordinary/
+不告而別 不告而别 [bu4 gao4 er2 bie2] /to leave without saying goodbye/
 不周 不周 [bu4 zhou1] /not satisfactory/thoughtless/inconsiderate/
 不周山 不周山 [Bu4 zhou1 Shan1] /Buzhou Mountain, a mountain from Chinese legend/
 不周延 不周延 [bu4 zhou1 yan2] /undistributed/
@@ -2939,7 +2940,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 不輟 不辍 [bu4 chuo4] /incessant/relentless/
 不辨菽麥 不辨菽麦 [bu4 bian4 shu1 mai4] /lit. cannot tell beans from wheat (idiom); fig. ignorant of practical matters/
 不辭勞苦 不辞劳苦 [bu4 ci2 lao2 ku3] /to spare no effort/
-不辭而別 不辞而别 [bu4 ci2 er2 bie2] /to leave without saying good-bye/
+不辭而別 不辞而别 [bu4 ci2 er2 bie2] /(idiom) to leave without saying goodbye/
 不辭辛苦 不辞辛苦 [bu4 ci2 xin1 ku3] /to make nothing of hardships/
 不近人情 不近人情 [bu4 jin4 ren2 qing2] /(idiom) not amenable to reason; unreasonable/
 不迭 不迭 [bu4 die2] /cannot cope/find it too much/incessantly/
@@ -32055,6 +32056,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 安全網 安全网 [an1 quan2 wang3] /safety net/
 安全考慮 安全考虑 [an1 quan2 kao3 lu:4] /security concerns; safety considerations/
 安全褲 安全裤 [an1 quan2 ku4] /safety shorts (worn under a skirt or dress to prevent accidental exposure)/
+安全許可 安全许可 [an1 quan2 xu3 ke3] /security clearance/
 安全詞 安全词 [an1 quan2 ci2] /(BDSM) safe word/
 安全閥 安全阀 [an1 quan2 fa2] /safety valve/
 安全防范 安全防范 [an1 quan2 fang2 fan4] /security (protection of people and property)/
@@ -46771,6 +46773,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 括線 括线 [kuo4 xian4] /(math.) vinculum/
 括號 括号 [kuo4 hao4] /parentheses; brackets/
 拭 拭 [shi4] /to wipe/
+拭去 拭去 [shi4 qu4] /to wipe away; to wipe off/(fig.) to erase; to efface/
 拭子 拭子 [shi4 zi5] /swab/cotton pad/smear (for medical test)/
 拭抹 拭抹 [shi4 mo3] /to swab/to wipe up with a mop/
 拭目 拭目 [shi4 mu4] /to wipe one's eyes/fig. to remain vigilant/
@@ -72939,6 +72942,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 獨領風騷 独领风骚 [du2 ling3 feng1 sao1] /most outstanding/par excellence/
 獨頭蒜 独头蒜 [du2 tou2 suan4] /solo garlic; single-clove garlic/
 獨顯 独显 [du2 xian3] /(computing) discrete GPU; dedicated GPU (abbr. for 獨立顯卡|独立显卡[du2 li4 xian3 ka3])/
+獨食難肥 独食难肥 [du2 shi2 nan2 fei2] /(idiom) it's hard to prosper if one tries to keep all the benefits to oneself/
 獨體 独体 [du2 ti3] /autonomous body/independent system/
 獨體字 独体字 [du2 ti3 zi4] /single-component character/
 獨龍 独龙 [Du2 long2] /Derung ethnic group/
@@ -78373,6 +78377,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 省字號 省字号 [sheng3 zi4 hao4] /an apostrophe (punct.)/
 省察 省察 [xing3 cha2] /to examine/to cast a critical eye over (especially in the context of introspection)/
 省市 省市 [sheng3 shi4] /provinces and cities/
+省府 省府 [sheng3 fu3] /provincial government/provincial capital/
 省得 省得 [sheng3 de5] /to avoid/so as to save (money or time)/
 省心 省心 [sheng3 xin1] /to cause no trouble/to be spared worry/worry-free/
 省悟 省悟 [xing3 wu4] /to wake up to reality/to come to oneself/to realize/to see the truth/
@@ -78587,6 +78592,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 真後生動物 真后生动物 [zhen1 hou4 sheng1 dong4 wu4] /eumetazoa/subkingdom of animals excluding sponges/
 真心 真心 [zhen1 xin1] /wholeheartedness; sincerity/
 真心實意 真心实意 [zhen1 xin1 shi2 yi4] /(idiom) genuine; sincere; wholehearted/
+真心話 真心话 [zhen1 xin1 hua4] /one's true thoughts or feelings (expressed in words)/
 真心話大冒險 真心话大冒险 [Zhen1 xin1 hua4 Da4 Mao4 xian3] /The Moment of Truth (TV show)/Truth or Dare (game)/
 真性 真性 [zhen1 xing4] /real/the nature of sth/
 真怪 真怪 [zhen1 guai4] /odd/unusual/I can't believe that .../
@@ -92425,7 +92431,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 臭蟲 臭虫 [chou4 chong2] /bedbug (Cimex lectularius)/tick/
 臭豆腐 臭豆腐 [chou4 dou4 fu5] /stinky tofu/strong-smelling preserved beancurd/fig. rough exterior but lovable person/
 臭貨 臭货 [chou4 huo4] /low-quality goods/scumbag/bitch/
-臭跡 臭迹 [chou4 ji4] /scent (smell of person or animal used for tracking)/
 臭錢 臭钱 [chou4 qian2] /dirty money/
 臭鼬 臭鼬 [chou4 you4] /skunk/
 臯 皋 [gao1] /variant of 皋[gao1]/
@@ -113140,7 +113145,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 鐵絲 铁丝 [tie3 si1] /iron wire/CL:根[gen1]/subway enthusiast (abbr. for 地鐵粉絲|地铁粉丝[di4 tie3 fen3 si1])/railway enthusiast (abbr. for 鐵路粉絲|铁路粉丝[tie3 lu4 fen3 si1])/
 鐵絲網 铁丝网 [tie3 si1 wang3] /wire netting/CL:道[dao4]/
 鐵罐 铁罐 [tie3 guan4] /metal pot/
-鐵腕 铁腕 [tie3 wan4] /iron fist (of the state)/
+鐵腕 铁腕 [tie3 wan4] /iron hand; iron fist/iron-fisted rule/
 鐵菱 铁菱 [tie3 ling2] /(military) caltrop (spiky metal device laid on the ground to create a hazard for enemy horses or troops in ancient times)/
 鐵菱角 铁菱角 [tie3 ling2 jiao3] /see 鐵菱|铁菱[tie3 ling2]/
 鐵蒺藜 铁蒺藜 [tie3 ji2 li5] /(military) caltrop/
@@ -119680,14 +119685,14 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 顧野王 顾野王 [Gu4 Ye3 wang2] /Gu Yewang (519-581), historian and an interpreter of classical texts, editor of Yupian 玉篇[Yu4 pian1]/
 顫 颤 [chan4] /to tremble/to shiver/to shake/to vibrate/Taiwan pr. [zhan4]/
 顫動 颤动 [chan4 dong4] /to vibrate/to quiver/
-顫巍 颤巍 [chan4 wei1] /see 顫巍巍|颤巍巍[chan4 wei1 wei1]/
-顫巍巍 颤巍巍 [chan4 wei1 wei1] /trembling/swaying/flickering/tottering/faltering/
+顫巍巍 颤巍巍 [chan4 wei1 wei1] /trembling; tottering/
 顫慄 颤栗 [zhan4 li4] /variant of 戰慄|战栗[zhan4 li4]/
 顫抖 颤抖 [chan4 dou3] /to shudder/to shiver/to shake/to tremble/
 顫抖不已 颤抖不已 [chan4 dou3 bu4 yi3] /to shake like a leaf (idiom)/
 顫聲 颤声 [chan4 sheng1] /trill (of voice)/see also 顫聲|颤声[zhan4 sheng1]/
 顫聲 颤声 [zhan4 sheng1] /trembling voice/see also 顫聲|颤声[chan4 sheng1]/
 顫音 颤音 [chan4 yin1] /vibrato (of stringed instrument)/trill (in phonetics)/
+顫顫巍巍 颤颤巍巍 [chan4 chan5 wei1 wei1] /(idiom) trembling; tottering/
 顬 颥 [ru2] /see 顳顬|颞颥, temple (the sides of human head)/
 顯 显 [xian3] /to make visible/to reveal/prominent/conspicuous/(prefix) phanero-/
 顯像 显像 [xian3 xiang4] /to form a picture/to develop a photo/to visualize/
@@ -122330,7 +122335,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 高腳杯 高脚杯 [gao1 jiao3 bei1] /goblet/
 高腳椅 高脚椅 [gao1 jiao3 yi3] /tall chair; bar stool/(child's) high chair/
 高致病性 高致病性 [gao1 zhi4 bing4 xing4] /highly pathenogenic/
-高興 高兴 [gao1 xing4] /happy/glad/willing (to do sth)/in a cheerful mood/
+高興 高兴 [gao1 xing4] /happy; glad; cheerful/to like (doing sth); to feel like (doing sth)/
 高舉 高举 [gao1 ju3] /to lift up/to hold high/
 高舉遠蹈 高举远蹈 [gao1 ju3 yuan3 dao3] /to leave office for a high and distant place (idiom); to retire and place oneself above the fray/
 高良薑 高良姜 [gao1 liang2 jiang1] /Thai ginger/lesser galangale (Kaempferia galanga)/
