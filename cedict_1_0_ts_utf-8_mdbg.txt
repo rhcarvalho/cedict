@@ -26,8 +26,8 @@
 #! entries=125576
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-11T21:45:05Z
-#! time=1797025505
+#! date=2026-12-12T23:31:50Z
+#! time=1797118310
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -23028,7 +23028,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 嗃 嗃 [he4] /scold with severity/
 嗄 嗄 [a2] /variant of 啊[a2]/
 嗄 嗄 [sha4] /hoarse/
-嗅 嗅 [xiu4] /to smell/to sniff/to nose/
+嗅 嗅 [xiu4] /to smell (sth); to sniff/
 嗅探 嗅探 [xiu4 tan4] /to sniff (in order to find sth)/
 嗅探犬 嗅探犬 [xiu4 tan4 quan3] /sniffer dog/
 嗅球 嗅球 [xiu4 qiu2] /olfactory bulb (anatomy)/
