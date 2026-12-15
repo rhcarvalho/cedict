@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125576
+#! entries=125589
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-12T23:31:50Z
-#! time=1797118310
+#! date=2026-12-14T02:06:03Z
+#! time=1797213963
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -11298,6 +11298,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 內鏡 内镜 [nei4 jing4] /endoscope/
 內閣 内阁 [nei4 ge2] /(government) cabinet/
 內閣總理大臣 内阁总理大臣 [Nei4 ge2 Zong3 li3 Da4 chen2] /formal title of the Japanese prime minister/
+內阻 内阻 [nei4 zu3] /internal resistance (of a battery)/
 內院 内院 [nei4 yuan4] /inner courtyard (in a courtyard house)/
 內陸 内陆 [nei4 lu4] /inland; interior/
 內陸國 内陆国 [nei4 lu4 guo2] /landlocked country/
@@ -16089,6 +16090,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 包產到戶 包产到户 [bao1 chan3 dao4 hu4] /fixing of farm output quotas for each household/
 包產到戶制 包产到户制 [bao1 chan3 dao4 hu4 zhi4] /system of quotas for farm output per household/
 包皮 包皮 [bao1 pi2] /wrapping/wrapper/foreskin/
+包皮垢 包皮垢 [bao1 pi2 gou4] /smegma (under the foreskin)/
 包皮環切 包皮环切 [bao1 pi2 huan2 qie1] /circumcision/
 包皮環切術 包皮环切术 [bao1 pi2 huan2 qie1 shu4] /circumcision/
 包票 包票 [bao1 piao4] /guarantee certificate/
@@ -23032,7 +23034,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 嗅探 嗅探 [xiu4 tan4] /to sniff (in order to find sth)/
 嗅探犬 嗅探犬 [xiu4 tan4 quan3] /sniffer dog/
 嗅球 嗅球 [xiu4 qiu2] /olfactory bulb (anatomy)/
-嗅覺 嗅觉 [xiu4 jue2] /sense of smell/
+嗅覺 嗅觉 [xiu4 jue2] /sense of smell/(fig.) nose (for sth); instinct; intuitive sense/
 嗅鹽 嗅盐 [xiu4 yan2] /smelling salts/
 嗆 呛 [qiang1] /to choke (because of swallowing the wrong way)/
 嗆 呛 [qiang4] /to irritate the nose/to choke (of smoke, smell etc)/pungent/(coll.) (Tw) to shout at sb/to scold/to speak out against sb/
@@ -36424,6 +36426,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 川匯 川汇 [Chuan1 hui4] /see 川匯區|川汇区[Chuan1 hui4 Qu1]/
 川匯區 川汇区 [Chuan1 hui4 Qu1] /Chuanhui, a district of Zhoukou City 周口市[Zhou1 kou3 Shi4], Henan/
 川外 川外 [Chuan1 Wai4] /abbr. for 四川外國語大學|四川外国语大学[Si4 chuan1 Wai4 guo2 yu3 Da4 xue2]/
+川字紋 川字纹 [chuan1 zi4 wen2] /frown lines/
 川崎 川崎 [Chuan1 qi2] /Kawasaki (name)/
 川建國 川建国 [Chuan1 Jian4 guo2] /nickname for US President Trump 川普[Chuan1 pu3], implying that he benefitted China (hence 建國|建国[jian4 guo2]) by doing a poor job of leading the US/
 川普 川普 [Chuan1 pu3] /Donald Trump (informal alternative to 特朗普[Te4 lang3 pu3])/(linguistics) Sichuan-accented Mandarin (abbr. for 四川普通話|四川普通话[Si4 chuan1 Pu3 tong1 hua4])/
@@ -36726,6 +36729,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 巨乳 巨乳 [ju4 ru3] /large breasts; busty/
 巨亨 巨亨 [ju4 heng1] /tycoon/mogul/
 巨人 巨人 [ju4 ren2] /giant/
+巨人症 巨人症 [ju4 ren2 zheng4] /gigantism/
 巨人觀 巨人观 [ju4 ren2 guan1] /bloated corpse/
 巨匠 巨匠 [ju4 jiang4] /great master (of literature, music etc)/
 巨嘴柳鶯 巨嘴柳莺 [ju4 zui3 liu3 ying1] /(bird species of China) Radde's warbler (Phylloscopus schwarzi)/
@@ -43763,6 +43767,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 懸臂 悬臂 [xuan2 bi4] /cantilever/
 懸賞 悬赏 [xuan2 shang3] /to offer a reward/
 懸賞令 悬赏令 [xuan2 shang3 ling4] /an order to post a reward (for the capture of a criminal)/
+懸鏈線 悬链线 [xuan2 lian4 xian4] /catenary/
 懸雍垂 悬雍垂 [xuan2 yong1 chui2] /uvula (biology)/
 懺 忏 [chan4] /(bound form) to feel remorse/(bound form) scripture read to atone for sb's sins (from Sanskrit "ksama")/
 懺悔 忏悔 [chan4 hui3] /to repent/(religion) to confess/
@@ -45919,6 +45924,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 抬轎子 抬轿子 [tai2 jiao4 zi5] /to carry sb in a sedan chair/flatter/sing praises/
 抬頭 抬头 [tai2 tou2] /to raise one's head; to look up/(fig.) to begin to emerge; to show signs of growth/(commerce) account name, or space for writing the name on checks, bills etc/
 抬頭不見低頭見 抬头不见低头见 [tai2 tou2 bu4 jian4 di1 tou2 jian4] /(idiom) (of people in a small town etc) to cross paths regularly/
+抬頭紋 抬头纹 [tai2 tou2 wen2] /forehead lines/
 抬顯 抬显 [tai2 xian3] /head-up display (HUD) (abbr. for 抬頭顯示|抬头显示[tai2 tou2 xian3 shi4])/
 抬高 抬高 [tai2 gao1] /to raise (price etc)/
 抱 抱 [bao4] /to hold/to carry (in one's arms)/to hug/to embrace/to surround/to cherish/(coll.) (of clothes) to fit nicely/
@@ -62604,6 +62610,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 水煙壺 水烟壶 [shui3 yan1 hu2] /bong/water pipe (for tobacco etc)/hookah/
 水煙管 水烟管 [shui3 yan1 guan3] /bong/water pipe (for tobacco etc)/hookah/
 水煙袋 水烟袋 [shui3 yan1 dai4] /water bong/water pipe/hookah/
+水煤氣 水煤气 [shui3 mei2 qi4] /water gas/
 水煮蛋 水煮蛋 [shui3 zhu3 dan4] /boiled egg/
 水煮魚 水煮鱼 [shui3 zhu3 yu2] /Sichuan poached sliced fish in hot chili oil/
 水牛 水牛 [shui3 niu2] /water buffalo/
@@ -68215,6 +68222,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 漫 漫 [man4] /free/unrestrained/to inundate/
 漫不經心 漫不经心 [man4 bu4 jing1 xin1] /careless/heedless/absent-minded/indifferent/
 漫不經意 漫不经意 [man4 bu4 jing1 yi4] /careless/unconcerned/
+漫反射 漫反射 [man4 fan3 she4] /(physics) diffuse reflection/
 漫天 漫天 [man4 tian1] /lit. to fill the whole sky/everywhere/as far as the eye can see/
 漫天要價 漫天要价 [man4 tian1 yao4 jia4] /to ask for sky-high prices/
 漫天遍地 漫天遍地 [man4 tian1 bian4 di4] /lit. to fill the whole sky and cover the land (idiom)/fig. everywhere; as far as the eye can see/
@@ -70439,6 +70447,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 焯水 焯水 [chao1 shui3] /to blanch; to parboil/
 焰 焰 [yan4] /flame/
 焰火 焰火 [yan4 huo3] /fireworks/
+焰色反應 焰色反应 [yan4 se4 fan3 ying4] /(chemistry) flame test/
 焱 焱 [yan4] /variant of 焰[yan4]/
 焴 焴 [yu4] /old variant of 煜[yu4]/
 然 然 [ran2] /correct/right/so/thus/like this/-ly/
@@ -76509,7 +76518,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 發射機應答器 发射机应答器 [fa1 she4 ji1 ying4 da2 qi4] /transponder/electronic device that responds to a radio code/
 發射站 发射站 [fa1 she4 zhan4] /launch pad (for rocket or projectile)/
 發射臺 发射台 [fa1 she4 tai2] /launchpad/(radio, TV) transmitter/
-發展 发展 [fa1 zhan3] /development/growth/to develop/to grow/to expand/
+發展 发展 [fa1 zhan3] /to develop; to grow; to expand/to recruit; to admit (new members)/development; growth/
 發展中 发展中 [fa1 zhan3 zhong1] /developing/under development/in the pipeline/
 發展中國家 发展中国家 [fa1 zhan3 zhong1 guo2 jia1] /developing country/
 發展商 发展商 [fa1 zhan3 shang1] /(HK) (real estate etc) developer/
@@ -78442,6 +78451,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 眉角 眉角 [mei2 jiao3] /outer tip of the eyebrow/(facial) expression/(Tw) knack/trick of the trade/
 眉開眼笑 眉开眼笑 [mei2 kai1 yan3 xiao4] /brows raised in delight, eyes laughing (idiom); beaming with joy/all smiles/
 眉間 眉间 [mei2 jian1] /the flat area of forehead between the eyebrows/glabella/
+眉間紋 眉间纹 [mei2 jian1 wen2] /frown lines/
 眉間輪 眉间轮 [mei2 jian1 lun2] /ājñā or ajna, the brow or third eye chakra 查克拉, residing in the forehead/
 眉頭 眉头 [mei2 tou2] /brows/
 眉飛色舞 眉飞色舞 [mei2 fei1 se4 wu3] /smiles of exultation/radiant with delight/
@@ -80102,6 +80112,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 碘化鈉 碘化钠 [dian3 hua4 na4] /sodium iodide NaI/
 碘化鉀 碘化钾 [dian3 hua4 jia3] /potassium iodide/
 碘化銀 碘化银 [dian3 hua4 yin2] /silver iodide/
+碘酒 碘酒 [dian3 jiu3] /tincture of iodine/
 碘酸 碘酸 [dian3 suan1] /iodic acid/
 碚 碚 [bei4] /(used in place names)/
 碝 碝 [ruan3] /jade-like stone/
@@ -81557,6 +81568,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 科學管理 科学管理 [ke1 xue2 guan3 li3] /scientific management/
 科學編輯 科学编辑 [ke1 xue2 bian1 ji2] /editor of a scientific journal, publication etc/
 科學育兒 科学育儿 [ke1 xue2 yu4 er2] /scientific parenting/
+科學記數法 科学记数法 [ke1 xue2 ji4 shu4 fa3] /scientific notation/
 科學院 科学院 [ke1 xue2 yuan4] /academy of sciences/CL:個|个[ge4]/
 科室 科室 [ke1 shi4] /department/administrative division/unit (e.g. intensive care unit)/
 科尼賽克 科尼赛克 [Ke1 ni2 sai4 ke4] /Koenigsegg (car manufacturer)/
@@ -89032,7 +89044,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 老蚌生珠 老蚌生珠 [lao3 bang4 sheng1 zhu1] /lit. an old oyster producing a pearl (idiom)/fig. birthing a son at an advanced age/
 老街 老街 [Lao3 jie1] /Lao Cai, Vietnam/Laokai or Laukkai, Burma (Myanmar)/
 老街 老街 [lao3 jie1] /old street/
-老表 老表 [lao3 biao3] /(coll.) male cousin through a female relative/(coll.) friendly form of address between men of similar age/(coll.) nickname for a person from Jiangxi/
+老表 老表 [lao3 biao3] /(coll.) male cousin through a female relative/(dialect) friendly form of address between men of similar age/(coll.) nickname for a person from Jiangxi or Guangxi/
 老衲 老衲 [lao3 na4] /(literary) elderly Buddhist monk/(humble) I (used by elderly Buddhist monks)/
 老視 老视 [lao3 shi4] /presbyopia/
 老視眼 老视眼 [lao3 shi4 yan3] /presbyopia/
@@ -91013,7 +91025,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 脫粉 脱粉 [tuo1 fen3] /to stop being a fan of sb/
 脫粒 脱粒 [tuo1 li4] /to thresh/
 脫粒機 脱粒机 [tuo1 li4 ji1] /threshing machine/
-脫粟 脱粟 [tuo1 su4] /grain kernel (after threshing and winnowing)/
+脫粟 脱粟 [tuo1 su4] /(literary) hulled but unpolished grain (e.g. brown rice)/
 脫線 脱线 [tuo1 xian4] /derailment/to jump the track (of train)/to derail/
 脫罪 脱罪 [tuo1 zui4] /to be acquitted/
 脫羽 脱羽 [tuo1 yu3] /to shed feathers/to molt (of birds)/
@@ -92145,6 +92157,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 自掘墳墓 自掘坟墓 [zi4 jue2 fen2 mu4] /to dig one's own grave/
 自控 自控 [zi4 kong4] /automated/automatically regulated/to control oneself/self-control/
 自摸 自摸 [zi4 mo1] /(mahjong) to self-draw the winning tile/(slang) to play with oneself; to masturbate/
+自攻螺絲 自攻螺丝 [zi4 gong1 luo2 si1] /self-tapping screw/
 自救 自救 [zi4 jiu4] /to get oneself out of trouble/
 自新 自新 [zi4 xin1] /to reform oneself/to mend one's ways and start life anew/
 自旋 自旋 [zi4 xuan2] /(physics) spin (of a particle)/
@@ -103837,8 +103850,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 費曼 费曼 [Fei4 man4] /Feinman or Feynman (name)/Richard Feynman (1918-1988), US physicist, 1965 Nobel prize laureate together with TOMONAGA Shin'ichirō and Julian Schwinger/
 費洛蒙 费洛蒙 [fei4 luo4 meng2] /pheromone/
 費爾巴哈 费尔巴哈 [Fei4 er3 ba1 ha1] /Ludwig Feuerbach (1804-1872), materialist philosopher/
-費爾干納 费尔干纳 [Fei4 er3 gan4 na4] /the Ferghana Valley (in Uzbekistan, central Asia)/
-費爾干納盆地 费尔干纳盆地 [Fei4 er3 gan4 na4 Pen2 di4] /the Ferghana Valley in modern Uzbekistan/
+費爾干納盆地 费尔干纳盆地 [Fei4 er3 gan1 na4 Pen2 di4] /Ferghana Valley/
 費爾馬 费尔马 [Fei4 er3 ma3] /Pierre de Fermat (1601–1665), French mathematician/
 費率 费率 [fei4 lu:4] /rate/tariff/
 費用 费用 [fei4 yong4] /cost/expenditure/expense/CL:筆|笔[bi3],個|个[ge4]/
@@ -112961,6 +112973,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 鏡花 镜花 [jing4 hua1] /decorative mirror/
 鏡花水月 镜花水月 [jing4 hua1 shui3 yue4] /lit. flowers in a mirror and the moon reflected in the lake (idiom)/fig. an unrealistic rosy view/viewing things through rose-tinted spectacles/also written 水月鏡花|水月镜花/
 鏡花緣 镜花缘 [Jing4 hua1 Yuan2] /Jinghua Yuan or Flowers in the Mirror, Qing novel of fantasy and erudition (early 19th century) by Li Ruzhen 李汝珍[Li3 Ru3 zhen1]/
+鏡面反射 镜面反射 [jing4 mian4 fan3 she4] /(physics) specular reflection/
 鏡頭 镜头 [jing4 tou2] /camera lens/camera shot (in a movie etc)/scene/
 鏡頭語言 镜头语言 [jing4 tou2 yu3 yan2] /cinematic language (the visual grammar and techniques of filmmaking)/
 鏡鸞 镜鸾 [jing4 luan2] /to lose one's spouse/
