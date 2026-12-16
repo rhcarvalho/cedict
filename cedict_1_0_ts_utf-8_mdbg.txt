@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125589
+#! entries=125591
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-14T02:06:03Z
-#! time=1797213963
+#! date=2026-12-15T05:09:30Z
+#! time=1797311370
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -16087,8 +16087,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 包漿 包浆 [bao1 jiang1] /patina (sheen on the surface of an antique)/
 包爾 包尔 [Bao1 er3] /Borr (Norse deity)/
 包產 包产 [bao1 chan3] /to make a production contract/
-包產到戶 包产到户 [bao1 chan3 dao4 hu4] /fixing of farm output quotas for each household/
-包產到戶制 包产到户制 [bao1 chan3 dao4 hu4 zhi4] /system of quotas for farm output per household/
+包產到戶 包产到户 [bao1 chan3 dao4 hu4] /(historical) agricultural responsibility system in China under which individual households contracted to meet specified production quotas/
 包皮 包皮 [bao1 pi2] /wrapping/wrapper/foreskin/
 包皮垢 包皮垢 [bao1 pi2 gou4] /smegma (under the foreskin)/
 包皮環切 包皮环切 [bao1 pi2 huan2 qie1] /circumcision/
@@ -33842,6 +33841,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 寵溺 宠溺 [chong3 ni4] /to spoil; to indulge/
 寵物 宠物 [chong3 wu4] /pet/
 寵物門 宠物门 [chong3 wu4 men2] /pet door; pet flap/
+寵眷 宠眷 [chong3 juan4] /(literary) imperial favor/(honorific) kind attention/
 寵粉 宠粉 [chong3 fen3] /to reward one's fans with special treatment/
 寵臣 宠臣 [chong3 chen2] /favored minister/
 寶 宝 [bao3] /jewel/gem/treasure/precious/
@@ -89786,8 +89786,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 聯氨 联氨 [lian2 an1] /hydrazine/
 聯營 联营 [lian2 ying2] /joint venture/under joint management/
 聯產 联产 [lian2 chan3] /co-production/cooperative production/
-聯產到勞 联产到劳 [lian2 chan3 dao4 lao2] /to pay sb according to their productivity/
-聯產到戶 联产到户 [lian2 chan3 dao4 hu4] /household responsibility system, introduced in the early 1980s, under which each rural household could freely decide what to produce and how to sell, as long as it fulfilled its quota of products to the state/
+聯產到勞 联产到劳 [lian2 chan3 dao4 lao2] /(historical) agricultural responsibility system in China under which individual workers' remuneration was linked to production output/
+聯產到戶 联产到户 [lian2 chan3 dao4 hu4] /(historical) agricultural responsibility system in China under which each household's remuneration was linked to its production output/
 聯盟 联盟 [lian2 meng2] /alliance/union/coalition/
 聯盟號 联盟号 [Lian2 meng2 Hao4] /Soyuz (union), Russian spacecraft series/
 聯立方程式 联立方程式 [lian2 li4 fang1 cheng2 shi4] /(math.) simultaneous equations; system of equations/
@@ -103286,6 +103286,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 貓 猫 [mao2] /used in 貓腰|猫腰[mao2 yao1]/
 貓兒 猫儿 [mao1 er2] /kitten/
 貓兒山 猫儿山 [Mao1 er2 shan1] /Kitten Mountain, Guangxi/
+貓冬 猫冬 [mao1 dong1] /(coll.) to spend the winter largely indoors to avoid the cold (esp. in northeastern China); to hunker down for the winter/
 貓匿 猫匿 [mao1 ni4] /variant of 貓膩|猫腻[mao1 ni4]/
 貓咖 猫咖 [mao1 ka1] /cat café/
 貓咪 猫咪 [mao1 mi1] /kitty (affectionate term for a cat)/
@@ -106445,7 +106446,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 軲轆 轱辘 [gu1 lu5] /(coll.) wheel/to turn; to roll/
 軶 軶 [e4] /old variant of 軛|轭[e4]/
 軷 軷 [ba2] /sacrifice/
-軸 轴 [zhou2] /axis/axle/spool (for thread)/roller (for scrolls)/classifier for calligraphy rolls etc/
+軸 轴 [zhou2] /axis/axle; shaft/spool; reel; roller; rod (around which sth is wound)/classifier for scrolls of calligraphy or paintings/(computing) keyboard switch/
 軸 轴 [zhou4] /used in 壓軸|压轴[ya1 zhou4]/Taiwan pr. [zhou2]/
 軸向 轴向 [zhou2 xiang4] /axis/axial/
 軸對稱 轴对称 [zhou2 dui4 chen4] /(geometry) axial symmetry/
@@ -120432,6 +120433,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 養老金雙軌制 养老金双轨制 [yang3 lao3 jin1 shuang1 gui3 zhi4] /(PRC) dual-track pension system (with separate schemes for public-sector and enterprise employees)/
 養老院 养老院 [yang3 lao3 yuan4] /nursing home/
 養育 养育 [yang3 yu4] /to rear/to bring up/to nurture/
+養胎 养胎 [yang3 tai1] /to take care of oneself during pregnancy to promote healthy fetal development/
 養花 养花 [yang3 hua1] /growing flowers/
 養虎傷身 养虎伤身 [yang3 hu3 shang1 shen1] /Rear a tiger and court disaster. (idiom); fig. if you're too lenient with sb, he will damage you later/to cherish a snake in one's bosom/
 養虎為患 养虎为患 [yang3 hu3 wei2 huan4] /lit. to nurture a tiger invites calamity/fig. to indulge one's enemy is asking for trouble (idiom)/
