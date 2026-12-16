@@ -26,8 +26,8 @@
 #! entries=125591
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-15T05:09:30Z
-#! time=1797311370
+#! date=2026-12-15T21:47:50Z
+#! time=1797371270
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -22453,7 +22453,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 啪嚓 啪嚓 [pa1 cha1] /(onom.) (sound of sth smashing as it hits the ground)/(onom.) (sound made by a camera shutter)/
 啫 啫 [zhe3] /used in 啫哩[zhe3 li1]/
 啫哩 啫哩 [zhe3 li2] /variant of 啫喱[zhe3 li2]/
-啫喱 啫喱 [zhe3 li2] /(loanword) jelly/gel/
+啫喱 啫喱 [zhe3 li2] /(loanword) jelly; gel/
 啱 啱 [yan1] /correct/suitable/to suit sb/just now (Cantonese)/
 啲 啲 [di1] /some/few/a little (Cantonese)/
 啵 啵 [bo1] /(onom.) to bubble/
@@ -108064,7 +108064,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 這種 这种 [zhe4 zhong3] /this kind of/
 這般 这般 [zhe4 ban1] /like this/this way/
 這裏 这里 [zhe4 li3] /variant of 這裡|这里[zhe4 li3]/
-這裡 这里 [zhe4 li3] /here/
+這裡 这里 [zhe4 li3] /here; this place/
 這還了得 这还了得 [zhe4 hai2 liao3 de2] /How dare you!/This is an outrage!/Absolutely disgraceful!/
 這邊 这边 [zhe4 bian1] /this side/here/
 這邊兒 这边儿 [zhe4 bian1 r5] /erhua variant of 這邊|这边[zhe4 bian1]/
