@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125591
+#! entries=125595
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-15T21:47:50Z
-#! time=1797371270
+#! date=2026-12-17T05:49:14Z
+#! time=1797486554
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -651,7 +651,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 一敗塗地 一败涂地 [yi1 bai4 tu2 di4] /lit. defeated, the ground blanketed with bodies (idiom)/fig. to suffer a crushing defeat/
 一文不值 一文不值 [yi1 wen2 bu4 zhi2] /worthless (idiom)/no use whatsoever/
 一文不名 一文不名 [yi1 wen2 bu4 ming2] /to be penniless/
-一斑 一斑 [yi1 ban1] /lit. one spot (on the leopard)/fig. one small item in a big scheme/
+一斑 一斑 [yi1 ban1] /(lit.) a single spot on a leopard/(fig.) a small part that gives an indication of the whole/
 一方 一方 [yi1 fang1] /a party (in a contract or legal case)/one side/area/region/
 一方面 一方面 [yi1 fang1 mian4] /on the one hand/
 一旁 一旁 [yi1 pang2] /aside/to the side of/
@@ -868,7 +868,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 一舉成功 一举成功 [yi1 ju3 cheng2 gong1] /success at one go/to succeed at the first attempt/
 一舉成名 一举成名 [yi1 ju3 cheng2 ming2] /(idiom) to become famous in one stroke; to shoot to fame (originally referred to passing the imperial examination)/
 一舉手一投足 一举手一投足 [yi1 ju3 shou3 yi1 tou2 zu2] /every little move/every single movement/
-一般 一般 [yi1 ban1] /same/ordinary/so-so/common/general/generally/in general/
+一般 一般 [yi1 ban1] /same; equal/ordinary; common; general/average; so-so/generally; in general/
 一般人 一般人 [yi1 ban1 ren2] /average person/
 一般來說 一般来说 [yi1 ban1 lai2 shuo1] /generally speaking/
 一般來講 一般来讲 [yi1 ban1 lai2 jiang3] /generally speaking/
@@ -30213,6 +30213,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 好強 好强 [hao4 qiang2] /eager to be first/
 好心 好心 [hao3 xin1] /kindness/good intentions/
 好心人 好心人 [hao3 xin1 ren2] /kindhearted person/good Samaritan/
+好心好意 好心好意 [hao3 xin1 hao3 yi4] /(idiom) with good intentions; out of kindness/
 好心當成驢肝肺 好心当成驴肝肺 [hao3 xin1 dang4 cheng2 lu:2 gan1 fei4] /(saying) to mistake good intentions for ill will/
 好惡 好恶 [hao4 wu4] /lit. likes and dislikes/preferences/taste/
 好惹 好惹 [hao3 re3] /accommodating/easy to push around/
@@ -32954,7 +32955,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 家宅 家宅 [jia1 zhai2] /home/residence/house/
 家室 家室 [jia1 shi4] /wife/family/(literary) residence/
 家宴 家宴 [jia1 yan4] /dinner party held in one's home/family reunion dinner/
-家家戶戶 家家户户 [jia1 jia1 hu4 hu4] /each and every family (idiom)/every household/
+家家戶戶 家家户户 [jia1 jia1 hu4 hu4] /(idiom) each and every household; every family/
 家家有本難念的經 家家有本难念的经 [jia1 jia1 you3 ben3 nan2 nian4 de5 jing1] /every family has its problems (idiom)/
 家家酒 家家酒 [jia1 jia1 jiu3] /(Tw) house (children's game); playing house/
 家小 家小 [jia1 xiao3] /wife and children/wife/
@@ -34615,7 +34616,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 小孩子 小孩子 [xiao3 hai2 zi5] /child/
 小學 小学 [xiao3 xue2] /elementary school; primary school/
 小學生 小学生 [xiao3 xue2 sheng1] /primary school student/schoolchild/CL:個|个[ge4],名[ming2]/(fig.) beginner/
-小學而大遺 小学而大遗 [xiao3 xue2 er2 da4 yi2] /to concentrate on trivial points while neglecting the main problem (idiom)/
 小官 小官 [xiao3 guan1] /petty official/minor functionary/
 小家子氣 小家子气 [xiao3 jia1 zi5 qi4] /petty/small-minded/
 小家碧玉 小家碧玉 [xiao3 jia1 bi4 yu4] /pretty daughter in a humble family/
@@ -38141,6 +38141,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 年表 年表 [nian2 biao3] /timeline/chronology/annals/financial year/year/
 年誼 年谊 [nian2 yi4] /camaraderie between persons who have gone through some experience in the same year/
 年譜 年谱 [nian2 pu3] /chronicle (of sb's life)/
+年豬 年猪 [nian2 zhu1] /pig raised to be slaughtered for Chinese New Year/
 年貨 年货 [nian2 huo4] /merchandise sold for Chinese New Year/
 年費 年费 [nian2 fei4] /annual fee/
 年資 年资 [nian2 zi1] /age and experience/seniority/
@@ -38333,7 +38334,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 幾千 几千 [ji3 qian1] /several thousand/
 幾可亂真 几可乱真 [ji1 ke3 luan4 zhen1] /to seem almost genuine/easily mistaken for the real thing/
 幾多 几多 [ji3 duo1] /(dialect) how much/how many/how (smart etc)/such .../
-幾天 几天 [ji3 tian1] /several days/
+幾天 几天 [ji3 tian1] /a few days; several days/how many days?/
 幾天來 几天来 [ji3 tian1 lai2] /for the past few days/
 幾希 几希 [ji1 xi1] /not much/very little (e.g. difference)/
 幾年 几年 [ji3 nian2] /a few years; several years/how many years?/
@@ -46287,7 +46288,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 拉絲模 拉丝模 [la1 si1 mo2] /die (i.e. tool for cutting wire to a given diameter)/
 拉緊 拉紧 [la1 jin3] /to pull tight/tensioning/
 拉練 拉练 [la1 lian4] /(military) to undergo field training (camping, bivouacking, route marching, live fire practice etc)/(sports) to get into peak condition by competing overseas/
-拉美 拉美 [La1 Mei3] /Latin America/abbr. for 拉丁美洲/
+拉美 拉美 [La1 mei3] /Latin America (abbr. for 拉丁美洲[La1 ding1 Mei3 zhou1])/
 拉美西斯 拉美西斯 [La1 mei3 xi1 si1] /Rameses (name of pharaoh)/
 拉肚子 拉肚子 [la1 du4 zi5] /(coll.) to have diarrhea/
 拉胯 拉胯 [la1 kua4] /(slang) disappointing; lackluster; lame; performing poorly/
@@ -54165,10 +54166,11 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 暖和 暖和 [nuan3 huo5] /warm/nice and warm/
 暖壺 暖壶 [nuan3 hu2] /vacuum flask/thermos flask/
 暖寶寶 暖宝宝 [nuan3 bao3 bao3] /hand warmer/
+暖居 暖居 [nuan3 ju1] /to pay a housewarming visit/
 暖巢管家 暖巢管家 [nuan3 chao2 guan3 jia1] /housekeeper who looks after old people with no children or whose children do not live with them/
 暖心 暖心 [nuan3 xin1] /(coll.) heartwarming; touching; comforting and emotionally uplifting/
 暖意 暖意 [nuan3 yi4] /warmth/
-暖房 暖房 [nuan3 fang2] /heating/central heating/greenhouse/hothouse/to pay a house-warming visit/
+暖房 暖房 [nuan3 fang2] /to pay a housewarming visit/(traditional custom) to visit and congratulate a couple on the eve of their wedding/greenhouse; hothouse/warm room (esp. in winter)/(Tw) space heating/
 暖手寶 暖手宝 [nuan3 shou3 bao3] /hand warmer/
 暖暖 暖暖 [Nuan3 nuan3] /Nuannuan District of Keelung City 基隆市[Ji1 long2 Shi4], Taiwan/
 暖暖包 暖暖包 [nuan3 nuan3 bao1] /(Tw) disposable hand warmer/
@@ -57905,7 +57907,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 案牘 案牍 [an4 du2] /official documents or correspondence/
 案由 案由 [an4 you2] /main points of a case/brief/summary/
 案甲休兵 案甲休兵 [an4 jia3 xiu1 bing1] /to put down weapon and let soldiers rest (idiom); to relax from fighting/
-案發 案发 [an4 fa1] /(of a crime) to occur/
+案發 案发 [an4 fa1] /(of a crime) to occur/(of a crime) to come to light; to be uncovered/
 案發現場 案发现场 [an4 fa1 xian4 chang3] /crime scene/
 案秤 案秤 [an4 cheng4] /counter scale; bench scale/
 案稱 案称 [an4 cheng4] /counter scale/
@@ -63132,6 +63134,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 污跡 污迹 [wu1 ji4] /blotch; stain/
 污辱 污辱 [wu1 ru3] /to humiliate/to insult/to tarnish/to sully/
 污點 污点 [wu1 dian3] /stain/taint/
+污點證人 污点证人 [wu1 dian3 zheng4 ren2] /state's evidence/
 汧 汧 [Qian1] /name of a river flowing through Gansu to Shaanxi Province/
 汧 汧 [qian1] /marsh/float/
 汨 汨 [Mi4] /name of a river, the southern tributary of Miluo river 汨羅江|汨罗江[Mi4 luo2 jiang1]/
@@ -100924,7 +100927,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 記工員 记工员 [ji4 gong1 yuan2] /work-point recorder/
 記帳 记帐 [ji4 zhang4] /variant of 記賬|记账[ji4 zhang4]/
 記帳員 记帐员 [ji4 zhang4 yuan2] /bookkeeper/
-記得 记得 [ji4 de5] /to remember/
+記得 记得 [ji4 de5] /to remember; to recall/
 記念 记念 [ji4 nian4] /to commemorate; to honor the memory of (variant of 紀念|纪念[ji4 nian4])/
 記念 记念 [ji4 nian5] /to keep thinking of; to miss/
 記性 记性 [ji4 xing5] /memory (ability to retain information)/
@@ -107260,7 +107263,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 農工 农工 [nong2 gong1] /agricultural worker/abbr. for 農業工人|农业工人/peasant and worker (in Marxism)/
 農德孟 农德孟 [Nong2 De2 Meng4] /Nong Duc Manh (1940-), general secretary of the Vietnamese Communist Party 2001-2011/
 農忙 农忙 [nong2 mang2] /(agriculture) busy season; peak farming season/
-農戶 农户 [nong2 hu4] /farmer/farmer household/
+農戶 农户 [nong2 hu4] /farmer/farming household/
 農房 农房 [nong2 fang2] /farm house/
 農旅 农旅 [nong2 lu:3] /agritourism/
 農曆 农历 [nong2 li4] /the traditional Chinese calendar/the lunar calendar/
@@ -123067,6 +123070,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 鮮烈 鲜烈 [xian1 lie4] /fresh and intense/vivid/
 鮮紅 鲜红 [xian1 hong2] /scarlet/bright red/
 鮮美 鲜美 [xian1 mei3] /fresh and delicious; tasty/
+鮮肉 鲜肉 [xian1 rou4] /fresh meat/
 鮮艷 鲜艳 [xian1 yan4] /variant of 鮮豔|鲜艳[xian1 yan4]/
 鮮花 鲜花 [xian1 hua1] /flower/fresh flowers/CL:朵[duo3]/
 鮮花插在牛糞上 鲜花插在牛粪上 [xian1 hua1 cha1 zai4 niu2 fen4 shang4] /lit. a bunch of flowers poked into a pile of manure/fig. a terrible shame (as when a lovely woman marries an odious man)/
