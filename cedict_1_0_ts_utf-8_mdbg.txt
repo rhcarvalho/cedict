@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125595
+#! entries=125597
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-17T05:49:14Z
-#! time=1797486554
+#! date=2026-12-18T08:51:04Z
+#! time=1797583864
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -4284,7 +4284,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 乙酸根 乙酸根 [yi3 suan1 gen1] /acetyl radical CH3COO-/
 乙酸鹽 乙酸盐 [yi3 suan1 yan2] /acetate CH3COO-/
 乙醇 乙醇 [yi3 chun2] /ethanol; ethyl alcohol/
-乙醇酸 乙醇酸 [yi3 chun2 suan1] /glycolic acid C2H4O3/
+乙醇酸 乙醇酸 [yi3 chun2 suan1] /glycolic acid/
 乙醚 乙醚 [yi3 mi2] /ether/diethyl ether C2H5OC2H5/
 乙醛 乙醛 [yi3 quan2] /acetaldehyde H3CCHO/ethanal/
 乛 乛 [zhe2] /variant of 乙[zhe2]/
@@ -7812,6 +7812,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 侗劇 侗剧 [Dong4 ju4] /Dong opera/
 侗族 侗族 [Dong4 zu2] /Dong ethnic group/
 侘 侘 [cha4] /boast/despondent/
+侘寂 侘寂 [cha4 ji4] /wabi-sabi (Japanese aesthetic concept)/
 侚 侚 [xun4] /(literary) quick/variant of 殉[xun4]/
 供 供 [gong1] /to provide; to supply/to be for (the use or convenience of)/
 供 供 [gong4] /to lay (sacrificial offerings)/(bound form) offerings/to confess (Taiwan pr. [gong1])/confession; statement (Taiwan pr. [gong1])/
@@ -8895,7 +8896,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 倣 仿 [fang3] /variant of 仿[fang3]/
 値 値 [zhi2] /variant of 值[zhi2]/
 倥 倥 [kong1] /ignorant/blank-minded/
-倥 倥 [kong3] /urgent/pressed/
+倥 倥 [kong3] /used in 倥傯|倥偬[kong3 zong3]/
 倥侗 倥侗 [kong1 tong2] /ignorant/unenlightened/
 倥傯 倥偬 [kong3 zong3] /pressing/urgent/poverty-stricken/destitute/
 倦 倦 [juan4] /tired; weary; fatigued/
@@ -9708,7 +9709,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 傭婦 佣妇 [yong1 fu4] /maid/female servant/domestic worker/domestic helper/housekeeper/
 傭工 佣工 [yong1 gong1] /hired laborer/servant/
 傮 傮 [zao1] /finish, to go around/
-傯 偬 [zong3] /busy/hurried/despondent/
+傯 偬 [zong3] /used in 倥傯|倥偬[kong3 zong3]/
 傲 傲 [ao4] /proud/arrogant/to despise/unyielding/to defy/
 傲人 傲人 [ao4 ren2] /worthy of pride/impressive/enviable/
 傲嬌 傲娇 [ao4 jiao1] /(coll.) presenting as unfriendly and blunt, but warm and tender inside (loanword from Japanese "tsundere")/
@@ -22146,6 +22147,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 唱和 唱和 [chang4 he4] /antiphon (i.e. solo voice answered by chorus)/sung reply (in agreement with first voice)/to reply with a poem in the same rhythm/
 唱商 唱商 [chang4 shang1] /one's ability to give a convincing performance of a song/
 唱喏 唱喏 [chang4 re3] /(old) to bow and utter polite phrases/to open the way (for a dignitary etc)/
+唱將 唱将 [chang4 jiang4] /talented singer/
 唱對臺戲 唱对台戏 [chang4 dui4 tai2 xi4] /to put on a rival show (idiom); to set oneself up against sb/to get into confrontation/
 唱念 唱念 [chang4 nian4] /(of a waiter) to call out (a customer's order to the kitchen)/
 唱戲 唱戏 [chang4 xi4] /to perform in opera/
@@ -40140,6 +40142,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 後備軍 后备军 [hou4 bei4 jun1] /rearguard/
 後傳 后传 [hou4 zhuan4] /sequel/
 後兒 后儿 [hou4 r5] /the day after tomorrow/
+後入 后入 [hou4 ru4] /to engage in rear-entry sex (esp. doggy style)/
 後加 后加 [hou4 jia1] /postposition (grammar)/
 後勁 后劲 [hou4 jin4] /energy to continue after the initial phase of an activity/delayed effect/
 後勤 后勤 [hou4 qin2] /logistics/
@@ -68998,7 +69001,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 瀕危物種 濒危物种 [bin1 wei1 wu4 zhong3] /endangered species/
 瀕危野生動植物種國際貿易公約 濒危野生动植物种国际贸易公约 [Bin1 wei1 Ye3 sheng1 Dong4 Zhi2 wu4 zhong3 Guo2 ji4 Mao4 yi4 Gong1 yue1] /Convention on International Trade in Endangered Species of Wild Fauna and Flora/CITES/
 瀕於 濒于 [bin1 yu2] /near to/approaching (collapse)/
-瀕死 濒死 [bin1 si3] /nearing death/on the point of demise/approaching extinction/
+瀕死 濒死 [bin1 si3] /near death; on the verge of death/(of a species) on the verge of extinction/
 瀕河 濒河 [bin1 he2] /bordering a river/riparian/
 瀕海 濒海 [bin1 hai3] /coastal/bordering the sea/
 瀕滅 濒灭 [bin1 mie4] /on the brink of extinction/
@@ -92252,7 +92255,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 自由化 自由化 [zi4 you2 hua4] /liberalization/freeing (from sth)/
 自由古巴 自由古巴 [Zi4 you2 Gu3 ba1] /Cuba Libre/
 自由城 自由城 [Zi4 you2 cheng2] /Freetown, capital of Sierra Leone (Tw)/
-自由基 自由基 [zi4 you2 ji1] /free radical/
+自由基 自由基 [zi4 you2 ji1] /(chemistry) free radical/
 自由基清除劑 自由基清除剂 [zi4 you2 ji1 qing1 chu2 ji4] /radical scavenger (chemistry)/
 自由女神像 自由女神像 [Zi4 you2 Nu:3 shen2 xiang4] /Statue of Liberty/
 自由市 自由市 [Zi4 you2 shi4] /Libreville, capital of Gabon (Tw)/
@@ -110830,8 +110833,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 醇 醇 [chun2] /alcohol/wine with high alcohol content/rich/pure/good wine/sterols/
 醇厚 醇厚 [chun2 hou4] /mellow and rich/simple and kind/
 醇美 醇美 [chun2 mei3] /mellow/rich/superb/
-醇酸 醇酸 [chun2 suan1] /alkyd/alcohol acid/hydroxyacid/
-醇酸樹脂 醇酸树脂 [chun2 suan1 shu4 zhi1] /alkyd resin/
+醇酸 醇酸 [chun2 suan1] /(chemistry) alkyd/
 醉 醉 [zui4] /intoxicated/
 醉人 醉人 [zui4 ren2] /intoxicating/fascinating/
 醉倒 醉倒 [zui4 dao3] /to pass out drunk/
@@ -111207,7 +111209,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 重歷舊遊 重历旧游 [chong2 li4 jiu4 you2] /to revisit/to return to a previously visited spot/
 重歸於好 重归于好 [chong2 gui1 yu2 hao3] /(idiom) to become reconciled; to get back on good terms/
 重氫 重氢 [zhong4 qing1] /heavy hydrogen (isotope)/deuterium/
-重水 重水 [zhong4 shui3] /heavy water (chemistry)/
+重水 重水 [zhong4 shui3] /(chemistry) heavy water/
 重水反應堆 重水反应堆 [zhong4 shui3 fan3 ying4 dui1] /heavy water reactor (HWR)/
 重沓 重沓 [chong2 ta4] /redundant/to pile up/
 重油 重油 [zhong4 you2] /(petrochemistry) heavy oil/fuel oil/
@@ -112759,7 +112761,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 鍵鼠 键鼠 [jian4 shu3] /keyboard and mouse (abbr. for 鍵盤|键盘[jian4 pan2] + 鼠標|鼠标[shu3 biao1])/
 鍶 锶 [si1] /strontium (chemistry)/
 鍹 鍹 [xuan1] /spade/hoe/
-鍺 锗 [zhe3] /germanium (chemistry)/
+鍺 锗 [zhe3] /(chemistry) germanium/
 鍼 针 [zhen1] /variant of 針|针[zhen1], needle/
 鍾 钟 [Zhong1] /surname Zhong/
 鍾 钟 [zhong1] /handleless cup; goblet/(bound form) to concentrate (one's affection etc)/variant of 鐘|钟[zhong1]/
@@ -119846,7 +119848,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 風月 风月 [feng1 yue4] /romance/beautiful scenery/small or petty (of talk etc)/
 風格 风格 [feng1 ge2] /style/
 風標 风标 [feng1 biao1] /wind vane/anemometer/weathercock/fig. person who switches allegiance readily/turncoat/
-風機 风机 [feng1 ji1] /fan/ventilator/
+風機 风机 [feng1 ji1] /mechanical fan; air blower/wind turbine/
 風檔玻璃 风档玻璃 [feng1 dang4 bo1 li5] /windscreen (car window)/
 風氣 风气 [feng1 qi4] /general mood/atmosphere/common practice/
 風水 风水 [feng1 shui3] /feng shui/geomancy/
@@ -119961,7 +119963,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 風馬旗 风马旗 [feng1 ma3 qi2] /Tibetan prayer flag/
 風馬牛不相及 风马牛不相及 [feng1 ma3 niu2 bu4 xiang1 ji2] /to be completely unrelated to one another (idiom)/irrelevant/
 風馳電掣 风驰电掣 [feng1 chi2 dian4 che4] /fast as lightning/
-風騷 风骚 [feng1 sao1] /literary excellence/flirtatious behavior/
+風騷 风骚 [feng1 sao1] /(literary) poetry; literature/(literary) literary talent/flirtatious; coquettish/
 風骨 风骨 [feng1 gu3] /strength of character/vigorous style (of calligraphy)/
 風魔 风魔 [feng1 mo2] /variant of 瘋魔|疯魔[feng1 mo2]/
 颭 飐 [zhan3] /to sway in the wind/
