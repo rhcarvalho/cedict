@@ -26,8 +26,8 @@
 #! entries=125597
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-18T08:51:04Z
-#! time=1797583864
+#! date=2026-12-19T04:38:49Z
+#! time=1797655129
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -45738,6 +45738,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 投資銀行 投资银行 [tou2 zi1 yin2 hang2] /investment bank/
 投身 投身 [tou2 shen1] /to throw oneself into sth/
 投軍 投军 [tou2 jun1] /to join up/to enlist (e.g. in the military)/
+投運 投运 [tou2 yun4] /to go into operation; to start operating/to put into operation/
 投遞 投递 [tou2 di4] /to deliver/
 投遞員 投递员 [tou2 di4 yuan2] /courier/mailman/
 投錯胎 投错胎 [tou2 cuo4 tai1] /to be reincarnated in the wrong womb/(fig.) to be born into unfortunate circumstances (impoverished family, domestic violence etc)/
@@ -54785,7 +54786,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 曾經滄海難為水 曾经沧海难为水 [ceng2 jing1 cang1 hai3 nan2 wei2 shui3] /having experienced something exceptional, one finds ordinary alternatives disappointing (line from a poem by Yuan Zhen 元稹[Yuan2 Zhen3])/
 曾經滄海難為水，除卻巫山不是雲 曾经沧海难为水，除却巫山不是云 [ceng2 jing1 cang1 hai3 nan2 wei2 shui3 , chu2 que4 Wu1 Shan1 bu4 shi4 yun2] /having seen the vast ocean, no other water can compare, and having seen the clouds of Mount Wu, no other clouds can compare (lines from a poem by Yuan Zhen 元稹[Yuan2 Zhen3], expressing the idea that after experiencing an incomparable love, nothing else can measure up)/
 曾繁仁 曾繁仁 [Zeng1 Fan2 ren2] /Zeng Fanren, president of Shandong University from February 1998 until July 2000/
-曾蔭權 曾荫权 [Zeng1 Yin1 quan2] /Sir Donald Tsang, aka Tsang Yam-Kuen (1944–), the second Chief Executive of Hong Kong (2005–2012)/
+曾蔭權 曾荫权 [Zeng1 Yin4 quan2] /Sir Donald Tsang, aka Tsang Yam-Kuen (1944–), the second Chief Executive of Hong Kong (2005–2012)/
 曾都 曾都 [Zeng1 du1] /see 曾都區|曾都区[Zeng1 du1 Qu1]/
 曾都區 曾都区 [Zeng1 du1 Qu1] /Zengdu, a district of Suizhou City 隨州市|随州市[Sui2 zhou1 Shi4], Hubei/
 曾金燕 曾金燕 [Zeng1 Jin1 yan4] /Zeng Jinyan (1983-), Chinese blogger and human rights activist, wife of dissident activist Hu Jia 胡佳[Hu2 Jia1]/
@@ -62745,6 +62746,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 水馬 水马 [shui3 ma3] /water-filled barrier/
 水體 水体 [shui3 ti3] /body of water/
 水鬼 水鬼 [shui3 gui3] /(Chinese folklore) ghost or spirit of sb who drowned, believed to remain at the site of their death until they drown another person to take their place/
+水魚 水鱼 [shui3 yu2] /(Cantonese) softshell turtle; (fig.) sucker; easy mark (person easily cheated out of money)/
 水鳥 水鸟 [shui3 niao3] /waterbird/
 水鵓鴣 水鹁鸪 [shui3 bo2 gu1] /turtle dove or similar bird/oriental turtle dove (Streptopelia orientalis)/
 水鷚 水鹨 [shui3 liu4] /(bird species of China) water pipit (Anthus spinoletta)/
@@ -97806,7 +97808,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 螂 螂 [lang2] /used in 螞螂|蚂螂[ma1 lang2]/used in 蜣螂[qiang1 lang2] and 虼螂[ge4 lang2]/used in 螳螂[tang2 lang2]/used in 蟑螂[zhang1 lang2]/
 螃 螃 [pang2] /used in 螃蟹[pang2 xie4]/
 螃蟹 螃蟹 [pang2 xie4] /crab (CL:隻|只[zhi1])/
-螄 蛳 [si1] /snail/
+螄 蛳 [si1] /used in 螺螄|螺蛳[luo2 si1]/
 螅 螅 [xi1] /used in 水螅[shui3 xi1]/
 螈 螈 [yuan2] /salamander/newt/
 螉 螉 [weng1] /see 蠮螉[ye1 weng1]/
@@ -108698,7 +108700,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 逼迫 逼迫 [bi1 po4] /to force/to compel/to coerce/
 逼逼 逼逼 [bi1 bi5] /(vulgar) to rattle on/to talk drivel/
 逾 逾 [yu2] /to exceed/to go beyond/to transcend/to cross over/to jump over/
-逾垣 逾垣 [yu2 yuan2] /to run away/to escape/
 逾期 逾期 [yu2 qi1] /to be overdue/to fail to meet a deadline/to be behind in doing sth/
 逾越 逾越 [yu2 yue4] /to exceed/
 逾越節 逾越节 [yu2 yue4 jie2] /Passover (Jewish holiday)/
@@ -111355,6 +111356,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 野徑 野径 [ye3 jing4] /country path/track in the wilderness/
 野心 野心 [ye3 xin1] /ambition/wild schemes/careerism/
 野心勃勃 野心勃勃 [ye3 xin1 bo2 bo2] /(idiom) highly ambitious/
+野心家 野心家 [ye3 xin1 jia1] /person with grand ambitions; ambitious schemer; power-hungry individual/
 野性 野性 [ye3 xing4] /wild nature/unruliness/
 野戰 野战 [ye3 zhan4] /battlefield operation/paintball/
 野戰軍 野战军 [ye3 zhan4 jun1] /field army/
@@ -119639,7 +119641,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 顛覆國家罪 颠覆国家罪 [dian1 fu4 guo2 jia1 zui4] /crime of incitement to overthrow the state/abbr. for 煽動顛覆國家政權|煽动颠覆国家政权[shan1 dong4 dian1 fu4 guo2 jia1 zheng4 quan2]/
 顛覆政府罪 颠覆政府罪 [dian1 fu4 zheng4 fu3 zui4] /crime of incitement to overthrow the state/abbr. for 煽動顛覆國家政權|煽动颠覆国家政权[shan1 dong4 dian1 fu4 guo2 jia1 zheng4 quan2]/
 顛覆罪 颠覆罪 [dian1 fu4 zui4] /crime of incitement to overthrow the state/abbr. for 煽動顛覆國家政權|煽动颠覆国家政权[shan1 dong4 dian1 fu4 guo2 jia1 zheng4 quan2]/
-顛踣 颠踣 [dian1 bo2] /to fall down/to fall forward/
 顛連 颠连 [dian1 lian2] /illogical/
 顛顛 颠颠 [dian1 dian1] /glad and diligent/
 顛鸞倒鳳 颠鸾倒凤 [dian1 luan2 dao3 feng4] /to have sexual intercourse/
@@ -122982,7 +122983,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 魯汶 鲁汶 [Lu3 wen4] /Leuven (a town in Belgium famous for its university)/
 魯爾區 鲁尔区 [Lu3 er3 Qu1] /the Ruhr, region in Germany/
 魯爾河 鲁尔河 [Lu3 er3 He2] /Ruhr River, a tributary of the Rhine in Germany/
-魯特啤酒 鲁特啤酒 [lu3 te4 pi2 jiu3] /root beer/
 魯特琴 鲁特琴 [lu3 te4 qin2] /(loanword) lute/
 魯班 鲁班 [Lu3 Ban1] /Lu Ban, legendary master craftsman, called the father of Chinese carpentry/
 魯甸 鲁甸 [Lu3 dian4] /see 魯甸縣|鲁甸县[Lu3 dian4 Xian4]/
