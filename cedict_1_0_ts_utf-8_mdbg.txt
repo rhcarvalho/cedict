@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125597
+#! entries=125603
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-19T04:38:49Z
-#! time=1797655129
+#! date=2026-12-20T08:26:29Z
+#! time=1797755189
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -12284,6 +12284,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 其實 其实 [qi2 shi2] /actually; in fact; really/
 其後 其后 [qi2 hou4] /next/later/after that/
 其所 其所 [qi2 suo3] /its place/one's appointed place/the place for that/
+其時 其时 [qi2 shi2] /(literary) at that time; at that moment; then/
 其樂不窮 其乐不穷 [qi2 le4 bu4 qiong2] /boundless joy/
 其樂無窮 其乐无穷 [qi2 le4 wu2 qiong2] /boundless joy/
 其樂融融 其乐融融 [qi2 le4 rong2 rong2] /(of relations) joyous and harmonious/
@@ -16570,7 +16571,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 區分 区分 [qu1 fen1] /to differentiate/to draw a distinction/to divide into categories/
 區分大小寫 区分大小写 [qu1 fen1 da4 xiao3 xie3] /case sensitive/distinguishing capitals from lowercase letters/
 區別 区别 [qu1 bie2] /difference/to distinguish/to discriminate/to make a distinction/CL:個|个[ge4]/
-區劃 区划 [qu1 hua4] /subdivision (e.g. of provinces into counties)/
+區劃 区划 [qu1 hua4] /division into zones or districts; subdivision/to demarcate; to divide into zones or districts/
 區區 区区 [qu1 qu1] /insignificant/trifling/merely/
 區區小事 区区小事 [qu1 qu1 xiao3 shi4] /trivial matter/trifle/
 區域 区域 [qu1 yu4] /area/region/district/
@@ -16582,7 +16583,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 區塊鏈 区块链 [qu1 kuai4 lian4] /(computing) blockchain/
 區字框 区字框 [qu1 zi4 kuang4] /radical 匚[fang1] (Kangxi radical 22)/
 區旗 区旗 [qu1 qi2] /district flag/
-區畫 区画 [qu1 hua4] /subdivision (e.g. of provinces into counties)/
 區碼 区码 [qu1 ma3] /area code/telephone dialing code/
 區處 区处 [qu1 chu3] /(literary) to handle/to treat/
 區處 区处 [qu1 chu4] /(literary) dwelling/residence/(Tw) regional office of a company/
@@ -17477,6 +17477,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 占著茅坑不拉屎 占着茅坑不拉屎 [zhan4 zhe5 mao2 keng1 bu4 la1 shi3] /lit. to occupy a latrine but not shit (proverb)/fig. to be a dog in the manger/
 卡 卡 [ka3] /to stop/to block/(computing) (coll.) slow/(loanword) card/CL:張|张[zhang1],片[pian4]/truck (from "car")/calorie (abbr. for 卡路里[ka3 lu4 li3])/cassette/
 卡 卡 [qia3] /to block/to be stuck/to be wedged/customs station/a clip/a fastener/a checkpost/Taiwan pr. [ka3]/
+卡bug 卡bug [ka3 bug] /(computing) to exploit a bug or glitch/(fig.) to exploit a loophole/
 卡丁車 卡丁车 [ka3 ding1 che1] /go-kart/
 卡介苗 卡介苗 [ka3 jie4 miao2] /BCG vaccine/bacillus Calmette-Guérin vaccine/
 卡仕達 卡仕达 [ka3 shi4 da2] /(loanword) custard/
@@ -19730,6 +19731,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 各就各位 各就各位 [ge4 jiu4 ge4 wei4] /(of the people in a group) to get into position (idiom)/(athletics) On your mark!/
 各式各樣 各式各样 [ge4 shi4 ge4 yang4] /(of) all kinds and sorts/various/
 各得其所 各得其所 [ge4 de2 qi2 suo3] /(idiom) each in the correct place; each is provided for/
+各懷鬼胎 各怀鬼胎 [ge4 huai2 gui3 tai1] /(idiom) each has their own hidden agenda/
 各打五十大板 各打五十大板 [ge4 da3 wu3 shi2 da4 ban3] /lit. to give each one a flogging of fifty strokes (idiom)/fig. to punish the guilty and the innocent alike/to put the blame on both parties/
 各抒己見 各抒己见 [ge4 shu1 ji3 jian4] /everyone gives their own view/
 各拉丹冬山 各拉丹冬山 [Ge4 la1 dan1 dong1 Shan1] /Mount Geladaindong or Geladandong in Qinghai (6621 m), the main peak of the Tanggula mountain range 唐古拉山脈|唐古拉山脉[Tang2 gu3 la1 Shan1 mai4]/
@@ -31935,6 +31937,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 它本身 它本身 [ta1 ben3 shen1] /itself/
 宄 宄 [gui3] /traitor/
 宅 宅 [zhai2] /residence/(coll.) to stay in at home/to hang around at home/
+宅基地 宅基地 [zhai2 ji1 di4] /rural residential plot (collectively owned land designated for a household's residence and associated facilities)/
 宅女 宅女 [zhai2 nu:3] /female geek; female nerd; otaku girl/
 宅子 宅子 [zhai2 zi5] /house; residence/
 宅度假 宅度假 [zhai2 du4 jia4] /staycation/residential vacation/
@@ -32553,7 +32556,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 定州市 定州市 [Ding4 zhou1 Shi4] /Dingzhou, county-level city directly administered by Hebei Province/
 定常態 定常态 [ding4 chang2 tai4] /constant state/fixed state/
 定座率 定座率 [ding4 zuo4 lu:4] /occupancy (i.e. proportion of seats occupied)/
-定式 定式 [ding4 shi4] /joseki (fixed opening pattern in go game)/
+定式 定式 [ding4 shi4] /fixed pattern; established convention; standard format/(Go) joseki (standard sequence of moves, typically in a corner)/
 定弦 定弦 [ding4 xian2] /tuning (stringed instrument)/(fig.) to make up one's mind/
 定影 定影 [ding4 ying3] /to fix a photographic image/
 定律 定律 [ding4 lu:4] /scientific law (e.g. law of conservation of energy)/(in human affairs) a generalization based on observation (e.g. "power corrupts")/
@@ -47498,6 +47501,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 捫心自問 扪心自问 [men2 xin1 zi4 wen4] /to ask oneself honestly/to search in one's heart/
 捭 捭 [bai3] /to spread out/to open/
 捭 捭 [bo4] /variant of 擘[bo4]/to separate/to split/
+捭闔縱橫 捭阖纵横 [bai3 he2 zong4 heng2] /see 縱橫捭闔|纵横捭阖[zong4 heng2 bai3 he2]/
 据 据 [ju1] /used in 拮据[jie2 ju1]/
 据 据 [ju4] /variant of 據|据[ju4]/
 捯 捯 [dao2] /(coll.) to reel in (string, yarn etc) by pulling hand over hand or by coiling/to step along/to look into/to pursue (a matter)/
@@ -48727,6 +48731,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 援助之手 援助之手 [yuan2 zhu4 zhi1 shou3] /a helping hand/
 援助交際 援助交际 [yuan2 zhu4 jiao1 ji4] /Enjo-kōsai or "compensated dating", a practice which originated in Japan where older men give money or luxury gifts to women for their companionship and sexual favors/
 援助機構 援助机构 [yuan2 zhu4 ji1 gou4] /relief agency; emergency service; rescue organization/
+援建 援建 [yuan2 jian4] /to provide aid for the construction of; to help build (as a form of aid)/
 援引 援引 [yuan2 yin3] /to quote; to cite/to recommend (a friend, an associate etc)/
 援手 援手 [yuan2 shou3] /assistance; a helping hand/to lend a hand/
 援救 援救 [yuan2 jiu4] /to come to the aid of/to save/to rescue from danger/to relieve/
@@ -52473,7 +52478,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 於 于 [yu2] /(of time or place) in; at; on/(indicating any indirect relation) to; toward; vis-à-vis; with regard to; for/(indicating a source) from; out of/(used in comparison) than/(used in the passive voice) by/
 於 於 [Yu1] /surname Yu/Taiwan pr. [Yu2]/
 於 於 [wu1] /(literary) Oh!/Ah!/
-於事無補 于事无补 [yu2 shi4 wu2 bu3] /unhelpful/useless/
+於事無補 于事无补 [yu2 shi4 wu2 bu3] /(idiom) to be of no help; to be of no avail; to not help matters/
 於心不忍 于心不忍 [yu2 xin1 bu4 ren3] /can't bear to/
 於是 于是 [yu2 shi4] /thereupon; as a result; consequently; thus; hence/
 於是乎 于是乎 [yu2 shi4 hu1] /(literary) and so; thereupon; thus/
@@ -70343,6 +70348,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 無虞匱乏 无虞匮乏 [wu2 yu2 kui4 fa2] /see 不虞匱乏|不虞匮乏[bu4 yu2 kui4 fa2]/
 無表情 无表情 [wu2 biao3 qing2] /expressionless/wooden (expression)/blank (face)/
 無補 无补 [wu2 bu3] /of no avail/not helping in the least/
+無補於事 无补于事 [wu2 bu3 yu2 shi4] /see 於事無補|于事无补[yu2 shi4 wu2 bu3]/
 無襯線 无衬线 [wu2 chen4 xian4] /(typography) sans serif/
 無視 无视 [wu2 shi4] /to ignore; to disregard/
 無解 无解 [wu2 jie3] /to have no solution/
@@ -79646,7 +79652,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 砄 砄 [jue2] /stone/rock/
 砅 砅 [li4] /cross stream by stepping on stones/
 砆 砆 [fu1] /agate/inferior gem/a kind of jade/
-砈 砈 [e4] /astatine (chemistry) (Tw)/
+砈 砈 [e4] /(Tw) (chemistry) astatine/
 砉 砉 [hua1] /sound of a thing flying fast by/whoosh/cracking sound/Taiwan pr. [huo4]/
 砉 砉 [xu1] /sound of flaying/
 砌 砌 [qi4] /to build by laying bricks or stones/
@@ -79872,7 +79878,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 砸錢 砸钱 [za2 qian2] /to spend big (on sth)/to pour a lot of money into sth/
 砸鍋 砸锅 [za2 guo1] /to fail/
 砸鍋賣鐵 砸锅卖铁 [za2 guo1 mai4 tie3] /to be willing to sacrifice everything one has (idiom)/
-砹 砹 [ai4] /astatine (chemistry)/
+砹 砹 [ai4] /(chemistry) astatine/
 砼 砼 [tong2] /concrete (building material)/
 硃 朱 [zhu1] /(bound form) cinnabar/
 硃砂 朱砂 [zhu1 sha1] /cinnabar/mercuric sulfide HgS/
@@ -81011,7 +81017,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 票證 票证 [piao4 zheng4] /a ticket/a pass (e.g. to enter a building)/
 票販子 票贩子 [piao4 fan4 zi5] /ticket scalper/
 票選 票选 [piao4 xuan3] /to vote by ballot/
-票面值 票面值 [piao4 mian4 zhi2] /par value/face value (of a bond)/
+票面 票面 [piao4 mian4] /face of a banknote, ticket, bond etc/
 祫 祫 [xia2] /triennial sacrifice to ancestors/
 祭 祭 [Zhai4] /surname Zhai/
 祭 祭 [ji4] /to offer a sacrifice to (gods or ancestors)/(in classical novels) to recite an incantation to activate a magic weapon; to wield (sth magic)/(bound form) ceremony/(Tw) (bound form) (celebratory) festival/
@@ -87212,6 +87218,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 縱橫交錯 纵横交错 [zong4 heng2 jiao1 cuo4] /criss-crossed (idiom)/
 縱橫字謎 纵横字谜 [zong4 heng2 zi4 mi2] /crossword/
 縱橫家 纵横家 [Zong4 heng2 jia1] /School of Diplomacy of the Warring States Period (475-221 BC) whose leading advocates were Su Qin 蘇秦|苏秦[Su1 Qin2] and Zhang Yi 張儀|张仪[Zhang4 Yi2]/
+縱橫捭闔 纵横捭阖 [zong4 heng2 bai3 he2] /(idiom) to strategically maneuver (in diplomacy, politics, business, social dealings etc)/
 縱橫馳騁 纵横驰骋 [zong4 heng2 chi2 cheng3] /to criss-cross/to run unhindered across the whole country/
 縱步 纵步 [zong4 bu4] /to stride/to bound/
 縱波 纵波 [zong4 bo1] /longitudinal wave/
@@ -98439,10 +98446,9 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 行政 行政 [xing2 zheng4] /administration/(attributive) administrative; executive/
 行政公署 行政公署 [xing2 zheng4 gong1 shu3] /administrative office/
 行政區 行政区 [xing2 zheng4 qu1] /administrative district/
-行政區劃 行政区划 [xing2 zheng4 qu1 hua4] /administrative subdivision/
+行政區劃 行政区划 [xing2 zheng4 qu1 hua4] /administrative division/
 行政區劃圖 行政区划图 [xing2 zheng4 qu1 hua4 tu2] /political map/
 行政區域 行政区域 [xing2 zheng4 qu1 yu4] /administrative area/
-行政區畫 行政区画 [xing2 zheng4 qu1 hua4] /administrative subdivision (e.g. of provinces into counties)/
 行政命令 行政命令 [xing2 zheng4 ming4 ling4] /executive order/
 行政員 行政员 [xing2 zheng4 yuan2] /administrator/
 行政單位 行政单位 [xing2 zheng4 dan1 wei4] /administrative unit (e.g. province 省[sheng3], prefecture 地區|地区[di4 qu1] or county 縣|县[xian4])/
@@ -110563,7 +110569,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 配電櫃 配电柜 [pei4 dian4 gui4] /power cabinet/switch box/
 配電站 配电站 [pei4 dian4 zhan4] /power distribution substation/
 配音 配音 [pei4 yin1] /dubbing (filmmaking)/
-配額 配额 [pei4 e2] /quota/ration/
+配額 配额 [pei4 e2] /quota; allotted amount/
 配飾 配饰 [pei4 shi4] /ornament (jewelry, accoutrements etc)/decorations/
 配餐 配餐 [pei4 can1] /catering/
 配體 配体 [pei4 ti3] /ligand/
@@ -112785,7 +112791,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 鎂磚 镁砖 [mei3 zhuan1] /magnesium brick (refractory material)/
 鎂粉 镁粉 [mei3 fen3] /magnesium powder (used in pyrotechnics etc)/(sports) gym chalk (magnesium carbonate), used as a drying agent on the hands of gymnasts, weight lifters etc/
 鎂鹽 镁盐 [mei3 yan2] /magnesium salt/
-鎄 锿 [ai1] /einsteinium (chemistry)/
+鎄 锿 [ai1] /(chemistry) einsteinium/
 鎇 镅 [mei2] /americium (chemistry)/
 鎉 鎉 [ta4] /thallium/
 鎊 镑 [bang4] /pound (sterling) (loanword)/
@@ -113224,7 +113230,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 鐽 𫟼 [da2] /darmstadtium (chemistry)/
 鐾 鐾 [bei4] /to sharpen (a knife) on a stone or a strop/Taiwan pr. [bi4]/
 鐿 镱 [yi4] /ytterbium (chemistry)/
-鑀 鑀 [ai4] /einsteinium (chemistry) (Tw)/ionium (former name of thorium)/
+鑀 鑀 [ai4] /(Tw) (chemistry) einsteinium/(old) (chemistry) ionium (thorium-230)/
 鑄 铸 [zhu4] /to cast or found metals/
 鑄件 铸件 [zhu4 jian4] /a casting (i.e. sth cast in a mold)/
 鑄劍為犁 铸剑为犁 [zhu4 jian4 wei2 li2] /(idiom) to beat swords into plowshares; to turn from war to peace/
@@ -118400,7 +118406,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 面不改色 面不改色 [mian4 bu4 gai3 se4] /(idiom) not bat an eyelid/
 面世 面世 [mian4 shi4] /to be published (of art, literary works etc)/to come out/to take shape/to see the light of day/
 面交 面交 [mian4 jiao1] /to deliver personally/to hand over face-to-face/
-面值 面值 [mian4 zhi2] /face value/par value/
+面值 面值 [mian4 zhi2] /face value; par value/
 面兒 面儿 [mian4 r5] /cover/outside/
 面具 面具 [mian4 ju4] /mask/
 面前 面前 [mian4 qian2] /in front of/facing/(in the) presence (of)/
