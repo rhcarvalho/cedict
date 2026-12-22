@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125610
+#! entries=125621
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-21T04:22:23Z
-#! time=1797826943
+#! date=2026-12-22T09:02:27Z
+#! time=1797930147
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -25018,6 +25018,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 在我看 在我看 [zai4 wo3 kan4] /in my opinion/in my view/
 在我看來 在我看来 [zai4 wo3 kan4 lai2] /in my opinion/
 在戶外 在户外 [zai4 hu4 wai4] /outdoors/
+在所不惜 在所不惜 [zai4 suo3 bu4 xi1] /(idiom) to be willing to pay any price; no matter what the cost/
 在所不計 在所不计 [zai4 suo3 bu4 ji4] /irrespective of/to have no concerns whatsoever about/
 在所不辭 在所不辞 [zai4 suo3 bu4 ci2] /not to refuse to (idiom)/not to hesitate to/
 在所難免 在所难免 [zai4 suo3 nan2 mian3] /to be unavoidable (idiom)/
@@ -27576,7 +27577,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 多肉 多肉 [duo1 rou4] /fleshy; meaty/succulents (abbr. for 多肉植物[duo1 rou4 zhi2 wu4])/
 多肉植物 多肉植物 [duo1 rou4 zhi2 wu4] /succulent (plant)/
 多育 多育 [duo1 yu4] /prolific/bearing many offspring/
-多肽 多肽 [duo1 tai4] /polypeptide, chain of amino acids linked by peptide bonds CO-NH, a component of protein/
+多肽 多肽 [duo1 tai4] /polypeptide/
 多胎妊娠 多胎妊娠 [duo1 tai1 ren4 shen1] /multiple pregnancy/
 多胞形 多胞形 [duo1 bao1 xing2] /polytope/
 多舛 多舛 [duo1 chuan3] /full of trouble and misfortune (usu. referring to sb's life)/
@@ -34988,6 +34989,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 小黑領噪鶥 小黑领噪鹛 [xiao3 hei1 ling3 zao4 mei2] /(bird species of China) lesser necklaced laughingthrush (Garrulax monileger)/
 小鼓 小鼓 [xiao3 gu3] /snare drum/
 小鼠 小鼠 [xiao3 shu3] /mouse/
+小鼻嘎 小鼻嘎 [xiao3 bi2 ga5] /(slang) tiny little thing (often used affectionately)/
 小龍 小龙 [xiao3 long2] /snake (as one of the 12 Chinese zodiac animals 生肖[sheng1 xiao4])/
 小龍蝦 小龙虾 [xiao3 long2 xia1] /crayfish; (esp.) red swamp crayfish 克氏原螯蝦|克氏原螯虾[Ke4 shi4 yuan2 ao2 xia1]/
 小𥻗子 小𥻗子 [xiao3 cha2 zi5] /gruel made from maize ground finer than 大𥻗子[da4 cha2 zi3]/
@@ -37116,6 +37118,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 巽他語 巽他语 [Xun4 ta1 yu3] /Sunda language, used in West Java province in Indonesia/
 巾 巾 [jin1] /towel/general purpose cloth/women's headcovering (old)/Kangxi radical 50/
 巾幗 巾帼 [jin1 guo2] /woman/woman's headdress (ancient)/
+巾幗不讓鬚眉 巾帼不让须眉 [jin1 guo2 bu4 rang4 xu1 mei2] /(idiom) women are in no way inferior to men/
+巾幗英雄 巾帼英雄 [jin1 guo2 ying1 xiong2] /(idiom) heroine; female hero/
 巾幗鬚眉 巾帼须眉 [jin1 guo2 xu1 mei2] /woman with a manly spirit/
 巿 巿 [fu2] /(literary) variant of 韍|韨[fu2]/
 帀 匝 [za1] /variant of 匝[za1]/
@@ -41610,6 +41614,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 思想包袱 思想包袱 [si1 xiang3 bao1 fu5] /sth weighing on one's mind/
 思想史 思想史 [si1 xiang3 shi3] /intellectual history/
 思想家 思想家 [si1 xiang3 jia1] /thinker/
+思想實驗 思想实验 [si1 xiang3 shi2 yan4] /thought experiment/
 思想庫 思想库 [si1 xiang3 ku4] /think tank/
 思想意識 思想意识 [si1 xiang3 yi4 shi2] /consciousness/
 思想頑鈍 思想顽钝 [si1 xiang3 wan2 dun4] /blunt thinking/apathy/
@@ -60444,6 +60449,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 歐咪呀給 欧咪呀给 [ou1 mi1 ya1 gei3] /(Tw) gift given when visiting sb (esp. a local specialty brought back from one's travels, or a special product of one's own country taken overseas) (loanword from Japanese "omiyage")/
 歐夜鷹 欧夜鹰 [ou1 ye4 ying1] /(bird species of China) European nightjar (Caprimulgus europaeus)/
 歐姆 欧姆 [ou1 mu3] /(loanword) ohm/
+歐姆定律 欧姆定律 [Ou1 mu3 ding4 lu:4] /(physics) Ohm's law/
 歐姆蛋 欧姆蛋 [ou1 mu3 dan4] /(Tw) omelette/
 歐姆龍 欧姆龙 [Ou1 mu3 long2] /Omron Corporation (Japanese electronics company)/
 歐安組織 欧安组织 [Ou1 An1 Zu3 zhi1] /Organization for Security and Cooperation in Europe (OSCE), abbr. for 歐洲安全與合作組織|欧洲安全与合作组织[Ou1 zhou1 An1 quan2 yu3 He2 zuo4 Zu3 zhi1]/
@@ -70454,6 +70460,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 焦爐 焦炉 [jiao1 lu2] /coking furnace/
 焦糖 焦糖 [jiao1 tang2] /caramel/
 焦耳 焦耳 [jiao1 er3] /(loanword) joule/
+焦耳定律 焦耳定律 [Jiao1 er3 ding4 lu:4] /(physics) Joule's law/
+焦耳熱 焦耳热 [jiao1 er3 re4] /(physics) Joule heat/
 焦距 焦距 [jiao1 ju4] /focal length/focal distance/
 焦躁 焦躁 [jiao1 zao4] /fretful/impatient/
 焦頭爛額 焦头烂额 [jiao1 tou2 lan4 e2] /lit. badly burned about the head (from trying to put out a fire) (idiom)/fig. hard-pressed; under pressure (from a heavy workload, creditors etc)/
@@ -74929,6 +74937,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 用作 用作 [yong4 zuo4] /to use for the purpose of/to serve as/
 用來 用来 [yong4 lai2] /to be used for/
 用光 用光 [yong4 guang1] /out of (supply)/spent/exhausted (used up)/depleted/
+用兵 用兵 [yong4 bing1] /to use military force/to command troops/
 用兵如神 用兵如神 [yong4 bing1 ru2 shen2] /to lead military operations with extraordinary skill/
 用具 用具 [yong4 ju4] /appliance/utensil/gear/equipment/
 用典 用典 [yong4 dian3] /to use literary quotations; to use phrases taken from the classics/
@@ -87183,7 +87192,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 縮放 缩放 [suo1 fang4] /scaling/resizing/zoom (graphics)/
 縮時攝影 缩时摄影 [suo1 shi2 she4 ying3] /time-lapse photography/
 縮格 缩格 [suo1 ge2] /(typesetting) to indent/
-縮氨酸 缩氨酸 [suo1 an1 suan1] /peptide (two or more amino acids linked by peptide bonds CO-NH)/
+縮氨酸 缩氨酸 [suo1 an1 suan1] /peptide/
 縮水 缩水 [suo1 shui3] /to shrink (in the wash)/fig. to shrink (of profits etc)/
 縮減 缩减 [suo1 jian3] /to cut/to reduce/
 縮略 缩略 [suo1 lu:e4] /to contract/to abbreviate/abbreviation/
@@ -89072,6 +89081,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 老調重彈 老调重弹 [lao3 diao4 chong2 tan2] /to play the same old tune (idiom); unoriginal/
 老謀深算 老谋深算 [lao3 mou2 shen1 suan4] /rigorous schemes and deep foresight (idiom); astute and circumspect/
 老譜 老谱 [lao3 pu3] /old ways; old habit/
+老豆 老豆 [lao3 dou4] /(Cantonese) dad/
 老資格 老资格 [lao3 zi1 ge2] /veteran/
 老賬 老账 [lao3 zhang4] /lit. old account/old debt/fig. old scores to settle/old quarrels/old grudge/
 老賴 老赖 [lao3 lai4] /(coll.) debt dodger/
@@ -90464,12 +90474,12 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 肺臟 肺脏 [fei4 zang4] /lungs/
 肺通氣 肺通气 [fei4 tong1 qi4] /pulmonary ventilation (medicine)/
 肼 肼 [jing3] /hydrazine/
-肽 肽 [tai4] /peptide (two or more amino acids linked by peptide bonds CO-NH)/
-肽單位 肽单位 [tai4 dan1 wei4] /peptide unit (on protein chain)/
-肽基 肽基 [tai4 ji1] /peptide group/peptide unit/
+肽 肽 [tai4] /peptide/
+肽單位 肽单位 [tai4 dan1 wei4] /peptide unit; peptide group/
+肽基 肽基 [tai4 ji1] /peptide group; peptide unit/
 肽聚糖 肽聚糖 [tai4 ju4 tang2] /peptidoglycan (PG) or murein (polymer of sugars and amino acids forming cell wall)/
-肽鍵 肽键 [tai4 jian4] /peptide bond CO-NH/bond in protein between carboxyl radical and amino radical/
-肽鏈 肽链 [tai4 lian4] /peptide chain (chain of amino acids making up protein)/
+肽鍵 肽键 [tai4 jian4] /peptide bond/
+肽鏈 肽链 [tai4 lian4] /peptide chain/
 胂 胂 [shen4] /arsine/
 胂凡納明 胂凡纳明 [shen4 fan2 na4 ming2] /arsphenamine/
 胃 胃 [wei4] /stomach/CL:個|个[ge4]/
@@ -90622,6 +90632,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 胚芽米 胚芽米 [pei1 ya2 mi3] /semipolished rice (i.e. rice minus the husk, but including the germ)/
 胚芽鞘 胚芽鞘 [pei1 ya2 qiao4] /coleoptile, protective sheath covering an emerging shoot (botany)/
 胛 胛 [jia3] /shoulder blade/
+胜 胜 [sheng1] /old term for 肽[tai4] (peptide)/
 胝 胝 [zhi1] /used in 胼胝[pian2 zhi1]/
 胞 胞 [bao1] /placenta/womb/born of the same parents/
 胞兄 胞兄 [bao1 xiong1] /elder brother born to the same parents/
@@ -96285,7 +96296,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 薄油層 薄油层 [bo2 you2 ceng2] /oil sheet/
 薄海 薄海 [bo2 hai3] /vast area/all the way to the sea/
 薄烤餅 薄烤饼 [bo2 kao3 bing3] /pancake/
-薄熙來 薄熙来 [Bo2 Xi1 lai2] /Bo Xilai (1949-), PRC politician, appointed to the Politburo in 2007, sentenced in 2013 to life imprisonment for corruption and misconduct/
+薄熙來 薄熙来 [Bo2 Xi1 lai2] /Bo Xilai (1949–), former PRC politician, Politburo member and Chongqing Party secretary (2007–2012), sentenced in 2013 to life imprisonment for bribery, embezzlement and abuse of power/
 薄片 薄片 [bao2 pian4] /thin slice/thin section/flake/Taiwan pr. [bo2 pian4]/
 薄瑞光 薄瑞光 [Bo2 Rui4 guang1] /Raymond Burghard (1945-), US diplomat and ambassador to Vietnam 2001-2004, chairman of American Institute in Taiwan from 2006/
 薄產 薄产 [bo2 chan3] /meager estate/small means/
