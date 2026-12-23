@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125621
+#! entries=125625
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-22T09:02:27Z
-#! time=1797930147
+#! date=2026-12-23T06:21:29Z
+#! time=1798006889
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -14003,6 +14003,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 判斷語 判断语 [pan4 duan4 yu3] /predicate/
 判明 判明 [pan4 ming2] /to distinguish/to ascertain/
 判決 判决 [pan4 jue2] /judgment (by a court of law)/to pass judgment on/to sentence/
+判決書 判决书 [pan4 jue2 shu1] /written judgment (issued by a court)/
 判然 判然 [pan4 ran2] /markedly/clearly/
 判監 判监 [pan4 jian1] /to sentence (sb) to imprisonment/
 判罪 判罪 [pan4 zui4] /to convict (sb of a crime)/
@@ -16753,6 +16754,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 千秋萬代 千秋万代 [qian1 qiu1 wan4 dai4] /throughout the ages/
 千篇一律 千篇一律 [qian1 pian1 yi1 lu:4] /thousand articles, same rule (idiom); stereotyped and repetitive/once you've seen one, you've seen them all/
 千米 千米 [qian1 mi3] /kilometer/
+千紙鶴 千纸鹤 [qian1 zhi3 he4] /paper crane; origami crane/
 千絲萬縷 千丝万缕 [qian1 si1 wan4 lu:3] /(idiom) intricately interconnected/
 千萬 千万 [qian1 wan4] /ten million/countless/many/one must by all means/
 千葉 千叶 [Qian1 ye4] /Chiba (Japanese surname, prefecture, and city)/
@@ -67077,6 +67079,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 游走 游走 [you2 zou3] /to swim away/
 游錫堃 游锡堃 [You2 Xi1 kun1] /Yu Shyi-kun (1948-) Taiwanese politician/
 游隼 游隼 [you2 sun3] /(bird species of China) peregrine falcon (Falco peregrinus)/
+游離基 游离基 [you2 li2 ji1] /(chemistry) free radical/
 游魚 游鱼 [you2 yu2] /a fish moving about in water/
 渺 渺 [miao3] /(of an expanse of water) vast/distant and indistinct/tiny or insignificant/
 渺乎其微 渺乎其微 [miao3 hu1 qi2 wei1] /remote and insignificant (idiom)/
@@ -82648,7 +82651,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 窩囊廢 窝囊废 [wo1 nang5 fei4] /(coll.) spineless coward/wimp/a good-for-nothing/
 窩囊氣 窝囊气 [wo1 nang5 qi4] /pent-up frustration/petty annoyances/
 窩囊費 窝囊费 [wo1 nang5 fei4] /(slang) hard-earned wages (pun on 窩囊廢|窝囊废[wo1 nang5 fei4])/
-窩夫 窝夫 [wo1 fu1] /waffle (loanword)/
+窩夫 窝夫 [wo1 fu1] /(HK) (loanword) waffle/
 窩子 窝子 [wo1 zi5] /lair/den/stronghold/
 窩巢 窝巢 [wo1 chao2] /nest/
 窩工 窝工 [wo1 gong1] /(of workers) to have no work to do/to be underutilized (due to lack of supplies, poor organization by management etc)/
@@ -84287,8 +84290,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 粉黛 粉黛 [fen3 dai4] /face powder and eyebrow liner/cosmetics/(fig.) beautiful woman/
 粑 粑 [ba1] /a round flat cake (dialect)/
 粒 粒 [li4] /grain; granule; pellet; particle/classifier for small round objects (peas, bullets, peanuts, pills, grains etc)/(Tw) classifier for larger round objects (watermelon etc)/
-粒子 粒子 [li4 zi3] /(elementary) particle/grain/
-粒子 粒子 [li4 zi5] /grain (of rice)/granule/
+粒子 粒子 [li4 zi3] /(physics) elementary particle/
+粒子 粒子 [li4 zi5] /grain; granule; pellet/
 粒子加速器 粒子加速器 [li4 zi3 jia1 su4 qi4] /particle accelerator/
 粒子束 粒子束 [li4 zi3 shu4] /beam of elementary particles/
 粒子流 粒子流 [li4 zi3 liu2] /stream of particles/particle flow/
@@ -94900,7 +94903,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 華埠 华埠 [Hua2 bu4] /Chinatown/also called 唐人街[Tang2 ren2 jie1]/
 華夏 华夏 [Hua2 xia4] /old name for China/Cathay/
 華夏銀行 华夏银行 [Hua2 xia4 Yin2 hang2] /Huaxia Bank/
-華夫 华夫 [hua2 fu1] /waffle (loanword)/
+華夫餅 华夫饼 [hua2 fu1 bing3] /(loanword) waffle/
 華威 华威 [Hua2 wei1] /Warwick (name)/University of Warwick, Coventry, UK/
 華威大學 华威大学 [Hua2 wei1 Da4 xue2] /University of Warwick, Coventry, UK/
 華安 华安 [Hua2 an1] /see 華安縣|华安县[Hua2 an1 Xian4]/
@@ -123842,6 +123845,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 鹽度 盐度 [yan2 du4] /salinity/
 鹽成土 盐成土 [yan2 cheng2 tu3] /halosol (soil taxonomy)/
 鹽業 盐业 [yan2 ye4] /salt industry/
+鹽橋 盐桥 [yan2 qiao2] /(chemistry) salt bridge/
 鹽水 盐水 [yan2 shui3] /salt water/brine/
 鹽池 盐池 [Yan2 chi2] /Yanchi county in Ningxia/a saltpan/
 鹽池縣 盐池县 [Yan2 chi2 Xian4] /Yanchi, a county in Wuzhong City 吳忠市|吴忠市[Wu2 zhong1 Shi4], Ningxia/
