@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125625
+#! entries=125640
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-23T06:21:29Z
-#! time=1798006889
+#! date=2026-12-24T09:06:28Z
+#! time=1798103188
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -9420,7 +9420,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 偵查 侦查 [zhen1 cha2] /to detect/to investigate/
 偵毒器 侦毒器 [zhen1 du2 qi4] /detection unit/
 偵毒管 侦毒管 [zhen1 du2 guan3] /detector tube/
-偵測 侦测 [zhen1 ce4] /to detect/to sense/
+偵測 侦测 [zhen1 ce4] /to detect; to sense/
 偵測器 侦测器 [zhen1 ce4 qi4] /detector/
 偵破 侦破 [zhen1 po4] /to investigate (as detective)/to solve (crime)/to uncover (a plot)/to sniff out/to break in and analyze/detective work/to scout/
 偵緝 侦缉 [zhen1 ji1] /to track down/to investigate and arrest/
@@ -9498,6 +9498,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 偷襲 偷袭 [tou1 xi2] /to mount a sneak attack/to raid/
 偷跑 偷跑 [tou1 pao3] /to sneak off; to slip away/(sports) to jump the gun; to make a false start/(fig.) to jump the gun; to start doing sth before it's allowed/(of a movie, game etc) to be leaked before the official release/
 偷運 偷运 [tou1 yun4] /to smuggle/
+偷錄 偷录 [tou1 lu4] /to secretly record (audio or video)/
 偷閑 偷闲 [tou1 xian2] /to snatch a moment of leisure/to take a break from work/also written 偷閒|偷闲[tou1 xian2]/
 偷閒 偷闲 [tou1 xian2] /to snatch a moment of leisure/to take a break from work/
 偷雞不成蝕把米 偷鸡不成蚀把米 [tou1 ji1 bu4 cheng2 shi2 ba3 mi3] /lit. to try to steal a chicken only to end up losing the rice used to lure it (idiom)/fig. to try to gain an advantage only to end up worse off/to go for wool and come back shorn/
@@ -32293,7 +32294,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 安閑 安闲 [an1 xian2] /at one's ease/carefree/
 安閑自在 安闲自在 [an1 xian2 zi4 zai5] /leisurely and free (idiom); carefree and at ease/
 安閑自得 安闲自得 [an1 xian2 zi4 de2] /feeling comfortably at ease (idiom)/
-安閑隨意 安闲随意 [an1 xian2 sui2 yi4] /leisurely and free (idiom); carefree and at ease/
 安閒 安闲 [an1 xian2] /peaceful and carefree/leisurely/
 安閒舒適 安闲舒适 [an1 xian2 shu1 shi4] /leisurely and free (idiom)/carefree and at ease/
 安防 安防 [an1 fang2] /security (protection of people and property) (abbr. for 安全防范[an1 quan2 fang2 fan4])/
@@ -35883,6 +35883,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 山藥蛋 山药蛋 [shan1 yao5 dan4] /(dialect) potato/(dialect) rube; yokel/
 山蘇 山苏 [shan1 su1] /bird's nest fern (Asplenium nidus)/
 山行 山行 [shan1 xing2] /mountain hike/
+山裡紅 山里红 [shan1 li3 hong2] /large-fruited variety of Chinese hawthorn (Crataegus pinnatifida var. major)/
 山西 山西 [Shan1 xi1] /see 山西省[Shan1 xi1 Sheng3]/
 山西大學 山西大学 [Shan1 xi1 Da4 xue2] /Shanxi University/
 山西獸 山西兽 [Shan1 xi1 shou4] /Shansitherium fuguensis (early giraffe)/
@@ -40824,6 +40825,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 德國之聲 德国之声 [De2 guo2 zhi1 Sheng1] /Deutsche Welle, German publicly-operated international broadcaster/
 德國人 德国人 [De2 guo2 ren2] /German person or people/
 德國學術交流總署 德国学术交流总署 [De2 guo2 Xue2 shu4 Jiao1 liu2 Zong3 shu3] /German Academic Exchange Service (DAAD) (Tw)/
+德國小蠊 德国小蠊 [De2 guo2 xiao3 lian2] /German cockroach (Blattella germanica)/
 德國戰車 德国战车 [De2 guo2 zhan4 che1] /Rammstein (German metal band)/
 德國標準化學會 德国标准化学会 [De2 guo2 Biao1 zhun3 hua4 Xue2 hui4] /Deutsches Institut für Normung e.V. (DIN)/German Institute for Standardization/
 德國漢莎航空公司 德国汉莎航空公司 [De2 guo2 Han4 sha1 Hang2 kong1 Gong1 si1] /Deutsche Lufthansa AG/
@@ -41782,7 +41784,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 性徵 性征 [xing4 zheng1] /sexual characteristic/
 性快感 性快感 [xing4 kuai4 gan3] /sexual pleasure/
 性急 性急 [xing4 ji2] /impatient/
-性情 性情 [xing4 qing2] /nature/temperament/
+性情 性情 [xing4 qing2] /temperament; disposition; nature/
 性惡論 性恶论 [xing4 e4 lun4] /"human nature is evil", theory advocated by Xunzi 荀子[Xun2 zi3]/
 性愛 性爱 [xing4 ai4] /sex/lovemaking/
 性感 性感 [xing4 gan3] /sex appeal/eroticism/sexuality/sexy/
@@ -41946,6 +41948,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 恆牙 恒牙 [heng2 ya2] /(dentistry) permanent tooth/
 恆生 恒生 [Heng2 sheng1] /Hang Seng (the name of a bank in Hong Kong and of the stock market index the bank established)/
 恆生中資企業指數 恒生中资企业指数 [Heng2 sheng1 Zhong1 zi1 Qi3 ye4 Zhi3 shu4] /Hang Seng China-Affiliated Corporations Index (HSCCI)/
+恆產 恒产 [heng2 chan3] /real estate; immovable property/
 恆等 恒等 [heng2 deng3] /identity ≡ (math., logic)/identical/
 恆等式 恒等式 [heng2 deng3 shi4] /identity (math.)/
 恆速率 恒速率 [heng2 su4 lu:4] /constant velocity/
@@ -43294,6 +43297,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 慣常 惯常 [guan4 chang2] /usual/customary/
 慣性 惯性 [guan4 xing4] /(physics) inertia/(fig.) force of habit/tendency to do things in the accustomed way/habitual/
 慣性系 惯性系 [guan4 xing4 xi4] /inertial system/inertial frame (mechanics)/
+慣於 惯于 [guan4 yu2] /to be in the habit of; to be accustomed to/
 慣有 惯有 [guan4 you3] /customary; usual/
 慣犯 惯犯 [guan4 fan4] /recidivist/habitual criminal/
 慣用 惯用 [guan4 yong4] /to use habitually/habitual/customary/
@@ -43554,8 +43558,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 應城 应城 [Ying4 cheng2] /see 應城市|应城市[Ying4 cheng2 Shi4]/
 應城市 应城市 [Ying4 cheng2 Shi4] /Yingcheng, a county-level city in Xiaogan City 孝感市[Xiao4 gan3 Shi4], Hubei/
 應報 应报 [ying4 bao4] /see 報應|报应[bao4 ying4]/
-應天承運 应天承运 [ying4 tian1 cheng2 yun4] /lit. to respond to heaven and suit the times (idiom); to rule according to the will of heaven/the Divine Right of kings/
-應天順時 应天顺时 [ying4 tian1 shun4 shi2] /lit. to respond to heaven and suit the times (idiom); to rule according to the will of heaven/the Divine Right of kings/
 應對 应对 [ying4 dui4] /to answer; to reply/to handle; to deal with/response/
 應對如流 应对如流 [ying4 dui4 ru2 liu2] /to respond fluently/to answer smartly/
 應屆 应届 [ying1 jie4] /this year's/the current year's/
@@ -48135,6 +48137,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 接觸 接触 [jie1 chu4] /to touch/to contact/access/in touch with/
 接觸不良 接触不良 [jie1 chu4 bu4 liang2] /loose or defective contact (elec.)/
 接觸器 接触器 [jie1 chu4 qi4] /contactor/
+接診 接诊 [jie1 zhen3] /(of a doctor, clinic or hospital) to receive a patient for treatment/
 接警 接警 [jie1 jing3] /(of police, fire brigade etc) to receive a report of an incident/
 接踵 接踵 [jie1 zhong3] /to follow on sb's heels/
 接踵而來 接踵而来 [jie1 zhong3 er2 lai2] /see 接踵而至[jie1 zhong3 er2 zhi4]/
@@ -61940,6 +61943,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 毛象 毛象 [mao2 xiang4] /mammoth/
 毛豬 毛猪 [mao2 zhu1] /live pig/
 毛賊 毛贼 [mao2 zei2] /thief/
+毛躁 毛躁 [mao2 zao5] /impatient; short-tempered/rash; careless/
 毛遂 毛遂 [Mao2 Sui4] /Mao Sui (third century BC), who proverbially offered his services to the King of Chu 楚, see 毛遂自薦|毛遂自荐[Mao2 Sui4 zi4 jian4]/
 毛遂自薦 毛遂自荐 [Mao2 Sui4 zi4 jian4] /Mao Sui recommends himself (idiom); to offer one's services (in the style of Mao Sui offering his services to king of Chu 楚 of the Warring states)/
 毛選 毛选 [Mao2 xuan3] /Selected Works of Mao Zedong (abbr. for 毛澤東選集|毛泽东选集[Mao2 Ze2 dong1 Xuan3 ji2])/
@@ -64701,6 +64705,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 洋話 洋话 [yang2 hua4] /foreign language (esp. Western)/
 洋貨 洋货 [yang2 huo4] /Western goods/imported goods (in former times)/
 洋車 洋车 [yang2 che1] /rickshaw/
+洋車前子 洋车前子 [yang2 che1 qian2 zi3] /psyllium/
 洋錢 洋钱 [yang2 qian2] /foreign money/flat silver (former coinage)/also written 銀元|银元/
 洋鎬 洋镐 [yang2 gao3] /pickaxe/
 洋面 洋面 [yang2 mian4] /ocean surface/
@@ -67833,6 +67838,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 滷蛋 卤蛋 [lu3 dan4] /peeled boiled egg, stewed in soy sauce and other flavorings/
 滸 浒 [hu3] /bank of a river/
 滹 滹 [hu1] /used in 滹沱河[Hu1 tuo2 He2]/
+滹沱河 滹沱河 [Hu1 tuo2 He2] /Hutuo River, flowing through Shanxi and Hebei/
 滻 浐 [chan3] /name of a river in Shaanxi province/see 滻河|浐河[Chan3 He2]/
 滻河 浐河 [Chan3 He2] /Chan River (in Shaanxi province)/
 滾 滚 [gun3] /to boil/to roll/to take a hike/Get lost!/
@@ -70635,6 +70641,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 煞到 煞到 [sha4 dao4] /(Tw) to like/to fall in love with/
 煞尾 煞尾 [sha1 wei3] /to finish off/to wind up/
 煞性子 煞性子 [sha1 xing4 zi5] /to vent anger/
+煞星 煞星 [sha4 xing1] /malevolent deity or spirit; star believed to bring misfortune/(fig.) sb or sth that brings misfortune; jinx; bane/(fig.) vicious or fearsome person/
 煞是 煞是 [sha4 shi4] /extremely/very/
 煞有介事 煞有介事 [sha4 you3 jie4 shi4] /to make a show of being very much in earnest (idiom)/to act as if one is taking things very seriously/
 煞有其事 煞有其事 [sha4 you3 qi2 shi4] /see 煞有介事[sha4 you3 jie4 shi4]/
@@ -71677,6 +71684,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 爾後 尔后 [er3 hou4] /henceforth/thereafter/subsequently/
 爾德 尔德 [Er3 de2] /Eid (Islam)/
 爾格 尔格 [er3 ge2] /erg (physics) (loanword)/
+爾灣 尔湾 [Er3 wan1] /Irvine, California/
 爾等 尔等 [er3 deng3] /(literary) you (plural)/
 爾虞我詐 尔虞我诈 [er3 yu2 wo3 zha4] /lit. you hoodwink me and I cheat you (idiom)/fig. each tries to outwit the other/deceit and treachery/
 爾詐我虞 尔诈我虞 [er3 zha4 wo3 yu2] /see 爾虞我詐|尔虞我诈[er3 yu2 wo3 zha4]/
@@ -87521,6 +87529,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 繡像 绣像 [xiu4 xiang4] /character illustrations in classical Chinese novels/
 繡墩 绣墩 [xiu4 dun1] /see 坐墩[zuo4 dun1]/
 繡帷 绣帷 [xiu4 wei2] /tapestry/
+繡球 绣球 [xiu4 qiu2] /embroidered ball (traditional ornament)/hydrangea/
 繡球花 绣球花 [xiu4 qiu2 hua1] /hydrangea/
 繡球藤 绣球藤 [xiu4 qiu2 teng2] /Clematis montana/
 繡花 绣花 [xiu4 hua1] /to embroider/to do embroidery/
@@ -88319,6 +88328,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 美洛昔康 美洛昔康 [mei3 luo4 xi1 kang1] /meloxicam (anti-inflammatory drug)/
 美洲 美洲 [Mei3 zhou1] /America (including North, Central and South America)/the Americas/abbr. for 亞美利加洲|亚美利加洲[Ya4 mei3 li4 jia1 Zhou1]/
 美洲國家組織 美洲国家组织 [Mei3 zhou1 Guo2 jia1 Zu3 zhi1] /Organization of American States/
+美洲大蠊 美洲大蠊 [Mei3 zhou1 da4 lian2] /American cockroach (Periplaneta americana)/
 美洲大陸 美洲大陆 [Mei3 zhou1 da4 lu4] /the Americas/North and South American continents/
 美洲獅 美洲狮 [Mei3 zhou1 shi1] /cougar/mountain lion/puma/
 美洲綠翅鴨 美洲绿翅鸭 [Mei3 zhou1 lu:4 chi4 ya1] /(bird species of China) green-winged teal (Anas carolinensis)/
@@ -96781,6 +96791,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 藥用 药用 [yao4 yong4] /medicinal use/pharmaceutical/
 藥用價值 药用价值 [yao4 yong4 jia4 zhi2] /medicinal value/
 藥療 药疗 [yao4 liao2] /medication/herbal remedy/
+藥石 药石 [yao4 shi2] /(old) medicines and stone acupuncture needles/(literary) medicines; medical treatments/(fig.) remedy; corrective advice/
 藥石無靈 药石无灵 [yao4 shi2 wu2 ling2] /(idiom) (of a sick person or disease) to be incurable/
 藥籤 药签 [yao4 qian1] /medical swab/
 藥罐 药罐 [yao4 guan4] /pot for decocting herbal medicine/
@@ -97406,6 +97417,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 蚰蜒路 蚰蜒路 [you2 yan5 lu4] /lit. centipede's path/fig. narrow winding road/
 蚱 蚱 [zha4] /used in 螞蚱|蚂蚱[ma4 zha5] and 蚱蜢[zha4 meng3]/used in 蚱蟬|蚱蝉[zha4 chan2]/
 蚱蜢 蚱蜢 [zha4 meng3] /grasshopper/
+蚱蟬 蚱蝉 [zha4 chan2] /black cicada (Cryptotympana atrata)/
 蚱蟲 蚱虫 [zha4 chong2] /grasshopper/
 蚲 蚲 [ping2] /(literary) rice weevil/
 蚳 蚳 [chi2] /ant eggs/
@@ -111392,6 +111404,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 野果 野果 [ye3 guo3] /wild fruit/
 野格利口酒 野格利口酒 [Ye3 ge2 li4 kou3 jiu3] /Jägermeister (alcoholic drink)/
 野櫻莓 野樱莓 [ye3 ying1 mei2] /chokeberry (Aronia melanocarpa)/
+野泳 野泳 [ye3 yong3] /to swim in unguarded natural waters/
 野漢子 野汉子 [ye3 han4 zi5] /woman's lover/
 野火 野火 [ye3 huo3] /wildfire/
 野火春風 野火春风 [ye3 huo3 chun1 feng1] /abbr. for 野火燒不盡，春風吹又生|野火烧不尽，春风吹又生[ye3 huo3 shao1 bu4 jin4 , chun1 feng1 chui1 you4 sheng1]/
@@ -112282,6 +112295,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 銳不可當 锐不可当 [rui4 bu4 ke3 dang1] /unstoppable/hard to hold back/
 銳利 锐利 [rui4 li4] /sharp/keen/acute/incisive/penetrating/perceptive/
 銳化 锐化 [rui4 hua4] /to sharpen/
+銳器 锐器 [rui4 qi4] /sharp instrument (with a cutting edge or pointed tip)/
 銳志 锐志 [rui4 zhi4] /firm determination/
 銳意 锐意 [rui4 yi4] /acute determination/dauntless/
 銳敏 锐敏 [rui4 min3] /acute/astute/perceptive/
@@ -115014,6 +115028,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 阿波羅 阿波罗 [A1 bo1 luo2] /Apollo (loanword)/
 阿波羅計劃 阿波罗计划 [A1 bo1 luo2 ji4 hua4] /the Apollo project (1961-1975), the NASA moon landing project/
 阿洛菲 阿洛菲 [A1 luo4 fei1] /Alofi, capital of Niue/
+阿洛酮糖 阿洛酮糖 [a1 luo4 tong2 tang2] /allulose; psicose (a low-calorie sweetener)/
 阿混 阿混 [a1 hun4] /(dialect) idler/loafer/
 阿爸 阿爸 [A1 ba4] /Abba (Aramaic word father)/by ext. God the Father in Christian gospel/
 阿爸 阿爸 [a1 ba4] /(dialect) father/
@@ -116589,7 +116604,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 雙生 双生 [shuang1 sheng1] /twin (attributive)/twins/
 雙生兄弟 双生兄弟 [shuang1 sheng1 xiong1 di4] /twin brothers/
 雙百方針 双百方针 [shuang1 bai3 fang1 zhen1] /refers to 百花運動|百花运动[Bai3 hua1 Yun4 dong4] with its slogan 百花齊放，百家爭鳴|百花齐放，百家争鸣/
-雙盲 双盲 [shuang1 mang2] /double-blind (scientific experiment)/
+雙盲 双盲 [shuang1 mang2] /double-blind (experiment, study etc)/
 雙相障礙 双相障碍 [shuang1 xiang4 zhang4 ai4] /bipolar disorder/
 雙眸 双眸 [shuang1 mou2] /one's pair of eyes/
 雙眼 双眼 [shuang1 yan3] /the two eyes/
