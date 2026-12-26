@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125660
+#! entries=125674
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-25T03:11:36Z
-#! time=1798168296
+#! date=2026-12-26T07:49:28Z
+#! time=1798271368
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -3230,7 +3230,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 並排 并排 [bing4 pai2] /side by side/abreast/
 並未 并未 [bing4 wei4] /(used to stress that sth did not turn out as one might have expected) did not actually ...; has not actually .../
 並條 并条 [bing4 tiao2] /drawing (textile industry)/
-並激 并激 [bing4 ji1] /parallel excitation/shunt excitation/shunt-wound (e.g. electric generator)/
+並激 并激 [bing4 ji1] /(electrical engineering) shunt excitation; shunt-wound/
 並發 并发 [bing4 fa1] /to happen simultaneously/
 並發計算 并发计算 [bing4 fa1 ji4 suan4] /concurrent computing/
 並稱 并称 [bing4 cheng1] /joint name/combined name/
@@ -6201,7 +6201,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 他人 他人 [ta1 ren2] /another person; sb else; other people/
 他他米 他他米 [ta1 ta1 mi3] /see 榻榻米[ta4 ta4 mi3]/
 他信 他信 [Ta1 xin4] /Thaksin Shinawatra (1949-), Thai businessman and politician, prime minister 2001-2006/
-他們 他们 [ta1 men5] /they; them/
+他們 他们 [ta1 men5] /they; them (referring to people, regardless of gender)/
 他加祿語 他加禄语 [Ta1 jia1 lu4 yu3] /Tagalog (language)/
 他喵的 他喵的 [ta1 miao1 de5] /drat/frick/(euphemistic variant of 他媽的|他妈的[ta1 ma1 de5])/
 他國 他国 [ta1 guo2] /another country/
@@ -16656,6 +16656,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 十大神獸 十大神兽 [shi2 da4 shen2 shou4] /the Baidu 10 mythical creatures (a set of hoax animals and puns linked to PRC Internet censorship)/
 十天干 十天干 [shi2 tian1 gan1] /the ten Heavenly Stems 甲[jia3], 乙[yi3], 丙[bing3], 丁[ding1], 戊[wu4], 己[ji3], 庚[geng1], 辛[xin1], 壬[ren2], 癸[gui3] (used cyclically in the calendar and as ordinal number like Roman I, II, III)/
 十字 十字 [shi2 zi4] /cross road/cross-shaped/crucifix/the character ten/
+十字弓 十字弓 [shi2 zi4 gong1] /crossbow/
 十字形 十字形 [shi2 zi4 xing2] /cruciform/cross shape/
 十字架 十字架 [shi2 zi4 jia4] /cross/crucifix/yoke one has to endure/
 十字架刑 十字架刑 [shi2 zi4 jia4 xing2] /crucifiction/
@@ -30158,8 +30159,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 奸邪 奸邪 [jian1 xie2] /crafty and evil/a treacherous villain/
 奸險 奸险 [jian1 xian3] /malicious/treacherous/wicked and crafty/
 奸黨 奸党 [jian1 dang3] /a clique of traitors/
-她 她 [ta1] /she/
-她們 她们 [ta1 men5] /they; them (females)/
+她 她 [ta1] /she; her/(personification) she; her (referring to one's homeland, alma mater etc)/
+她們 她们 [ta1 men5] /they; them (referring to females)/
 她瑪 她玛 [Ta1 ma3] /Tamir (mother of Perez and Zerah)/
 她經濟 她经济 [ta1 jing1 ji4] /"she-economy" reflecting women's economic contribution/euphemism for prostitution-based economy/
 奼 姹 [cha4] /(literary) beautiful/
@@ -31942,8 +31943,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 宀 宀 [mian2] /"roof" radical (Kangxi radical 40), occurring in 家, 定, 安 etc, referred to as 寶蓋|宝盖[bao3 gai4]/
 宁 㝉 [zhu4] /to store/to stand/space between the door and the entrance screen/
 宂 冗 [rong3] /variant of 冗[rong3]/
-它 它 [ta1] /it/
-它們 它们 [ta1 men5] /they; them/
+它 它 [ta1] /it (referring to animals or things)/
+它們 它们 [ta1 men5] /they; them (referring to animals or things)/
 它本身 它本身 [ta1 ben3 shen1] /itself/
 宄 宄 [gui3] /traitor/
 宅 宅 [zhai2] /residence/(coll.) to stay in at home/to hang around at home/
@@ -33405,6 +33406,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 寒冷 寒冷 [han2 leng3] /cold (climate)/frigid/very cold/
 寒噤 寒噤 [han2 jin4] /a shiver/
 寒士 寒士 [han2 shi4] /(old) impoverished scholar/
+寒夜 寒夜 [han2 ye4] /cold night/
 寒天 寒天 [han2 tian1] /chilly weather/(loanword from Japanese) agar-agar/
 寒帶 寒带 [han2 dai4] /polar climate/
 寒微 寒微 [han2 wei1] /of humble origin/
@@ -37607,12 +37609,13 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 帶調 带调 [dai4 diao4] /to have a tone mark/
 帶貨 带货 [dai4 huo4] /(coll.) to smuggle/
 帶賽 带赛 [dai4 sai4] /(slang) (Tw) to bring bad luck/
-帶走 带走 [dai4 zou3] /to carry; to take away/
+帶走 带走 [dai4 zou3] /to take away/
 帶路 带路 [dai4 lu4] /to lead the way; to guide; to show the way/(fig.) to instruct/
 帶路人 带路人 [dai4 lu4 ren2] /a guide/fig. instructor/
 帶過 带过 [dai4 guo4] /to give sth only cursory attention/to treat sth as not very significant/
 帶釦 带扣 [dai4 kou4] /buckle/
 帶隊 带队 [dai4 dui4] /to lead a team/to lead a group/group leader/(tourism) tour guide/
+帶離 带离 [dai4 li2] /to take away; to lead away/
 帶電 带电 [dai4 dian4] /to be electrified; to be charged; to be live/
 帶電粒子 带电粒子 [dai4 dian4 li4 zi3] /electrically charged particles/
 帶霉 带霉 [dai4 mei2] /musty/moldy/
@@ -49179,6 +49182,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 摩爾定律 摩尔定律 [Mo2 er3 ding4 lu:4] /(computing) Moore's law/
 摩爾斯電碼 摩尔斯电码 [Mo2 er3 si1 dian4 ma3] /Morse code/
 摩爾根 摩尔根 [Mo2 er3 gen1] /Morgan (name)/
+摩爾濃度 摩尔浓度 [mo2 er3 nong2 du4] /(chemistry) molarity/
+摩爾質量 摩尔质量 [mo2 er3 zhi4 liang4] /(chemistry) molar mass/
 摩爾門 摩尔门 [Mo2 er3 men2] /Mormon (religion)/
 摩爾門經 摩尔门经 [Mo2 er3 men2 Jing1] /Book of Mormon/
 摩登 摩登 [mo2 deng1] /modern (loanword)/fashionable/
@@ -51414,6 +51419,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 數學公式 数学公式 [shu4 xue2 gong1 shi4] /formula/
 數學分析 数学分析 [shu4 xue2 fen1 xi1] /analysis (branch of mathematics)/
 數學家 数学家 [shu4 xue2 jia1] /mathematician/
+數學期望 数学期望 [shu4 xue2 qi1 wang4] /(math.) expected value; expectation/
 數學模型 数学模型 [shu4 xue2 mo2 xing2] /mathematical model/
 數學物理 数学物理 [shu4 xue2 wu4 li3] /mathematical physics/
 數學物理學 数学物理学 [shu4 xue2 wu4 li3 xue2] /mathematical physics/
@@ -53806,6 +53812,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 晚半天兒 晚半天儿 [wan3 ban5 tian1 r5] /late afternoon/
 晚報 晚报 [wan3 bao4] /evening newspaper/(in a newspaper's name) Evening News/
 晚場 晚场 [wan3 chang3] /evening show (at theater etc)/
+晚婚 晚婚 [wan3 hun1] /to marry later in life/
 晚婚晚育 晚婚晚育 [wan3 hun1 wan3 yu4] /to marry and give birth late/
 晚安 晚安 [wan3 an1] /Good night!/Good evening!/
 晚宴 晚宴 [wan3 yan4] /banquet/dinner party/soiree/
@@ -59799,6 +59806,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 橡皮 橡皮 [xiang4 pi2] /rubber/an eraser/CL:塊|块[kuai4]/
 橡皮圖章 橡皮图章 [xiang4 pi2 tu2 zhang1] /(lit. and fig.) rubber stamp/
 橡皮擦 橡皮擦 [xiang4 pi2 ca1] /eraser/rubber/CL:塊|块[kuai4]/
+橡皮樹 橡皮树 [xiang4 pi2 shu4] /rubber plant (Ficus elastica)/
 橡皮泥 橡皮泥 [xiang4 pi2 ni2] /plasticine/modeling clay/
 橡皮球 橡皮球 [xiang4 pi2 qiu2] /rubber ball/
 橡皮筋 橡皮筋 [xiang4 pi2 jin1] /rubber band/
@@ -61027,6 +61035,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 歪斜 歪斜 [wai1 xie2] /crooked/askew/oblique/slanting/out of plumb/
 歪曲 歪曲 [wai1 qu1] /to distort/to misrepresent/
 歪果仁 歪果仁 [wai1 guo3 ren2] /(slang) foreigner (pun on 外國人|外国人[wai4 guo2 ren2])/
+歪樓 歪楼 [wai1 lou2] /(Internet slang) to go off-topic; to derail a thread/
 歪歪扭扭 歪歪扭扭 [wai1 wai1 niu3 niu3] /crooked; askew/
 歪歪斜斜 歪歪斜斜 [wai1 wai1 xie2 xie2] /shuddering/trembling/a trembling scrawl (of handwriting)/
 歪理 歪理 [wai1 li3] /fallacious reasoning/preposterous argument/
@@ -69577,6 +69586,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 炬 炬 [ju4] /torch/
 炭 炭 [tan4] /wood charcoal/coal/
 炭墼 炭墼 [tan4 ji1] /coal briquette/
+炭火 炭火 [tan4 huo3] /charcoal fire/
 炭焙 炭焙 [tan4 bei4] /charcoal-roasted/
 炭疽 炭疽 [tan4 ju1] /(medicine) anthrax/(horticulture) anthracnose; canker/
 炭疽桿菌 炭疽杆菌 [tan4 ju1 gan3 jun1] /anthrax bacterium (Bacillus anthracis)/
@@ -71975,7 +71985,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 牟定縣 牟定县 [Mou2 ding4 Xian4] /Mouding, a county in Chuxiong Yi Autonomous Prefecture 楚雄彝族自治州[Chu3 xiong2 Yi2 zu2 Zi4 zhi4 zhou1], Yunnan/
 牟平 牟平 [Mu4 ping2] /see 牟平區|牟平区[Mu4 ping2 Qu1]/
 牟平區 牟平区 [Mu4 ping2 Qu1] /Muping, a district of Yantai City 煙台市|烟台市[Yan1 tai2 Shi4], Shandong/
-牠 它 [ta1] /it (pronoun for an animal)/
+牠 它 [ta1] /it (referring to an animal)/
+牠們 它们 [ta1 men5] /they; them (referring to animals)/
 牡 牡 [mu3] /(of a bird, animal or plant) male/key/hills/
 牡丹 牡丹 [Mu3 dan5] /see 牡丹區|牡丹区[Mu3 dan5 Qu1]/
 牡丹 牡丹 [mu3 dan5] /tree peony (Paeonia suffruticosa)/
@@ -75543,7 +75554,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 番瓜 番瓜 [fan1 gua1] /(dialect) pumpkin/
 番界 番界 [fan1 jie4] /territory occupied by aborigines in Taiwan (old)/
 番番 番番 [fan1 fan1] /time and time again/
-番石榴 番石榴 [fan1 shi2 liu5] /guava (fruit)/
+番石榴 番石榴 [fan1 shi2 liu5] /guava/
 番禺 番禺 [Pan1 yu2] /see 番禺區|番禺区[Pan1 yu2 Qu1]/
 番禺區 番禺区 [Pan1 yu2 Qu1] /Panyu, a district of Guangzhou City 廣州市|广州市[Guang3 zhou1 Shi4], Guangdong/
 番紅花 番红花 [fan1 hong2 hua1] /saffron (Crocus sativus)/
@@ -75667,7 +75678,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 異構體 异构体 [yi4 gou4 ti3] /isomer (chemistry)/
 異樣 异样 [yi4 yang4] /difference/peculiar/
 異步 异步 [yi4 bu4] /asynchronous/
-異步傳輸模式 异步传输模式 [yi4 bu4 chuan2 shu1 mo2 shi4] /asynchronous transfer mode/ATM/
+異步傳輸模式 异步传输模式 [yi4 bu4 chuan2 shu1 mo2 shi4] /asynchronous transfer mode (ATM)/
 異母 异母 [yi4 mu3] /(of siblings) having the same father but different mothers/
 異源多倍體 异源多倍体 [yi4 yuan2 duo1 bei4 ti3] /allopolyploid (polyploid with chromosomes of different species)/
 異焉 异焉 [yi4 yan1] /feeling surprised at sth/
@@ -82050,6 +82061,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 種植體 种植体 [zhong4 zhi2 ti3] /implant (dentistry)/
 種樹 种树 [zhong4 shu4] /to plant trees/
 種牙 种牙 [zhong4 ya2] /dental implant/
+種球 种球 [zhong3 qiu2] /(horticulture) bulb or similar plant structure (corm, tuber, tuberous root, rhizome etc) used for propagation/
 種瓜得瓜，種豆得豆 种瓜得瓜，种豆得豆 [zhong4 gua1 de2 gua1 , zhong4 dou4 de2 dou4] /lit. Sow melon and you get melon, sow beans and you get beans (idiom); fig. As you sow, so shall you reap./One must live with the consequences of one's actions./You've made your bed, now must lie on it./
 種田 种田 [zhong4 tian2] /to farm/farming/
 種畜 种畜 [zhong3 chu4] /breeding stock (of animal species)/stud/
@@ -102343,6 +102355,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 謊稱 谎称 [huang3 cheng1] /to claim; to pretend/
 謊言 谎言 [huang3 yan2] /lie/
 謊話 谎话 [huang3 hua4] /lie/
+謊話連篇 谎话连篇 [huang3 hua4 lian2 pian1] /to be full of lies/
 謊騙 谎骗 [huang3 pian4] /to deceive; to cheat/
 謋 謋 [huo4] /sound of flesh being separated from the bone/
 謌 歌 [ge1] /variant of 歌[ge1]/
@@ -116819,6 +116832,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 雞子兒 鸡子儿 [ji1 zi3 r5] /(coll.) hen's egg/
 雞尾酒 鸡尾酒 [ji1 wei3 jiu3] /(calque) cocktail/
 雞尾鋸 鸡尾锯 [ji1 wei3 ju4] /keyhole saw/pad saw/
+雞屎果 鸡屎果 [ji1 shi3 guo3] /(coll.) guava/
 雞巴 鸡巴 [ji1 ba5] /dick/penis (vulgar)/
 雞年 鸡年 [ji1 nian2] /Year of the Cock (e.g. 2005)/
 雞心領 鸡心领 [ji1 xin1 ling3] /(of clothing) V-neck/
@@ -118320,7 +118334,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 非同尋常 非同寻常 [fei1 tong2 xun2 chang2] /(idiom) extraordinary/
 非同小可 非同小可 [fei1 tong2 xiao3 ke3] /extremely important/no small matter/
 非同步 非同步 [fei1 tong2 bu4] /asynchronous/
-非同步傳輸模式 非同步传输模式 [fei1 tong2 bu4 chuan2 shu1 mo2 shi4] /asynchronous transfer mode (ATM)/
+非同步傳輸模式 非同步传输模式 [fei1 tong2 bu4 chuan2 shu1 mo2 shi4] /(Tw) asynchronous transfer mode (ATM)/
 非同質化代幣 非同质化代币 [fei1 tong2 zhi4 hua4 dai4 bi4] /non-fungible token (NFT)/
 非命 非命 [fei1 ming4] /unnatural death; violent death/
 非國大 非国大 [Fei1 guo2 da4] /African National Congress, ANC/abbr. for 非洲人國民大會|非洲人国民大会[Fei1 zhou1 ren2 guo2 min2 da4 hui4]/
