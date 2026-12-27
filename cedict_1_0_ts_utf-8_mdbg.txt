@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125674
+#! entries=125683
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-26T07:49:28Z
-#! time=1798271368
+#! date=2026-12-27T03:30:34Z
+#! time=1798342234
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -11149,6 +11149,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 內參 内参 [nei4 can1] /restricted document, available only to certain individuals such as high-ranking Party officials (abbr. for 內部參考|内部参考)/(literary) palace eunuch/
 內向 内向 [nei4 xiang4] /reserved (personality)/introverted/(economics etc) domestic-oriented/
 內含 内含 [nei4 han2] /to contain/to include/
+內含子 内含子 [nei4 han2 zi3] /(genetics) intron/
 內唇 内唇 [nei4 chun2] /epipharynx (entomology)/inner part of the lip/
 內啡素 内啡素 [nei4 fei1 su4] /endorphin/
 內啡肽 内啡肽 [nei4 fei1 tai4] /endorphin/
@@ -24996,12 +24997,10 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 在 在 [zai4] /to exist; to be alive/(of sb or sth) to be (located) at/(used before a verb to indicate an action in progress)/
 在一起 在一起 [zai4 yi1 qi3] /together/
 在下 在下 [zai4 xia4] /under/myself (humble)/
-在下面 在下面 [zai4 xia4 mian4] /underneath/
 在世 在世 [zai4 shi4] /to be alive/
 在乎 在乎 [zai4 hu5] /to rest with; to lie in; to be due to (a certain attribute)/(often used in the negative) to care about/
 在任 在任 [zai4 ren4] /to be in office; incumbent/
 在位 在位 [zai4 wei4] /to be on the throne; to reign/to hold a particular leadership position/
-在位時代 在位时代 [zai4 wei4 shi2 dai4] /reign (of a king, emperor etc)/
 在來米 在来米 [zai4 lai2 mi3] /(Tw) long-grained non-glutinous rice/
 在先 在先 [zai4 xian1] /to come first/previous/prior/beforehand/first/formerly/
 在內 在内 [zai4 nei4] /(included) in it/among them/
@@ -25011,7 +25010,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 在台 在台 [zai4 Tai2] /in Taiwan (used attributively)/
 在售 在售 [zai4 shou4] /available for purchase/
 在地 在地 [zai4 di4] /(Tw) local; native (from Taiwanese 在地, Tai-lo pr. [tsāi-tē])/
-在地下 在地下 [zai4 di4 xia4] /underground/
 在場 在场 [zai4 chang3] /to be present; to be on the scene/
 在外 在外 [zai4 wai4] /outer/excluded/
 在天之靈 在天之灵 [zai4 tian1 zhi1 ling2] /soul and spirit of the deceased/
@@ -25026,7 +25024,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 在意 在意 [zai4 yi4] /to care about/to mind/
 在我看 在我看 [zai4 wo3 kan4] /in my opinion/in my view/
 在我看來 在我看来 [zai4 wo3 kan4 lai2] /in my opinion/
-在戶外 在户外 [zai4 hu4 wai4] /outdoors/
 在所不惜 在所不惜 [zai4 suo3 bu4 xi1] /(idiom) to be willing to pay any price; no matter what the cost/
 在所不計 在所不计 [zai4 suo3 bu4 ji4] /irrespective of/to have no concerns whatsoever about/
 在所不辭 在所不辞 [zai4 suo3 bu4 ci2] /not to refuse to (idiom)/not to hesitate to/
@@ -25038,12 +25035,10 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 在望 在望 [zai4 wang4] /within view; visible/(fig.) in the offing; around the corner; soon to materialize/
 在朝 在朝 [zai4 chao2] /sitting (currently serving, e.g. board members)/
 在校 在校 [zai4 xiao4] /(attributive) to be enrolled in a school (or university etc)/
-在槍口 在枪口 [zai4 qiang1 kou3] /at gunpoint/
 在此 在此 [zai4 ci3] /hereto/here/
 在此之前 在此之前 [zai4 ci3 zhi1 qian2] /before that/beforehand/previously/
 在此之後 在此之后 [zai4 ci3 zhi1 hou4] /after this/afterwards/next/
 在此之際 在此之际 [zai4 ci3 zhi1 ji4] /meanwhile/at the same time/
-在深處 在深处 [zai4 shen1 chu4] /deeply/
 在理 在理 [zai4 li3] /reasonable/sensible/
 在線 在线 [zai4 xian4] /online; connected to the Internet/(fig.) (coll.) (of a person) mentally focused; engaged; (of skills, performance etc) sharp; on point; functioning at a high level/
 在編 在编 [zai4 bian1] /(of personnel or positions) having permanent status under China's official staffing system 編制|编制[bian1 zhi4], with full benefits and job security/
@@ -25051,7 +25046,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 在職訓練 在职训练 [zai4 zhi2 xun4 lian4] /on-the-job training/
 在華 在华 [zai4 Hua2] /within China/during one's visit to China/
 在行 在行 [zai4 hang2] /to be adept at sth/to be an expert in a trade or profession/
-在訴訟期間 在诉讼期间 [zai4 su4 song4 qi1 jian1] /pendente lite/during litigation/
 在讀 在读 [zai4 du2] /to be studying (at a school or research institute)/
 在身 在身 [zai4 shen1] /to possess/to be occupied or burdened with (work, a contract, a lawsuit)/
 在逃 在逃 [zai4 tao2] /to be at large (of a criminal)/
@@ -27376,7 +27370,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 外面 外面 [wai4 mian4] /outside (also pr. [wai4 mian5] for this sense)/surface/exterior/external appearance/
 外頭 外头 [wai4 tou5] /outside; outdoors/
 外顯 外显 [wai4 xian3] /externally manifested; visible; evident/
-外顯子 外显子 [wai4 xian3 zi3] /(genetics) an exon/
+外顯子 外显子 [wai4 xian3 zi3] /(genetics) exon/
 外顯性 外显性 [wai4 xian3 xing4] /(genetics) penetrance/
 外顯率 外显率 [wai4 xian3 lu:4] /(genetics) penetrance/
 外飛地 外飞地 [wai4 fei1 di4] /enclave (foreign land inside us)/(Tw) exclave (our land outside us)/
@@ -29515,7 +29509,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 夾腳拖 夹脚拖 [jia1 jiao3 tuo1] /flip-flops/
 夾腳拖鞋 夹脚拖鞋 [jia2 jiao3 tuo1 xie2] /flip-flops/
 夾襖 夹袄 [jia2 ao3] /lined jacket/double layered jacket/CL:件[jian4]/
-夾角 夹角 [jia1 jiao3] /angle (between two intersecting lines)/
+夾角 夹角 [jia1 jiao3] /included angle; angle between two directions/
 夾起尾巴 夹起尾巴 [jia1 qi3 wei3 ba5] /to tuck one's tail between one's legs/fig. to back down/in a humiliating situation/
 夾道 夹道 [jia1 dao4] /a narrow street (lined with walls)/to line the street/
 夾道歡迎 夹道欢迎 [jia1 dao4 huan1 ying2] /to line the streets in welcome/
@@ -42331,6 +42325,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 悲天憫人 悲天悯人 [bei1 tian1 min3 ren2] /to bemoan the state of the universe and pity the fate of mankind/
 悲悼 悲悼 [bei1 dao4] /to mourn/to grieve over sb's death/
 悲悽 悲凄 [bei1 qi1] /pitiable/sorrowful/
+悲情 悲情 [bei1 qing2] /pitiful; tragic/(literary) grief; sorrow/
 悲惻 悲恻 [bei1 ce4] /grieved/sorrowful/
 悲愁 悲愁 [bei1 chou2] /melancholy/
 悲愴 悲怆 [bei1 chuang4] /sorrow/tragic/
@@ -50371,6 +50366,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 收款 收款 [shou1 kuan3] /to receive payment; to collect money/
 收款臺 收款台 [shou1 kuan3 tai2] /checkout counter/cashier's desk/
 收殘綴軼 收残缀轶 [shou1 can2 zhui4 yi4] /to gather and patch up sth that is badly damaged (idiom)/
+收治 收治 [shou1 zhi4] /(of a hospital) to admit (a patient) for treatment/
 收獲 收获 [shou1 huo4] /variant of 收穫|收获[shou1 huo4]/
 收生婆 收生婆 [shou1 sheng1 po2] /midwife/
 收留 收留 [shou1 liu2] /to offer shelter; to have sb in one's care/
@@ -50531,6 +50527,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 攻略 攻略 [gong1 lu:e4] /(literary) to storm and capture/strategy; directions; guide; how-to/
 攻砭 攻砭 [gong1 bian1] /to perform acupuncture/
 攻破 攻破 [gong1 po4] /to make a breakthrough/to break through/to breach (military)/
+攻角 攻角 [gong1 jiao3] /(aerodynamics) angle of attack/
 攻訐 攻讦 [gong1 jie2] /to attack sb by exposing faults/to denounce/
 攻讀 攻读 [gong1 du2] /to major (in a field)/to study a specialty to obtain a higher degree/
 攻關 攻关 [gong1 guan1] /to storm a strategic pass/fig. to tackle a key problem/
@@ -51186,6 +51183,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 敦煌市 敦煌市 [Dun1 huang2 Shi4] /Dunhuang, a county-level city in Jiuquan City 酒泉市[Jiu3 quan2 Shi4], Gansu/
 敦煌石窟 敦煌石窟 [Dun1 huang2 shi2 ku1] /Dunhuang caves in Gansu/refers to Mogao caves 莫高石窟[Mo4 gao1 shi2 ku1]/
 敦睦 敦睦 [dun1 mu4] /to promote friendly relations/
+敦請 敦请 [dun1 qing3] /(formal) to cordially invite; to earnestly request/
 敦豪 敦豪 [Dun1 hao2] /DHL, international courier and logistics group/
 敧 敧 [qi3] /to pick up thing with chopsticks or pincers./
 敪 敪 [duo2] /to weigh/to cut/to come without being invited/
@@ -59094,7 +59092,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 槍傷 枪伤 [qiang1 shang1] /gunshot wound/
 槍刺 枪刺 [qiang1 ci4] /bayonet/
 槍匪 枪匪 [qiang1 fei3] /bandits with guns/an armed criminal/a gunman/
-槍口 枪口 [qiang1 kou3] /muzzle of a gun/
+槍口 枪口 [qiang1 kou3] /muzzle (of a gun)/
 槍子 枪子 [qiang1 zi3] /bullet/
 槍崩 枪崩 [qiang1 beng1] /(coll.) to shoot dead/
 槍彈 枪弹 [qiang1 dan4] /bullet/
@@ -63194,6 +63192,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 汪東城 汪东城 [Wang1 Dong1 cheng2] /Jiro Wang (1981-), Taiwanese singer and actor/
 汪汪 汪汪 [wang1 wang1] /gleaming with tears/woof woof (sound of a dog barking)/(literary) (of a body of water) broad and deep/
 汪洋 汪洋 [wang1 yang2] /vast body of water/CL:片[pian4]/
+汪洋大海 汪洋大海 [wang1 yang2 da4 hai3] /(idiom) vast ocean; (fig.) vast expanse; sea (of sth)/
 汪清 汪清 [Wang1 qing1] /see 汪清縣|汪清县[Wang1 qing1 Xian4]/
 汪清縣 汪清县 [Wang1 qing1 Xian4] /Wangqing, a county in Yanbian Korean Autonomous Prefecture 延邊朝鮮族自治州|延边朝鲜族自治州[Yan2 bian1 Chao2 xian3 zu2 Zi4 zhi4 zhou1], Jilin/
 汪精衛 汪精卫 [Wang1 Jing1 wei4] /Wang Jingwei (1883–1944), Chinese politician who later collaborated with Japan during World War II/
@@ -71111,6 +71110,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 熱釋光 热释光 [re4 shi4 guang1] /thermoluminescence/
 熱量 热量 [re4 liang4] /heat/quantity of heat/calorific value/
 熱量單位 热量单位 [re4 liang4 dan1 wei4] /thermal unit/unit of heat/
+熱量炸彈 热量炸弹 [re4 liang4 zha4 dan4] /calorie bomb; extremely high-calorie food or drink/
 熱銷 热销 [re4 xiao1] /to sell well/hot-selling/
 熱錢 热钱 [re4 qian2] /(finance) hot money/
 熱鍋上的螞蟻 热锅上的蚂蚁 [re4 guo1 shang5 de5 ma3 yi3] /(like) a cat on a hot tin roof/anxious/agitated/
@@ -78134,6 +78134,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 直幅 直幅 [zhi2 fu2] /vertical scroll/(advertising) vertical banner/
 直待 直待 [zhi2 dai4] /to wait until/until/
 直徑 直径 [zhi2 jing4] /diameter/
+直性 直性 [zhi2 xing4] /straightforward; forthright/
+直性子 直性子 [zhi2 xing4 zi5] /straightforward; forthright/straightforward person/
 直情徑行 直情径行 [zhi2 qing2 jing4 xing2] /straightforward and honest in one's actions (idiom)/
 直感 直感 [zhi2 gan3] /intuition/direct feeling or understanding/
 直愣愣 直愣愣 [zhi2 leng4 leng4] /staring blankly/
@@ -79599,6 +79601,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 石田 石田 [Shi2 tian2] /Ishida (Japanese surname and place name)/
 石破天驚 石破天惊 [shi2 po4 tian1 jing1] /earth-shattering/breakthrough/remarkable and original work/
 石硪 石硪 [shi2 wo4] /flat stone with ropes attached, used to ram the ground/
+石硫合劑 石硫合剂 [shi2 liu2 he2 ji4] /lime sulfur (a fungicide and pesticide)/
 石碑 石碑 [shi2 bei1] /stele/stone tablet (for inscription)/CL:方[fang1]/
 石磙 石磙 [shi2 gun3] /stone roller/
 石磨 石磨 [shi2 mo4] /grindstone/
@@ -84527,6 +84530,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 精神支柱 精神支柱 [jing1 shen2 zhi1 zhu4] /moral pillars/spiritual props/
 精神文明 精神文明 [jing1 shen2 wen2 ming2] /spiritual culture/
 精神日本人 精神日本人 [jing1 shen2 Ri4 ben3 ren2] /(neologism) "spiritually Japanese person"; person who identifies strongly with Japan/
+精神暴力 精神暴力 [jing1 shen2 bao4 li4] /psychological violence; psychological abuse/
 精神滿腹 精神满腹 [jing1 shen2 man3 fu4] /full of wisdom (idiom); astute and widely experienced/
 精神潔癖 精神洁癖 [jing1 shen2 jie2 pi3] /moral fastidiousness; psychological obsession with maintaining moral purity in thoughts, relationships etc/
 精神煥發 精神焕发 [jing1 shen2 huan4 fa1] /in high spirits (idiom); glowing with health and vigor/
@@ -91203,6 +91207,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 腐敗罪 腐败罪 [fu3 bai4 zui4] /the crime of corruption/
 腐朽 腐朽 [fu3 xiu3] /rotten/decayed/decadent/degenerate/
 腐殖土 腐殖土 [fu3 zhi2 tu3] /humus (topsoil of decayed vegetation)/
+腐殖質 腐殖质 [fu3 zhi2 zhi4] /humus/
 腐殖酸 腐殖酸 [fu3 zhi2 suan1] /humic acid/
 腐熟 腐熟 [fu3 shu2] /(of compost) fully decomposed/
 腐爛 腐烂 [fu3 lan4] /to rot/to putrefy/(fig.) corrupt/
@@ -91311,6 +91316,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 腦癱 脑瘫 [nao3 tan1] /cerebral palsy/
 腦神經 脑神经 [nao3 shen2 jing1] /cranial nerves/
 腦筋 脑筋 [nao3 jin1] /brains/mind/head/way of thinking/
+腦筋急轉彎 脑筋急转弯 [nao3 jin1 ji2 zhuan3 wan1] /brainteaser/
 腦細胞 脑细胞 [nao3 xi4 bao1] /brain cell/
 腦脊液 脑脊液 [nao3 ji3 ye4] /cerebrospinal fluid (CSF)/
 腦腫瘤 脑肿瘤 [nao3 zhong3 liu2] /brain tumor/
@@ -95532,6 +95538,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 著床 着床 [zhuo2 chuang2] /to lie down on a bed/(physiology) implantation (attachment of a blastocyst to the lining of the uterus)/(of an oyster larva) to attach to a substrate/(fig.) to take root/to become established/
 著忙 着忙 [zhao2 mang2] /to rush/in a hurry/to worry about being late/
 著急 着急 [zhao2 ji2] /to worry; to feel anxious/to feel a sense of urgency; to be in a hurry/Taiwan pr. [zhao1ji2]/
+著急忙慌 着急忙慌 [zhao2 ji2 mang2 huang1] /(coll.) to be in a great hurry; to be in a fluster/
 著惱 着恼 [zhuo2 nao3] /to be enraged/
 著想 着想 [zhuo2 xiang3] /to give thought (to others)/to consider (other people's needs)/also pr. [zhao2 xiang3]/
 著意 着意 [zhuo2 yi4] /to act with diligent care/
@@ -95853,6 +95860,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 蒸汽 蒸汽 [zheng1 qi4] /steam/
 蒸汽壓路機 蒸汽压路机 [zheng1 qi4 ya1 lu4 ji1] /steamroller/
 蒸汽掛燙機 蒸汽挂烫机 [zheng1 qi4 gua4 tang4 ji1] /garment steamer/
+蒸汽朋克 蒸汽朋克 [zheng1 qi4 peng2 ke4] /steampunk/
 蒸汽機 蒸汽机 [zheng1 qi4 ji1] /steam engine/
 蒸汽機車 蒸汽机车 [zheng1 qi4 ji1 che1] /steam locomotive/
 蒸湘 蒸湘 [Zheng1 xiang1] /see 蒸湘區|蒸湘区[Zheng1 xiang1 Qu1]/
@@ -105404,7 +105412,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 跏趺 跏趺 [jia1 fu1] /to sit in the lotus position/
 跐 跐 [ci3] /to trample/to step/to walk on the ball of the foot/
 跑 跑 [pao2] /(of an animal) to paw (the ground)/
-跑 跑 [pao3] /to run/to run away/to escape/to run around (on errands etc)/(of a gas or liquid) to leak or evaporate/(verb complement) away/off/
+跑 跑 [pao3] /to run/to go (somewhere); to make a trip/to run around (on errands etc)/to run away; to escape/to leak; to evaporate/(verb complement) away; off/
 跑了和尚跑不了廟 跑了和尚跑不了庙 [pao3 le5 he2 shang4 pao3 bu4 liao3 miao4] /the monk can run away, but the temple won't run with him (idiom)/you can run this time, but you'll have to come back/I'll get you sooner or later/also written 跑得了和尚，跑不了廟|跑得了和尚，跑不了庙[pao3 de2 liao3 he2 shang4 , pao3 bu4 liao3 miao4]/
 跑了和尚，跑不了寺 跑了和尚，跑不了寺 [pao3 le5 he2 shang4 , pao3 bu4 liao3 si4] /the monk can run away, but the temple won't run with him (idiom)/you can run this time, but you'll have to come back/I'll get you sooner or later/
 跑來跑去 跑来跑去 [pao3 lai2 pao3 qu4] /to scamper/to run around/
@@ -107443,6 +107451,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 迎火 迎火 [ying2 huo3] /backfire (firefighting)/
 迎神賽會 迎神赛会 [ying2 shen2 sai4 hui4] /folk festival, esp. involving shrine or image of God/
 迎親 迎亲 [ying2 qin1] /(of the groom's family) to send a bridal sedan chair 花轎|花轿 to fetch the bride/to send a party to escort the bride to the groom's house/
+迎角 迎角 [ying2 jiao3] /(aerodynamics) angle of attack/
 迎賓 迎宾 [ying2 bin1] /to welcome a guest/to entertain a customer (of prostitute)/
 迎難而上 迎难而上 [ying2 nan2 er2 shang4] /(idiom) to press on in the face of challenges/
 迎面 迎面 [ying2 mian4] /directly; head-on (collision)/(of wind) in one's face/
@@ -125261,7 +125270,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 鼻毛 鼻毛 [bi2 mao2] /nose hair/
 鼻水 鼻水 [bi2 shui3] /nasal mucus/snivel/
 鼻涕 鼻涕 [bi2 ti4] /nasal mucus; snivel; snot/
-鼻涕蟲 鼻涕虫 [bi2 ti4 chong2] /a slug/sb with a runny nose/
+鼻涕蟲 鼻涕虫 [bi2 ti4 chong2] /slug/(coll.) sb with a runny nose/
 鼻淵 鼻渊 [bi2 yuan1] /nasosinusitis/
 鼻炎 鼻炎 [bi2 yan2] /rhinitis/
 鼻煙 鼻烟 [bi2 yan1] /snuff (powdered tobacco for sniffing)/
