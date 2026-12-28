@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125683
+#! entries=125680
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-27T03:30:34Z
-#! time=1798342234
+#! date=2026-12-28T09:15:13Z
+#! time=1798449313
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -1763,6 +1763,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 上海體育場 上海体育场 [Shang4 hai3 Ti3 yu4 chang3] /Shanghai Stadium/
 上游 上游 [shang4 you2] /upper reaches (of a river)/upper level/upper echelon/upstream/
 上湯 上汤 [shang4 tang1] /(regional) stock (used in Chinese cooking)/
+上溯 上溯 [shang4 su4] /to go upstream/(fig.) to date back; to go back to/
 上演 上演 [shang4 yan3] /to screen (a movie)/to stage (a play)/a screening/a staging/
 上漲 上涨 [shang4 zhang3] /to rise/to go up/
 上火 上火 [shang4 huo3] /to get angry/to suffer from excessive internal heat (TCM)/
@@ -5816,6 +5817,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 人才外流 人才外流 [ren2 cai2 wai4 liu2] /brain drain/
 人才流失 人才流失 [ren2 cai2 liu2 shi1] /brain drain/outflow of talent/
 人才濟濟 人才济济 [ren2 cai2 ji3 ji3] /a galaxy of talent (idiom)/a great number of competent people/
+人才輩出 人才辈出 [ren2 cai2 bei4 chu1] /(idiom) talented people emerge in succession; to produce a succession of talented people/
 人效 人效 [ren2 xiao4] /human resource efficiency (abbr. for 人力資源效能|人力资源效能[ren2 li4 zi1 yuan2 xiao4 neng2])/
 人數 人数 [ren2 shu4] /number of people/
 人文 人文 [ren2 wen2] /humanities; culture; humanistic/
@@ -34251,7 +34253,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 尋甸回族彝族自治縣 寻甸回族彝族自治县 [Xun2 dian4 Hui2 zu2 Yi2 zu2 Zi4 zhi4 xian4] /Xundian Hui and Yi Autonomous County, in Kunming City 昆明市[Kun1 ming2 Shi4], Yunnan/
 尋甸縣 寻甸县 [Xun2 dian4 Xian4] /see 尋甸回族彝族自治縣|寻甸回族彝族自治县[Xun2 dian4 Hui2 zu2 Yi2 zu2 Zi4 zhi4 xian4]/
 尋的 寻的 [xun2 di4] /homing/target-seeking (military)/
-尋短見 寻短见 [xun2 duan3 jian4] /to commit suicide/
+尋短見 寻短见 [xun2 duan3 jian4] /(euphemistic) to commit or attempt suicide/
 尋租 寻租 [xun2 zu1] /rent seeking (economics)/
 尋花 寻花 [xun2 hua1] /flower-viewing/to visit a prostitute/
 尋花問柳 寻花问柳 [xun2 hua1 wen4 liu3] /lit. to enjoy the beautiful spring scenery (idiom)/fig. to frequent brothels/to sow one's wild oats/
@@ -35420,7 +35422,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 居 居 [ju1] /(literary) to reside; to live/(bound form) to occupy (a position)/(literary) to store up/(literary) to remain; to stay/(bound form) residence; dwelling/(bound form) used in names of restaurants/
 居中 居中 [ju1 zhong1] /to be between two parties (as in mediation)/to be in the middle; to be in between/(page layout) to be centered/
 居中對齊 居中对齐 [ju1 zhong1 dui4 qi2] /centered alignment (typography)/
-居人 居人 [ju1 ren2] /inhabitant/
 居位 居位 [ju1 wei4] /to occupy a high position (in administration)/
 居住 居住 [ju1 zhu4] /to reside/to dwell/to live in a place/resident in/
 居住地 居住地 [ju1 zhu4 di4] /current address/place of residence/
@@ -35454,7 +35455,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 居民樓 居民楼 [ju1 min2 lou2] /apartment building/residential tower/
 居民消費價格指數 居民消费价格指数 [ju1 min2 xiao1 fei4 jia4 ge2 zhi3 shu4] /consumer price index CPI/
 居民點 居民点 [ju1 min2 dian3] /residential area/
-居民點兒 居民点儿 [ju1 min2 dian3 r5] /variant of 居民點|居民点[ju1 min2 dian3]/
 居無定所 居无定所 [ju1 wu2 ding4 suo3] /to be without a fixed residence (idiom)/
 居然 居然 [ju1 ran2] /unexpectedly/to one's surprise/go so far as to/
 居留 居留 [ju1 liu2] /to reside/
@@ -52897,8 +52897,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 日立 日立 [Ri4 li4] /Hitachi, Ltd./
 日系 日系 [ri4 xi4] /(attributive) of Japanese origin/
 日經 日经 [ri4 jing1] /Nikkei, abbr. for Nikkei Shimbun 日本經濟新聞|日本经济新闻[Ri4 ben3 Jing1 ji4 Xin1 wen2]/abbr. for Nikkei 225 index 日經指數|日经指数[Ri4 jing1 zhi3 shu4]/
-日經平均 日经平均 [Ri4 jing1 ping2 jun1] /Nikkei 225 stock market index/
-日經平均指數 日经平均指数 [Ri4 jing1 ping2 jun1 zhi3 shu4] /Nikkei 225 stock market index/
 日經指數 日经指数 [Ri4 jing1 zhi3 shu4] /Nikkei 225 stock market index/
 日美 日美 [Ri4 Mei3] /Japan and the US; Japan-US/
 日耳曼 日耳曼 [Ri4 er3 man4] /Germanic/
@@ -71474,8 +71472,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 爆音 爆音 [bao4 yin1] /sonic boom/
 爆頭 爆头 [bao4 tou2] /(neologism) (slang) (often used in video gaming) to shoot sb in the head/headshot/
 爆鳴 爆鸣 [bao4 ming2] /sound of an explosion/
-爇 爇 [re4] /heat/to burn/
-爇 爇 [ruo4] /burn/heat/
+爇 爇 [ruo4] /(literary) to light; to ignite; to burn; to heat; to roast/Taiwan pr. [re4]/
 爊 爊 [ao1] /variant of 熬[ao1]/
 爌 爌 [huang3] /old variant of 晃[huang3]/bright/
 爌 爌 [kong4] /see 爌肉[kong4 rou4]/
@@ -88531,6 +88528,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 義 义 [Yi4] /surname Yi/(Tw) Italy (abbr. for 義大利|义大利[Yi4 da4 li4])/
 義 义 [yi4] /justice/righteousness/meaning/foster (father etc)/adopted/artificial (tooth, limb etc)/relationship/friendship/
 義不容辭 义不容辞 [yi4 bu4 rong2 ci2] /not to be shirked without dishonor (idiom)/incumbent/bounden (duty)/
+義乳 义乳 [yi4 ru3] /external breast prosthesis; breast form/(Tw) breast implant/
 義交 义交 [yi4 jiao1] /traffic auxiliary police (Tw)/
 義人 义人 [yi4 ren2] /righteous man/
 義勇 义勇 [yi4 yong3] /courageous in fighting for a just cause/
@@ -89380,7 +89378,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 耦 耦 [ou3] /a pair/a mate/a couple/to couple/plowshare/
 耦合 耦合 [ou3 he2] /coupling (physics)/copula (statistics)/to be coupled (with sth)/
 耦園 耦园 [Ou3 Yuan2] /Couple's Retreat Garden in Suzhou, Jiangsu, one of the Classical Gardens of Suzhou, a UNESCO World Heritage Site/
-耦居 耦居 [ou3 ju1] /to live together (as husband and wife)/
 耦語 耦语 [ou3 yu3] /to have a tete-à-tete/to whisper to each other/
 耨 耨 [nou4] /hoe/to hoe/to weed/
 耩 耩 [jiang3] /to plow/to sow/
@@ -90839,6 +90836,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 胸口 胸口 [xiong1 kou3] /chest/
 胸噎 胸噎 [xiong1 ye1] /thoracic choke (animal harness)/
 胸圍 胸围 [xiong1 wei2] /chest measurement/bust/
+胸墊 胸垫 [xiong1 dian4] /bra pad; breast padding (in a bra, swimsuit or other garment)/
 胸大無腦 胸大无脑 [xiong1 da4 wu2 nao3] /(having) big boobs but no brain/bimbo/
 胸大肌 胸大肌 [xiong1 da4 ji1] /pectoralis major muscle (across the top of the chest)/
 胸寬 胸宽 [xiong1 kuan1] /width of chest/
@@ -91948,7 +91946,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 臨摹 临摹 [lin2 mo2] /to copy (a model of calligraphy or painting etc)/
 臨時 临时 [lin2 shi2] /as the time draws near/at the last moment/temporary/interim/ad hoc/
 臨時保姆 临时保姆 [lin2 shi2 bao3 mu3] /temporary caregiver; babysitter/
-臨時分居 临时分居 [lin2 shi2 fen1 ju1] /trial separation/
 臨時工 临时工 [lin2 shi2 gong1] /temporary worker; temp/temporary work/
 臨時抱佛腳 临时抱佛脚 [lin2 shi2 bao4 fo2 jiao3] /(idiom) see 抱佛腳|抱佛脚[bao4 fo2 jiao3]/
 臨時政府 临时政府 [lin2 shi2 zheng4 fu3] /provisional government/
@@ -92166,6 +92163,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 自尊心 自尊心 [zi4 zun1 xin1] /self-respect/self-esteem/ego/
 自尋死路 自寻死路 [zi4 xun2 si3 lu4] /to follow the path to one's own doom (idiom)/to bring about one's own destruction/
 自尋煩惱 自寻烦恼 [zi4 xun2 fan2 nao3] /to bring trouble on oneself (idiom)/
+自尋短見 自寻短见 [zi4 xun2 duan3 jian4] /(idiom) (euphemistic) to commit or attempt suicide/
 自導 自导 [zi4 dao3] /self-guided/autonomous/
 自導自演 自导自演 [zi4 dao3 zi4 yan3] /to direct a movie in which one also plays a major role as an actor/(fig.) to plan and execute a scheme all by oneself/
 自小 自小 [zi4 xiao3] /since childhood; from a young age/
@@ -109622,7 +109620,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 遷安市 迁安市 [Qian1 an1 Shi4] /Qian'an, a county-level city in Tangshan City 唐山市[Tang2 shan1 Shi4], Hebei/
 遷就 迁就 [qian1 jiu4] /to yield to; to adapt to; to accommodate oneself to (sth)/
 遷居 迁居 [qian1 ju1] /to move (from one residence to another)/
-遷居移民 迁居移民 [qian1 ju1 yi2 min2] /immigration/
 遷延 迁延 [qian1 yan2] /long delay/
 遷徙 迁徙 [qian1 xi3] /to migrate/to move/
 遷怒 迁怒 [qian1 nu4] /to take one's anger out on sb (who does not deserve it)/
