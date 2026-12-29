@@ -26,8 +26,8 @@
 #! entries=125680
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-28T09:15:13Z
-#! time=1798449313
+#! date=2026-12-29T05:38:59Z
+#! time=1798522739
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -2618,7 +2618,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 不智 不智 [bu4 zhi4] /unwise/
 不暇 不暇 [bu4 xia2] /to have no time (for sth)/to be too busy (to do sth)/
 不曾 不曾 [bu4 ceng2] /hasn't yet; hasn't ever/
-不會 不会 [bu4 hui4] /improbable/unlikely/will not (act, happen etc)/not able/not having learned to do sth/(coll.) (Tw) don't mention it/not at all/
+不會 不会 [bu4 hui4] /not to know how to; to be unable to/will not; is unlikely to; cannot possibly/(Tw) (coll.) don't mention it; not at all/
 不月 不月 [bu4 yue4] /amenorrhoea/irregular menstruation/
 不服 不服 [bu4 fu2] /not to accept sth/to want to have sth overruled or changed/to refuse to obey or comply/to refuse to accept as final/to remain unconvinced by/not to give in to/
 不服氣 不服气 [bu4 fu2 qi4] /unwilling to concede/defiant/indignant/to find it galling/
@@ -5649,6 +5649,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 亮相 亮相 [liang4 xiang4] /to strike a pose (Chinese opera)/(fig.) to make a public appearance; to come out in public (revealing one's true personality, opinions etc); (of a product) to appear on the market or at a trade show etc/
 亮眼 亮眼 [liang4 yan3] /eye-catching; striking; impressive/sighted eyes; functioning eyes/
 亮眼人 亮眼人 [liang4 yan3 ren2] /(term used by the blind) sighted person; person with eyesight/perceptive person; observant person/
+亮紅燈 亮红灯 [liang4 hong2 deng1] /to show a red light/(fig.) to show warning signs; to be in trouble/(fig.) to give the red light to sth; to disallow/
 亮菌 亮菌 [liang4 jun1] /Armillariella tabescens (mushroom used in trad. Chinese medicine)/
 亮菌甲素 亮菌甲素 [liang4 jun1 jia3 su4] /armillarisin (fungal enzyme used as antibiotic)/
 亮藍 亮蓝 [liang4 lan2] /bright blue/
@@ -9027,6 +9028,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 假期 假期 [jia4 qi1] /holiday period; vacation/
 假案 假案 [jia3 an4] /fabricated legal case/frame-up/
 假條 假条 [jia4 tiao2] /leave of absence request (from work or school)/excuse note/CL:張|张[zhang1]/
+假植 假植 [jia3 zhi2] /(horticulture) to heel in (i.e. plant temporarily to protect the roots)/
 假正經 假正经 [jia3 zheng4 jing1] /demure/prudish/hypocritical/
 假死 假死 [jia3 si3] /suspended animation/feigned death/to play dead/
 假水 假水 [jia3 shui3] /slime (toy)/
@@ -9795,7 +9797,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 傳旨 传旨 [chuan2 zhi3] /issue a decree/
 傳書鴿 传书鸽 [chuan2 shu1 ge1] /carrier pigeon (used for mail)/
 傳本 传本 [chuan2 ben3] /edition (of a book) currently in circulation/
-傳染 传染 [chuan2 ran3] /to infect/contagious/
+傳染 传染 [chuan2 ran3] /to infect; to transmit (a disease); to be contagious/(fig.) to spread from person to person (of emotions, behavior etc)/
 傳染性 传染性 [chuan2 ran3 xing4] /infectious; contagious/infectiousness; transmissibility/
 傳染源 传染源 [chuan2 ran3 yuan2] /source of an infection/
 傳染病 传染病 [chuan2 ran3 bing4] /infectious disease; contagious disease; communicable disease/
@@ -11051,6 +11053,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 入團 入团 [ru4 tuan2] /to enroll in the Communist Youth League/
 入土 入土 [ru4 tu3] /to bury/buried/interred/
 入土為安 入土为安 [ru4 tu3 wei2 an1] /buried and at rest (idiom); Resquiescat in pacem (RIP)/
+入坑 入坑 [ru4 keng1] /(slang) to get into sth (a hobby, fandom etc)/
 入場 入场 [ru4 chang3] /to enter the venue for a meeting/to enter into an examination/to enter a stadium, arena etc/
 入場券 入场券 [ru4 chang3 quan4] /admission ticket; (fig.) qualification to enter a higher-level competition or field/
 入場式 入场式 [ru4 chang3 shi4] /ceremonial entry/opening procession/
@@ -17750,7 +17753,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 危 危 [Wei1] /surname Wei/
 危 危 [wei1] /danger/to endanger/Taiwan pr. [wei2]/
 危亡 危亡 [wei1 wang2] /at stake/in peril/
-危及 危及 [wei1 ji2] /to endanger/to jeopardize/a danger (to life, national security etc)/
+危及 危及 [wei1 ji2] /to endanger; to jeopardize/
 危困 危困 [wei1 kun4] /grave situation/
 危在旦夕 危在旦夕 [wei1 zai4 dan4 xi1] /in imminent peril (idiom)/on the brink of crisis/
 危地馬拉 危地马拉 [Wei1 di4 ma3 la1] /Guatemala/
@@ -19144,7 +19147,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 只當 只当 [zhi3 dang4] /(coll.) to take (sth) as …; to treat as …; to assume; to act as if …/Taiwan pr. [zhi3dang1]/
 只知其一，不知其二 只知其一，不知其二 [zhi3 zhi1 qi2 yi1 , bu4 zhi1 qi2 er4] /to know the first, but not know the second (idiom); only partial information/
 只管 只管 [zhi3 guan3] /solely engrossed in one thing/just (one thing, no need to worry about the rest)/simply/by all means/please feel free/do not hesitate (to ask for sth)/
-只能 只能 [zhi3 neng2] /can only/obliged to do sth/to have no other choice/
+只能 只能 [zhi3 neng2] /can only; to have no choice but to/
 只要 只要 [zhi3 yao4] /so long as; provided; if/
 只要功夫深，鐵杵磨成針 只要功夫深，铁杵磨成针 [zhi3 yao4 gong1 fu5 shen1 , tie3 chu3 mo2 cheng2 zhen1] /If you work at it hard enough, you can grind an iron bar into a needle./cf idiom 磨杵成針|磨杵成针, to grind an iron bar down to a fine needle (idiom); fig. to persevere in a difficult task/to study diligently/
 只見 只见 [zhi3 jian4] /to see (the same thing) over and over again/to see, to one's surprise, (sth happen suddenly)/
@@ -19370,7 +19373,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 可轉讓證券 可转让证券 [ke3 zhuan3 rang4 zheng4 quan4] /negotiable securities/
 可逆 可逆 [ke3 ni4] /reversible/(math.) invertible/
 可逆性 可逆性 [ke3 ni4 xing4] /reversibility/
-可通 可通 [ke3 tong1] /passable/possible to reach/
 可遇不可求 可遇不可求 [ke3 yu4 bu4 ke3 qiu2] /can be discovered but not sought (idiom)/one can only come across such things serendipitously/
 可選 可选 [ke3 xuan3] /available/optional/
 可鄙 可鄙 [ke3 bi3] /base/mean/despicable/
@@ -25903,7 +25905,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 基佬 基佬 [ji1 lao3] /(slang) gay guy/
 基加利 基加利 [Ji1 jia1 li4] /Kigali, capital of Rwanda/
 基友 基友 [ji1 you3] /(slang) very close same-sex friend/gay partner/
-基因 基因 [ji1 yin1] /gene (loanword)/
+基因 基因 [ji1 yin1] /(loanword) gene/
 基因修改 基因修改 [ji1 yin1 xiu1 gai3] /genetic modification/
 基因圖譜 基因图谱 [ji1 yin1 tu2 pu3] /mapping of genome/
 基因型 基因型 [ji1 yin1 xing2] /genotype/
@@ -30522,7 +30524,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 妮 妮 [ni1] /girl/phonetic "ni" (in female names)/Taiwan pr. [ni2]/
 妮可·基德曼 妮可·基德曼 [Ni1 ke3 · Ji1 de2 man4] /Nicole Kidman (1967-), film actress/
 妮子 妮子 [ni1 zi5] /(coll.) lass/(dialect) little girl/
-妮維婭 妮维娅 [Ni1 wei2 ya4] /Nivea, skin and body care brand/
 妮維雅 妮维雅 [Ni1 wei2 ya3] /Nivea, skin and body care brand/
 妯 妯 [zhou2] /used in 妯娌[zhou2 li5]/
 妯娌 妯娌 [zhou2 li5] /wives of brothers; sisters-in-law/
@@ -30814,6 +30815,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 威望 威望 [wei1 wang4] /prestige/
 威末酒 威末酒 [wei1 mo4 jiu3] /vermouth (loanword)/
 威權 威权 [wei1 quan2] /authority/power/authoritarianism/authoritarian/
+威權主義 威权主义 [wei1 quan2 zhu3 yi4] /authoritarianism/
 威武 威武 [wei1 wu3] /might/formidable/
 威武不屈 威武不屈 [wei1 wu3 bu4 qu1] /not to submit to force/
 威氏註音法 威氏注音法 [Wei1 shi4 zhu4 yin1 fa3] /Wade-Giles transliteration scheme for Chinese/
@@ -50716,6 +50718,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 政敵 政敌 [zheng4 di2] /political opponent/
 政柄 政柄 [zheng4 bing3] /at the helm of state/political power/regime/
 政權 政权 [zheng4 quan2] /regime/political power/
+政權更迭 政权更迭 [zheng4 quan2 geng1 die2] /regime change; change of government/
 政權真空 政权真空 [zheng4 quan2 zhen1 kong1] /power vacuum/political vacuum/
 政治 政治 [zheng4 zhi4] /politics/political/
 政治人物 政治人物 [zheng4 zhi4 ren2 wu4] /political figure/politician/statesman/
@@ -54854,7 +54857,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 最先 最先 [zui4 xian1] /(the) very first/
 最初 最初 [zui4 chu1] /first/primary/initial/original/at first/initially/originally/
 最喜愛 最喜爱 [zui4 xi3 ai4] /favorite/
-最多 最多 [zui4 duo1] /at most/maximum/greatest (amount)/maximal/
+最多 最多 [zui4 duo1] /most; greatest number or amount/at most; at a maximum/
 最大似然估計 最大似然估计 [zui4 da4 si4 ran2 gu1 ji4] /maximum-likelihood estimation (statistics)/
 最大公因子 最大公因子 [zui4 da4 gong1 yin1 zi3] /(math.) highest common factor (HCF); greatest common divisor (GCD)/
 最大公約數 最大公约数 [zui4 da4 gong1 yue1 shu4] /(math.) highest common factor (HCF); greatest common divisor (GCD)/
@@ -54870,7 +54873,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 最小公分母 最小公分母 [zui4 xiao3 gong1 fen1 mu3] /lowest common denominator/
 最小化 最小化 [zui4 xiao3 hua4] /to minimize/
 最小平方法 最小平方法 [zui4 xiao3 ping2 fang1 fa3] /method of least squares (math.) (Tw)/
-最少 最少 [zui4 shao3] /at least/minimum/lowest (amount)/minimal/
+最少 最少 [zui4 shao3] /least; fewest/at least; at a minimum/
 最年長 最年长 [zui4 nian2 zhang3] /eldest/
 最後 最后 [zui4 hou4] /final; last; ultimate/finally; in the end/
 最後一天 最后一天 [zui4 hou4 yi1 tian1] /final day/
@@ -56971,7 +56974,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 林芝 林芝 [Lin2 zhi1] /see 林芝市[Lin2 zhi1 Shi4]/
 林芝市 林芝市 [Lin2 zhi1 Shi4] /Nyingchi, prefecture-level city in Tibet Autonomous Region 西藏自治區|西藏自治区[Xi1 zang4 Zi4 zhi4 qu1]/
 林茨 林茨 [Lin2 ci2] /Linz (city in Austria)/
-林蔭大道 林荫大道 [lin2 yin1 da4 dao4] /variant of 林陰大道|林阴大道[lin2 yin1 da4 dao4]/
+林蔭大道 林荫大道 [lin2 yin1 da4 dao4] /tree-lined avenue; boulevard (CL:條|条[tiao2])/Taiwan pr. [lin2yin4-da4dao4]/
 林蔭路 林荫路 [lin2 yin1 lu4] /see 林蔭道|林荫道[lin2 yin1 dao4]/
 林蔭道 林荫道 [lin2 yin1 dao4] /boulevard; avenue/
 林藪 林薮 [lin2 sou3] /woods and marshes/
@@ -56981,7 +56984,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 林豐正 林丰正 [Lin2 Feng1 zheng4] /Lin Fong-cheng (1940-), Taiwanese politician/
 林逋 林逋 [Lin2 Bu1] /Lin Bu (967-1028), Northern Song poet/
 林鄭 林郑 [Lin2 Zheng4] /Carrie Lam (1957-), chief executive of Hong Kong 2017-, full name 林鄭月娥|林郑月娥[Lin2 Zheng4 Yue4 e2] Carrie Lam Cheng Yuet-ngor/
-林陰大道 林阴大道 [lin2 yin1 da4 dao4] /boulevard/tree-lined avenue/CL:條|条[tiao2]/
 林陰路 林阴路 [lin2 yin1 lu4] /see 林蔭道|林荫道[lin2 yin4 dao4]/
 林陰道 林阴道 [lin2 yin1 dao4] /see 林蔭道|林荫道[lin2 yin4 dao4]/
 林雪平 林雪平 [Lin2 xue3 ping2] /Linköping, city in southeast Sweden/
@@ -58595,7 +58597,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 植樹 植树 [zhi2 shu4] /to plant trees/
 植樹節 植树节 [Zhi2 shu4 jie2] /Arbor Day (observed on March 12th in China)/
 植樹造林 植树造林 [zhi2 shu4 zao4 lin2] /afforestation/
-植民 植民 [zhi2 min2] /variant of 殖民/colony/
 植牙 植牙 [zhi2 ya2] /dental implant/
 植物 植物 [zhi2 wu4] /plant/vegetation/CL:種|种[zhong3]/
 植物人 植物人 [zhi2 wu4 ren2] /person in a vegetative state/human vegetable/
@@ -61350,7 +61351,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 殑 殑 [qing2] /swoon/
 殖 殖 [zhi2] /to grow/to reproduce/
 殖利 殖利 [zhi2 li4] /to generate a profit/profit/yield/
-殖民 殖民 [zhi2 min2] /colony/colonial/
+殖民 殖民 [zhi2 min2] /to colonize/
 殖民主義 殖民主义 [zhi2 min2 zhu3 yi4] /colonialism/
 殖民地 殖民地 [zhi2 min2 di4] /colony/
 殖民者 殖民者 [zhi2 min2 zhe3] /colonizer/colonist/settler/
@@ -63949,8 +63950,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 治療 治疗 [zhi4 liao2] /to treat (an illness)/medical treatment/therapy/
 治療師 治疗师 [zhi4 liao2 shi1] /therapist/(in video games or fantasy settings etc) healer/
 治療法 治疗法 [zhi4 liao2 fa3] /therapy/
-治癒 治愈 [zhi4 yu4] /to cure; to restore to health/uplifting; heartwarming/
-治癒系 治愈系 [zhi4 yu4 xi4] /uplifting; rejuvenating; heartwarming/
+治癒 治愈 [zhi4 yu4] /to cure; to heal; to restore to health/(fig.) soothing; comforting; heartwarming; uplifting/
+治癒系 治愈系 [zhi4 yu4 xi4] /soothing; comforting; heartwarming; uplifting (of music, films etc)/
 治絲益棼 治丝益棼 [zhi4 si1 yi4 fen2] /lit. try to straighten out silk threads only to tangle them further (idiom)/fig. to try to help but end up making things worse/
 治罪 治罪 [zhi4 zui4] /to punish sb (for a crime)/
 治裝 治装 [zhi4 zhuang1] /to prepare necessities (chiefly clothes) for a journey abroad/
@@ -66904,7 +66905,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 減計 减计 [jian3 ji4] /to write down (i.e. to decrease the expected value of a loan)/
 減負 减负 [jian3 fu4] /to alleviate a burden on sb/
 減貧 减贫 [jian3 pin2] /to reduce poverty/poverty reduction/
-減輕 减轻 [jian3 qing1] /to lighten/to ease/to alleviate/
+減輕 减轻 [jian3 qing1] /to lighten; to become lighter; to lessen; to ease; to alleviate/
 減退 减退 [jian3 tui4] /to ebb/to go down/to decline/
 減速 减速 [jian3 su4] /to reduce speed; to slow down/
 減速器 减速器 [jian3 su4 qi4] /moderator/reducer (mechanical gearbox)/
@@ -71677,8 +71678,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 爽健 爽健 [shuang3 jian4] /to feel well/healthy and carefree/
 爽利 爽利 [shuang3 li4] /efficient/brisk/neat/
 爽口 爽口 [shuang3 kou3] /fresh and tasty/
+爽心 爽心 [shuang3 xin1] /to feel pleased and refreshed; to be pleasing and refreshing/
 爽心悅目 爽心悦目 [shuang3 xin1 yue4 mu4] /beautiful and heartwarming/
-爽心美食 爽心美食 [shuang3 xin1 mei3 shi2] /comfort food/
 爽快 爽快 [shuang3 kuai5] /refreshed/rejuvenated/frank and straightforward/
 爽意 爽意 [shuang3 yi4] /pleasant/
 爽捷 爽捷 [shuang3 jie2] /readily/in short order/
@@ -76069,7 +76070,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 病急亂投醫 病急乱投医 [bing4 ji2 luan4 tou2 yi1] /lit. to turn to any doctor one can find when critically ill (idiom); fig. to try anyone or anything in a crisis/
 病恥感 病耻感 [bing4 chi3 gan3] /stigma attached to a disease/
 病患 病患 [bing4 huan4] /illness/disease/patient/sufferer/
-病情 病情 [bing4 qing2] /state of an illness/patient's condition/
+病情 病情 [bing4 qing2] /patient's condition; state of an illness/
 病態 病态 [bing4 tai4] /morbid or abnormal state/
 病態肥胖 病态肥胖 [bing4 tai4 fei2 pang4] /morbidly obese (medicine)/
 病懨懨 病恹恹 [bing4 yan1 yan1] /looking or feeling sickly; weak and dispirited through illness/
@@ -81546,7 +81547,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 秋季 秋季 [qiu1 ji4] /autumn/fall/
 秋審 秋审 [qiu1 shen3] /autumn trial (judicial hearing of capital cases during Ming and Qing)/
 秋征 秋征 [qiu1 zheng1] /autumn levy (tax on harvest)/
-秋後算帳 秋后算帐 [qiu1 hou4 suan4 zhang4] /lit. settle accounts after the autumn harvest (idiom)/to wait until the time is ripe to settle accounts; to bide one's time for revenge/
 秋後算賬 秋后算账 [qiu1 hou4 suan4 zhang4] /lit. to settle accounts after autumn (idiom)/fig. to settle scores at an opportune time/
 秋播 秋播 [qiu1 bo1] /sowing in autumn (for a crop in spring)/
 秋收 秋收 [qiu1 shou1] /fall harvest/to reap/
@@ -83644,6 +83644,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 算命者 算命者 [suan4 ming4 zhe3] /fortune-teller/
 算哪根蔥 算哪根葱 [suan4 na3 gen1 cong1] /who do (you) think (you) are?/who does (he, she etc) think (he, she) is?/
 算子 算子 [suan4 zi5] /operator (math.)/
+算帳 算帐 [suan4 zhang4] /variant of 算賬|算账[suan4 zhang4]/
 算數 算数 [suan4 shu4] /to count numbers/to keep to one's word/to hold (i.e. to remain valid)/to count (i.e. to be important)/
 算是 算是 [suan4 shi4] /considered to be/at last/
 算法 算法 [suan4 fa3] /arithmetic/algorithm/method of calculation/
@@ -87385,6 +87386,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 總統任期 总统任期 [zong3 tong3 ren4 qi1] /presidential term of office/presidency/
 總統制 总统制 [zong3 tong3 zhi4] /presidential system/
 總統大選 总统大选 [zong3 tong3 da4 xuan3] /presidential election/
+總統套房 总统套房 [zong3 tong3 tao4 fang2] /presidential suite/
+總統套間 总统套间 [zong3 tong3 tao4 jian1] /presidential suite/
 總統府 总统府 [zong3 tong3 fu3] /presidential palace/
 總統選舉 总统选举 [zong3 tong3 xuan3 ju3] /presidential election/
 總經理 总经理 [zong3 jing1 li3] /general manager/CEO/
@@ -91434,6 +91437,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 腳爪 脚爪 [jiao3 zhao3] /paw/claw/
 腳癬 脚癣 [jiao3 xuan3] /athlete's foot/
 腳程 脚程 [jiao3 cheng2] /walking speed/distance traveled by foot/
+腳筋 脚筋 [jiao3 jin1] /(coll.) tendon or sinew of the leg or foot; Achilles tendon/
 腳背 脚背 [jiao3 bei4] /instep (upper surface of the foot)/
 腳脖子 脚脖子 [jiao3 bo2 zi5] /(coll.) ankle/
 腳腕 脚腕 [jiao3 wan4] /ankle/
@@ -104192,10 +104196,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 賓館 宾馆 [bin1 guan3] /guesthouse/lodge/hotel/CL:個|个[ge4],家[jia1]/
 賕 赇 [qiu2] /to bribe/
 賙 赒 [zhou1] /to give to the needy/to bestow alms/charity/
-賙人 赒人 [zhou1 ren2] /to help the needy/to bestow alms/charity/
 賙卹 赒恤 [zhou1 xu4] /to give to the needy/
 賙急 赒急 [zhou1 ji2] /disaster relief/
-賙急扶困 赒急扶困 [zhou1 ji2 fu2 kun4] /disaster relief/
 賙濟 赒济 [zhou1 ji4] /variant of 周濟|周济[zhou1 ji4]/
 賚 赉 [lai4] /to bestow/to confer/
 賛 赞 [zan4] /variant of 贊|赞[zan4]/
@@ -105499,7 +105501,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 跟注 跟注 [gen1 zhu4] /to match a bet/to call (poker)/
 跟班 跟班 [gen1 ban1] /attendant/footman (servant)/
 跟監 跟监 [gen1 jian1] /(Tw) to tail (sb) (abbr. for 跟蹤監視|跟踪监视[gen1 zong1 jian1 shi4])/
-跟腱 跟腱 [gen1 jian4] /heel tendon of mammals/Achilles tendon/
+跟腱 跟腱 [gen1 jian4] /(anatomy) Achilles tendon/
 跟腳 跟脚 [gen1 jiao3] /to feet the feet perfectly/to follow closely/hard on sb's heels/
 跟著 跟着 [gen1 zhe5] /to follow after/immediately afterwards/
 跟蹤 跟踪 [gen1 zong1] /to follow sb's tracks/to tail/to shadow/tracking/
@@ -107322,7 +107324,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 農具 农具 [nong2 ju4] /farm implements/farm tools/
 農區 农区 [nong2 qu1] /agricultural areas/farming areas/
 農友 农友 [nong2 you3] /our peasant friends (political term used in the early years of the Old Democratic Revolution, 1840-1919)/(Tw) (coll.) farmer/
-農園 农园 [nong2 yuan2] /plantation/
+農園 农园 [nong2 yuan2] /farm; plot of land used for growing crops/
 農地 农地 [nong2 di4] /farmland/
 農場 农场 [nong2 chang3] /farm/
 農夫 农夫 [nong2 fu1] /peasant/farmer/
@@ -109688,14 +109690,14 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 遹 遹 [yu4] /follow/in accordance with/
 遺 遗 [yi2] /(bound form) to leave behind/
 遺作 遗作 [yi2 zuo4] /posthumous work/
-遺傳 遗传 [yi2 chuan2] /heredity/to inherit (a trait)/to pass on (to one's offspring)/
+遺傳 遗传 [yi2 chuan2] /heredity; genetic inheritance/to pass on genetically; to inherit (a trait)/
 遺傳信息 遗传信息 [yi2 chuan2 xin4 xi1] /genetic information/
 遺傳學 遗传学 [yi2 chuan2 xue2] /genetics/
 遺傳工程 遗传工程 [yi2 chuan2 gong1 cheng2] /genetic engineering/
 遺傳性 遗传性 [yi2 chuan2 xing4] /hereditary/inherited/genetic/
-遺傳性疾病 遗传性疾病 [yi2 chuan2 xing4 ji2 bing4] /genetic disorder/
 遺傳物質 遗传物质 [yi2 chuan2 wu4 zhi4] /genetic material/
 遺傳率 遗传率 [yi2 chuan2 lu:4] /heritability/
+遺傳病 遗传病 [yi2 chuan2 bing4] /genetic disorder; hereditary disease/
 遺像 遗像 [yi2 xiang4] /portrait of the deceased/
 遺囑 遗嘱 [yi2 zhu3] /testament/will/
 遺址 遗址 [yi2 zhi3] /ruins/historic relics/
@@ -116112,7 +116114,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 隱忍 隐忍 [yin3 ren3] /to suffer in silence; to endure hardship or injustice without complaint; to swallow one's grievances/
 隱忍不發 隐忍不发 [yin3 ren3 bu4 fa1] /to keep one's emotions inside oneself/to restrain one's emotions/
 隱忍不言 隐忍不言 [yin3 ren3 bu4 yan2] /to keep one's emotions inside oneself/to restrain one's emotions/
-隱性 隐性 [yin3 xing4] /hidden/crypto-/recessive (gene)/
+隱性 隐性 [yin3 xing4] /hidden; latent; implicit/(genetics) recessive/
 隱性基因 隐性基因 [yin3 xing4 ji1 yin1] /recessive gene/
 隱患 隐患 [yin3 huan4] /a danger concealed within sth/hidden damage/misfortune not visible from the surface/
 隱情 隐情 [yin3 qing2] /sth one wishes to keep secret/ulterior motive/a subject best avoided/
@@ -119559,7 +119561,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 頷下腺 颔下腺 [han4 xia4 xian4] /submaxillary glands (biology)/
 頷聯 颔联 [han4 lian2] /third and fourth lines (in an eight-line poem) which form a couplet/
 頷首 颔首 [han4 shou3] /to nod one's head/
-頷首之交 颔首之交 [han4 shou3 zhi1 jiao1] /nodding acquaintance/
 頸 颈 [geng3] /used in 脖頸|脖颈[bo2 geng3]/
 頸 颈 [jing3] /neck/
 頸動脈 颈动脉 [jing3 dong4 mai4] /carotid artery (medicine)/
@@ -120299,7 +120300,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 食色性也 食色性也 [shi2 se4 xing4 ye3] /Appetite and lust are only natural (Mencius 6A:4)./By nature we desire food and sex./
 食草動物 食草动物 [shi2 cao3 dong4 wu4] /herbivore/
 食荼臥棘 食荼卧棘 [shi2 tu2 wo4 ji2] /to eat bitter fruit and lie on thorns (idiom); to share the hard life of the common people/
-食菌 食菌 [shi2 jun4] /edible mushroom/
 食蟲植物 食虫植物 [shi2 chong2 zhi2 wu4] /insectivorous plant/
 食蟲目 食虫目 [Shi2 chong2 mu4] /Insectivora/
 食蟹獴 食蟹獴 [shi2 xie4 meng3] /see 蟹獴[xie4 meng3]/
@@ -120353,7 +120353,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 飯替 饭替 [fan4 ti4] /body double (in eating scenes)/
 飯桌 饭桌 [fan4 zhuo1] /dining table/
 飯桶 饭桶 [fan4 tong3] /rice tub (from which cooked rice or other food is served)/(fig.) fathead/a good-for-nothing/
-飯氣攻心 饭气攻心 [fan4 qi4 gong1 xin1] /food coma/postprandial somnolence/
+飯氣攻心 饭气攻心 [fan4 qi4 gong1 xin1] /(Cantonese) to feel drowsy after eating; to experience a food coma/
 飯盆 饭盆 [fan4 pen2] /pet food bowl/dog bowl/
 飯盒 饭盒 [fan4 he2] /lunchbox/mess tin/
 飯碗 饭碗 [fan4 wan3] /rice bowl/fig. livelihood/job/way of making a living/
