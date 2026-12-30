@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125680
+#! entries=125683
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-29T05:38:59Z
-#! time=1798522739
+#! date=2026-12-30T03:34:35Z
+#! time=1798601675
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -9301,7 +9301,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 停止 停止 [ting2 zhi3] /to stop; to halt; to cease/
 停步 停步 [ting2 bu4] /to come to a stand/to stop/
 停水 停水 [ting2 shui3] /to cut off the water supply; water outage/
-停泊 停泊 [ting2 bo2] /to anchor/anchorage/mooring (of a ship)/
+停泊 停泊 [ting2 bo2] /to anchor; to moor/
 停滯 停滞 [ting2 zhi4] /stagnation/at a standstill/bogged down/
 停滯不前 停滞不前 [ting2 zhi4 bu4 qian2] /stuck and not moving forward (idiom); stagnant/in a rut/at a standstill/
 停火 停火 [ting2 huo3] /to cease fire/ceasefire/
@@ -27612,6 +27612,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 多邊形 多边形 [duo1 bian1 xing2] /polygon/
 多那太羅 多那太罗 [Duo1 na3 tai4 luo2] /Donatello (c. 1386-1466)/Donato di Niccolò di Betto Bardi, famous early Renaissance painter and sculptor/
 多鄰國 多邻国 [Duo1 lin2 guo2] /Duolingo, a language-learning platform founded in 2011/
+多酚 多酚 [duo1 fen1] /polyphenol/
 多醣 多糖 [duo1 tang2] /polysaccharide/
 多采 多采 [duo1 cai3] /variant of 多彩[duo1 cai3]/
 多重 多重 [duo1 chong2] /multi- (faceted, cultural, ethnic etc)/
@@ -34255,7 +34256,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 尋甸回族彝族自治縣 寻甸回族彝族自治县 [Xun2 dian4 Hui2 zu2 Yi2 zu2 Zi4 zhi4 xian4] /Xundian Hui and Yi Autonomous County, in Kunming City 昆明市[Kun1 ming2 Shi4], Yunnan/
 尋甸縣 寻甸县 [Xun2 dian4 Xian4] /see 尋甸回族彝族自治縣|寻甸回族彝族自治县[Xun2 dian4 Hui2 zu2 Yi2 zu2 Zi4 zhi4 xian4]/
 尋的 寻的 [xun2 di4] /homing/target-seeking (military)/
-尋短見 寻短见 [xun2 duan3 jian4] /(euphemistic) to commit or attempt suicide/
+尋短見 寻短见 [xun2 duan3 jian4] /(euphemism) to commit or attempt suicide/
 尋租 寻租 [xun2 zu1] /rent seeking (economics)/
 尋花 寻花 [xun2 hua1] /flower-viewing/to visit a prostitute/
 尋花問柳 寻花问柳 [xun2 hua1 wen4 liu3] /lit. to enjoy the beautiful spring scenery (idiom)/fig. to frequent brothels/to sow one's wild oats/
@@ -61435,7 +61436,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 殫悶 殚闷 [dan1 men4] /to faint/to swoon/to lose consciousness/
 殫殘 殚残 [dan1 can2] /to destroy/
 殫竭 殚竭 [dan1 jie2] /to use up/to exhaust/
-殫精極慮 殚精极虑 [dan1 jing1 ji2 lu:4] /to exhaust one's thoughts and ingenuity (idiom); to think sth through thoroughly/to rack one's brains/to leave no stone unturned/
+殫精極慮 殚精极虑 [dan1 jing1 ji2 lu:4] /see 殫精竭慮|殚精竭虑[dan1 jing1 jie2 lu : 4]/
 殫精竭慮 殚精竭虑 [dan1 jing1 jie2 lu:4] /to exhaust one's thoughts and ingenuity (idiom); to think sth through thoroughly/to rack one's brains/to leave no stone unturned/
 殭 僵 [jiang1] /variant of 僵[jiang1]/
 殭屍 僵尸 [jiang1 shi1] /gyonshi/jiang shi/Chinese vampire/zombie/
@@ -76692,7 +76693,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 發胖 发胖 [fa1 pang4] /to put on weight/to get fat/
 發脆 发脆 [fa1 cui4] /to become brittle; to become crisp/
 發脫口齒 发脱口齿 [fa1 tuo1 kou3 chi3] /diction/enunciation/
-發脹 发胀 [fa1 zhang4] /to swell up/swelling/
+發脹 发胀 [fa1 zhang4] /to swell up; to become distended/
 發脾氣 发脾气 [fa1 pi2 qi4] /to lose one's temper; to fly into a rage; to throw a tantrum/
 發腮 发腮 [fa1 sai1] /(of a cat) to develop a fuller, rounder face; (by extension, of a human) to develop a broader, fuller lower face/
 發自 发自 [fa1 zi4] /to evolve from/
@@ -82454,6 +82455,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 空氣淨化器 空气净化器 [kong1 qi4 jing4 hua4 qi4] /air purifier/
 空氣清新劑 空气清新剂 [kong1 qi4 qing1 xin1 ji4] /air freshener/
 空氣炸鍋 空气炸锅 [kong1 qi4 zha2 guo1] /air fryer/
+空氣能 空气能 [kong1 qi4 neng2] /thermal energy in ambient air/(metonym) air-source heat pump technology; air-source heat pump/
 空氣調節 空气调节 [kong1 qi4 tiao2 jie2] /air conditioning/
 空氣調節器 空气调节器 [kong1 qi4 tiao2 jie2 qi4] /(formal) air conditioner/
 空氣開關 空气开关 [kong1 qi4 kai1 guan1] /circuit breaker/
@@ -92167,7 +92169,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 自尊心 自尊心 [zi4 zun1 xin1] /self-respect/self-esteem/ego/
 自尋死路 自寻死路 [zi4 xun2 si3 lu4] /to follow the path to one's own doom (idiom)/to bring about one's own destruction/
 自尋煩惱 自寻烦恼 [zi4 xun2 fan2 nao3] /to bring trouble on oneself (idiom)/
-自尋短見 自寻短见 [zi4 xun2 duan3 jian4] /(idiom) (euphemistic) to commit or attempt suicide/
+自尋短見 自寻短见 [zi4 xun2 duan3 jian4] /(idiom) (euphemism) to commit or attempt suicide/
 自導 自导 [zi4 dao3] /self-guided/autonomous/
 自導自演 自导自演 [zi4 dao3 zi4 yan3] /to direct a movie in which one also plays a major role as an actor/(fig.) to plan and execute a scheme all by oneself/
 自小 自小 [zi4 xiao3] /since childhood; from a young age/
@@ -124566,6 +124568,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 黏滯 黏滞 [nian2 zhi4] /viscous/
 黏滯性 黏滞性 [nian2 zhi4 xing4] /viscosity/
 黏痰 黏痰 [nian2 tan2] /phlegm/
+黏稠 黏稠 [nian2 chou2] /viscous; thick and sticky/
 黏稠度 黏稠度 [nian2 chou2 du4] /viscosity/
 黏答答 黏答答 [nian2 da1 da1] /(unpleasantly) sticky/
 黏米 黏米 [nian2 mi3] /glutinous rice; sticky rice/(dialect) broomcorn millet/
